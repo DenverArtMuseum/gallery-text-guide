@@ -1,0 +1,43 @@
+@media screen {
+  .q-figure--group .q-figure--image {
+    container: figgroup/inline-size;
+    img.q-figure__image {
+      max-height:100cqi;
+      max-width:100%;
+      width:auto;
+    }
+  }
+}
+
+.long-list {
+  li {
+    line-height: 1.4;
+    margin:.25em 0;
+  }
+}
+
+@media screen and (min-width: 48rem) {
+  .long-list {
+    columns: auto 2;
+  }
+}
+
+@media screen and (min-width: 72rem) {
+  .long-list {
+    columns: auto 3;
+  }
+}
+
+.tombstone {
+  margin:1em 0;
+
+  .company {
+
+    .place {
+      display:block;
+    }
+    .principal {
+      margin-left: 2em;
+    }
+  }
+}

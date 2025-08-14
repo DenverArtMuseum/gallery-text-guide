@@ -13,54 +13,60 @@ url: 'http://localhost:8080'
 
 # ------------------------------------------------------------------------------
 # Title & Description
-title: New Deal Photography
-subtitle: The Works of Dorothea Lange and Walker Evans
+title: Writing and Formatting Gallery Text at the DAM
+subtitle: 
 reading_line:
 short_title:
 
 description:
   one_line:
-  full: "In the 1930s, during America's worst financial crises, the administration of President Franklin D. Roosevelt employed photographers to document the plight of everyday folk in the Great Depression in order to push forward with their New Deal programs. Documentary photographers Dorothea Lange and Walker Evans were prolific frontrunners of these efforts and their extraordinary photographs continue to endure today. Their artistic and documentary mastery and historical importance provide key insight into a monumental turning point in American history."
+  full: "This guide is for writers, editors, and producers of gallery text in all its myriad forms. Its purpose is to help DAM staff write engaging and accessible gallery texts and to help clarify the ins and outs of the writing, editing, and production processes. Much of it also relates to the catalogs we produce."
 
 # ------------------------------------------------------------------------------
 # Publication Details
 # ------------------------------------------------------------------------------
 
-pub_date: 2022-12-01 # YYYY-MM-DD
+pub_date: 2025-10-31 # YYYY-MM-DD
 language: en
-pub_type: book # book | journal-periodical | other
+pub_type: other # book | journal-periodical | other
 
 identifier:
   isbn:
 
 publisher:
-  - name: J. Paul Getty Trust
-    location: Los Angeles
+  - name: Denver Art Museum
+    location: Denver Art Museum
     url:
-    logo: logo-getty.png
+    logo: DAM-logo-white@2x.png  # change this to DAM logo
 
 # ------------------------------------------------------------------------------
 # Contributors
 # ------------------------------------------------------------------------------
 
-contributor_as_it_appears:
+contributor_as_it_appears: 
 
 contributor:
-  - id: jkeller
-    type: primary
-    first_name: Judith
-    last_name: Keller
-    title: Senior Curator of Photographs
-    affiliation: J. Paul Getty Museum
-    bio: "Judith Keller joined the J. Paul Getty Museum in 1986 and since 2008 was an Associate Curator of Photographs. In 2010, she was named the Senior Curator of Photographs. Keller received her B.A. in Art History and a Masters in Museum Practice and Art History from the University of Michigan at Ann Arbor. She also completed course work for a Phd. in Art History at the University of Michigan. Prior to her tenure at the Getty, Keller worked at The University of Michigan Museum of Art (1979 – 1981) and at the Archer M. Huntington Art Gallery (now the Blanton Museum of Art) at The University of Texas, Austin, as Curator of Prints and Drawings."
-    url: https://news.getty.edu/judith-keller-named-senior-curator-photographs-at-j-paul-getty-museum.htm
-    image: contributors/judith-keller.jpg
+  - id: svandyke
+    type: secondary
+    first_name: Stefania
+    last_name: Van Dyke
+    title: Associate Director Interpretive Engagement
+    affiliation: Denver Art Museum
+    bio: "Stefania Van Dyke is the Associate Director Interpretive Engagement. If you have questions for Stefania, contact her at svandyke@denverartmuseum.org."
+  - id: vhellstein
+    type: secondary
+    first_name: Valerie
+    last_name: Hellstein
+    title: Managing Editor
+    affiliation: Denver Art Museum
+    bio: "Valerie Hellstein is the Managing Editor. If you have questions for Valerie, contact her at vhellstein@denverartmuseum.org."
+
 
 # ------------------------------------------------------------------------------
 # Copright & License
 # ------------------------------------------------------------------------------
 
-copyright: © 2022 J. Paul Getty Trust
+copyright: © 2025 Denver Art Museum
 
 license:
   name: Creative Commons Attribution 4.0 International License
@@ -78,11 +84,6 @@ resource_link:
     media_type: application/pdf
     link_relation: alternate
     url: /_assets/downloads/output.pdf
-  - type: other-format
-    name: EPUB
-    media_type: application/epub+zip
-    link_relation: alternate
-    url: /_assets/downloads/output.epub
   - type: footer-link
     name: About
     link_relation: about
@@ -90,11 +91,11 @@ resource_link:
   - type: footer-link
     name: Privacy Policy
     link_relation: privacy-policy
-    url:
+    url: https://www.denverartmuseum.org/privacy-policy
   - type: footer-link
     name: Terms of Use
     link_relation: terms-of-service
-    url:
+    url: https://www.denverartmuseum.org/terms-use
 
 # ------------------------------------------------------------------------------
 # Subjects
@@ -102,10 +103,9 @@ resource_link:
 
 subject:
   - type: bisac
-    name: PHOTOGRAPHY / Subjects & Themes / Historical
-    identifer: PHO023100
-  - type: keywords
-    name: photography, black-and-white, great despression
+    name: BUSINESS & ECONOMICS / Museum Administration & Museology
+    identifer: BUS100000
+
 
 # ------------------------------------------------------------------------------
 # Revision History

@@ -6,9 +6,9 @@
 // To avoid errors, variables names should not be changed or deleted, and be
 // sure to leave the colons (:) and semi-colons (;) in place.
 
-$accent-color: null;
-$content-background-color: null; // main text area background color
-$secondary-background-color: null; // only for modern theme
+$accent-color: rgb(63, 86, 18);
+$content-background-color: rgb(245, 242, 232); // main text area background color
+$secondary-background-color: rgb(245, 242, 232); // only for modern theme
 
 // Declare the theme: modern/classic
 $theme: modern;
@@ -18,7 +18,7 @@ $navbar: normal;
 
 
 
-// Pre-defined fonts
+// Pre-defined fonts: Quire
 // -----------------------------------------------------------------------------
 // This theme includes three embedded, open license fonts, and also uses
 // the widely available Times (files of which are not otherwise included here).
@@ -26,10 +26,24 @@ $ibm-sans: 'IBM Plex Sans Condensed', sans-serif;
 $noto-sans: 'Noto Sans', sans-serif;
 $noto-serif: 'Noto Serif', serif;
 $times-serif: Times, serif;
+// Pre-defined fonts: DAM
+// -----------------------------------------------------------------------------
+// All of the default Quire fonts are commented out in fonts/index.scss
+// Inter and Montserrat below are available by default.
+// Raleway and Zen Kaku Gothic New are commented out by default, but are easy to enable.
+$typeface-inter: 'InterVariable', sans-serif;
+$typeface-montserrat: 'Montserrat Variable', sans-serif;
+// Uncomment Raleway in fonts/index.scss if you want to use it
+$typeface-raleway: 'Raleway Variable', sans-serif;
+// Uncomment Zen Kaku Gothic in fonts/index.scss if you want to use it
+// - Also be sure to set up :lang(ja) styles in custom.scss
+// - This has a very long tail of fallback styles because Japanese font support
+//   on different OSes is very inconsistent.
+$typeface-zenkaku: "Zen Kaku Gothic New", "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", Osaka, メイリオ, Meiryo, "ＭＳ Ｐゴシック", "MS PGothic", "ＭＳ ゴシック" , "MS Gothic", "Noto Sans CJK JP", TakaoPGothic, sans-serif;
 
 // Page typography
 // -----------------------------------------------------------------------------
-$quire-base-font-size: 16px;
+$quire-base-font-size: 18px;
 $quire-page-paragraph-style: line-space; // or use indent
 
 // Cover typography
@@ -78,29 +92,29 @@ $print-entry-image-display: all; // first | all
 // Themes
 // -----------------------------------------------------------------------------
 // Declare theme variables
-$quire-primary-font: null; // body and menu text
-$quire-headings-font: null; // headings
-$quire-footnotes-font: null; // footnotes and page backmatter
-$quire-navigation-font: null; // navbar and next/prev buttons
+$quire-primary-font: $typeface-inter; // body and menu text
+$quire-headings-font: $typeface-inter; // headings
+$quire-footnotes-font: $typeface-inter; // footnotes and page backmatter
+$quire-navigation-font: $typeface-inter; // navbar and next/prev buttons
 
 @if $theme == classic {
   // Classic Theme
-  $quire-primary-font: $noto-serif !default;
-  $quire-headings-font: $times-serif !default;
-  $quire-footnotes-font: $noto-sans !default;
-  $quire-navigation-font: $noto-sans !default;
+  $quire-primary-font: $typeface-inter !default;
+  $quire-headings-font: $typeface-inter !default;
+  $quire-footnotes-font: $typeface-inter !default;
+  $quire-navigation-font: $typeface-inter !default;
   $accent-color: $blue !default;
   $content-background-color: $white !default;
   $secondary-background-color: $content-background-color;
 } @else {
   // Modern Theme (default)
-  $quire-primary-font: $noto-sans !default;
-  $quire-headings-font: $ibm-sans !default;
-  $quire-footnotes-font: $noto-serif !default;
-  $quire-navigation-font: $noto-sans !default;
+  $quire-primary-font: $typeface-inter !default;
+  $quire-headings-font: $typeface-inter !default;
+  $quire-footnotes-font: $typeface-inter !default;
+  $quire-navigation-font: $typeface-inter !default;
   $accent-color: $red !default;
-  $content-background-color: $white !default;
-  $secondary-background-color: $off-white !default;
+  $content-background-color: $canvas !default;
+  $secondary-background-color: $canvas !default;
 }
 
 // Navbar
@@ -109,9 +123,9 @@ $navbar-height: 3rem;
 $quire-progress-bar-height: 2px;
 
 // Declare navbar colors
-$quire-navbar-color: null;
-$quire-navbar-hover-color: null;
-$quire-navbar-text-color: null;
+$quire-navbar-color: rgb(240, 184, 191);
+$quire-navbar-hover-color: rgb(189, 154, 232);
+$quire-navbar-text-color: rgb(65, 58, 58);
 
 @if $navbar == accent {
   // Accent Navbar

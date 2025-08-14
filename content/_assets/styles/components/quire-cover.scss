@@ -22,16 +22,18 @@
   }
 
   &__overlay {
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
     position: absolute;
     top: 0;
     left: 0;
     width: 100%;
+
     @media screen {
-      min-height: calc(95vh - #{$navbar-height} - #{$quire-progress-bar-height});
+      min-height: calc(95vh - #{$navbar-height});
     }
-    background-position: center center;
-    background-repeat: no-repeat;
-    background-size: cover;
+
     @media print {
       height: 100%;
       min-height: unset;
@@ -42,12 +44,13 @@
     background-color: $quire-cover-color-1;
     background-image: linear-gradient(90deg, $quire-cover-color-1, $quire-cover-color-2);
     position: relative;
-    @media screen {
-      min-height: calc(95vh - #{$navbar-height} - #{$quire-progress-bar-height}) !important;
-    }
     text-align: left;
     display: flex;
     align-items: center;
+
+    @media screen {
+      min-height: calc(95vh - #{$navbar-height}) !important;
+    }
 
     @media print {
       width: 100%;
@@ -67,12 +70,14 @@
       }
     }
 
+    // Some of these styles never get used because they're overridden by quire-page styles
+    // TODO: Fix specificity
     .title {
       font-family: $quire-headings-font;
       font-size: calc(2rem * #{$quire-cover-text-scale});
       font-weight: 700;
       line-height: 1.07;
-      margin-bottom: calc(.5rem * #{$quire-cover-text-scale});
+      margin-bottom: calc(.375em * #{$quire-cover-text-scale});
       color: $quire-cover-text-color;
       @media print {
         font-size: 40pt;
@@ -85,7 +90,7 @@
 
     .subtitle {
       display: block;
-      margin-top: calc(.5rem * #{$quire-cover-text-scale});
+      margin-top: calc(.0625em * #{$quire-cover-text-scale});
       font-size: calc(1.5rem * #{$quire-cover-text-scale});
       font-weight: 400;
       line-height: 1.02;
@@ -187,11 +192,17 @@
         padding-top: 2em !important;
         color: background-color-text-classic($secondary-background-color);
         background-color: $secondary-background-color;
+        /* TODO: Jesus Quire. Never do anything in 2 selectors when you can
+           overstate everything with like 32 completely redundant ones.
+           The CSS for Quire is so wildly overdefined it's kind of baffling.
+           No wonder they use !important all over the place.
         p {
           line-height: 2em;
           font-family: $quire-primary-font;
         }
+        */
       }
+      // TODO: Wtf is this? They didn't even use their own breakpoint variables
       @media screen and (min-width: 1028px) {
         max-width: 900px;
         width: 900px;
@@ -203,23 +214,15 @@
     }
   }
 
+  /* I cannot imagine why this is necessary except some CSS somewhere
+     else must be horribly wrong. (turns out it was quire-buttons.scss
+     which is an absolute mess)
   .quire-contents-buttons {
-    ul {
-      li.quire-nav-button {
-        line-height: 34px;
-        a {
-          padding-top: 0.325em;
-          color: $content-background-color;
-        }
-        svg {
-          fill: $content-background-color;
-        }
-      }
-    }
     .nav-title {
       font-size: initial;
     }
   }
+  */
 
 }
 
