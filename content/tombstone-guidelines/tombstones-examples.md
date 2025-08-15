@@ -259,6 +259,22 @@ The following examples come from current and past tombstone labels. We've indica
 {% endaccordion %}
 
 {% accordion '## The Kirkland[^1]' %}
+
+{% figure 'kirkland-1' %}
+
+- includes English translation of Italian word in title
+- includes manufacturer in addition to artist, located beneath the medium line
+- credit line indicates that it was originally part of Vance Kirkland's collection and not acquired by the museum at a later date
+
+{% figure 'kirkland-2' %}
+
+- to be consistend with other labels in the case, includes "unknown manufacturers"
+- multiple objects indicated with shortened credit lines
+
+{% figure 'kirkland-3' %}
+
+- to indicate that the artist did not make the wooden lamp itself, medium line indicates "found wood"
+
 {% endaccordion %}
 
 {% accordion '## Western American Art' %}
@@ -282,6 +298,6 @@ The following examples come from current and past tombstone labels. We've indica
 
 ## Notes
 
-[^1] According to Chicago Manual of Style, "The Kirkland" is alphabetized by "The" and not "Kirkland" because "The" is officially part of the name. It's like The Hague.
+[^1] According to *The Chicago Manual of Style*, "The Kirkland" is alphabetized by "The" and not "Kirkland" because "The" is officially part of the name. It's like The Hague.
 
 {% endbackmatter %}

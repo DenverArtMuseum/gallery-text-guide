@@ -242,3 +242,19 @@ figure_list:
     src: figures/object-title.jpg
     caption: Eldon Dedini, "Still-Life of New Mexican Grilled Quail," *The New Yorker*, August 5, 1991.
     alt: 'A black-and-white illustration of a balding man in suit holding his hat behind his back. He stands in front a still life painting haning on the wall and looks at the label to its right. The caption reads: Still-Life of New Mexican Grilled Quail with Cilantro and Fennel-Flecked Confit.'
+  
+  - id: 'kirkland-1'
+    src: figures/kirkland-1.jpg
+    alt: "to do"
+  
+  - id: 'kirkland-2'
+    src: figures/kirkland-2.jpg
+    alt: "to do"
+  
+  - id: 'kirkland-3'
+    src: figures/kirkland-3.jpg
+    alt: "to do"
+  
+  - id: 'timeline'
+    src: figures/timeline.jpg
+    alt: 'a timeline of the writing and production process. It begins at the bottom left with a blue horizontal line indicating Curator writes and CA compiles tombstones. At the end of the line is a purple dot and a purple line moving up and to the left. This line indicates the timing for the IS review, Editing and approval, and translation. At the end of this line is an orange dot, and an orange line moves horizontally to the write. Orange dots indicate Label design and Proof deisgned labels. At the end of this line is a green dot, and a green lines moves up and to the right and ends with a large yellow star. The green dot indicates Production, and the yellow star Labels on the Wall/exhibition opens.'

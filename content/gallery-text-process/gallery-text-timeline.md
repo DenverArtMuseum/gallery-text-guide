@@ -6,12 +6,11 @@ order: 802
 toc: false
 ---
 
-Each project’s timeline will be different, but many projects roughly follow a timeline like this:
+Each project’s timeline will be different, but most projects follow this timeline:
 
-Curatorial content complete: 3.5–5 months before exhibition opens
-IS review: 1–2 weeks 
-Editing and Director/outside stakeholder approval: 2–4 weeks after IS review
-Translation: 3–4 weeks after text approved
-Design: 2–3 weeks
-Designer proofs: 2–3 weeks before production
-Production: 4 weeks before the exhibition opens 
+- Curatorial content complete: 3.5 to 5 months **before** exhibition opens
+- Review, editing, approval, and translation: 6 to 10 weeks 
+- Design: 4 to 6 weeks
+- Production: 4 weeks before exhibition opens 
+
+{% figure 'timeline' %}
