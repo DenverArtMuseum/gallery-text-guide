@@ -207,6 +207,9 @@ The following examples come from current and past tombstone labels. We've indica
 
 {% endaccordion %}
 
+{% accordion '## Modern and Contemporary Latin American Art' %}
+{% endaccordion %}
+
 {% accordion '## Photography' %}
 
 {% figure 'photo-1' %}
@@ -255,6 +258,9 @@ The following examples come from current and past tombstone labels. We've indica
 
 {% endaccordion %}
 
+{% accordion '## The Kirkland[^1]' %}
+{% endaccordion %}
+
 {% accordion '## Western American Art' %}
 
 {% figure 'piwaa-1' %}
@@ -271,3 +277,11 @@ The following examples come from current and past tombstone labels. We've indica
 - in the credit line, “Funds from” is enough to indicate that this now belongs to the DAM and not the Harmsen Collection
 
 {% endaccordion %}
+
+{% backmatter %}
+
+## Notes
+
+[^1] According to Chicago Manual of Style, "The Kirkland" is alphabetized by "The" and not "Kirkland" because "The" is officially part of the name. It's like The Hague.
+
+{% endbackmatter %}

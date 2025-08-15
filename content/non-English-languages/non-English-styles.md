@@ -7,6 +7,10 @@ toc: false
 
 Styles and formatting might depend on the original language or the frequency of use in an exhibition, but generally we follow these guidelines:
 
+{% accordion '## Artist/Maker Terms' %}
+If the culture uses a word other than *artist*, you can use that word instead—e.g., Khipucamayoc (Inca quipu-maker)—as long as that word is explained in an extended label or nearby section text.
+{% endaccordion %} 
+
 {% accordion '## Italicization' %}
 Non-English words in gallery texts are usually set in italics only on the first mention. See the [DAM Style Guide](https://pulse.denverartmuseum.org/pages/viewpage.action?spaceKey=PUB&title=Denver+Art+Museum+Style+Guide) and the [*Chicago Manual of Style*](https://www.chicagomanualofstyle.org/book/ed17/part2/ch07/psec053.html). 
 
@@ -15,10 +19,6 @@ Non-English words in gallery texts are usually set in italics only on the first 
 - For terms that may be less familiar to our visitors, italicize and define the word or phrase on first use. Later uses should be set in roman. This is true for gallery texts, but let frequency of occurrence and how central the term is be your guide for catalogs (and work with your publication project manager to make such decisions).
 {% endaccordion %}
 
-
-{% accordion '## Artist/Maker Terms' %}
-If the culture uses a word other than *artist*, you can use that word instead—e.g., Khipucamayoc (Inca quipu-maker)—as long as that word is explained in an extended label or nearby section text.
-{% endaccordion %} 
 
 {% accordion '## Proper Names' %}
 are not italicized (ex: Académie Julian, Prix de Rome, etc.). We use accents on capital letters (École des Beaux-Arts).

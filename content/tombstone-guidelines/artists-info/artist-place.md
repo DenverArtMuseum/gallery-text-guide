@@ -14,7 +14,7 @@ American, born 1942 in Bulgaria
 American, born in Germany, 1935–2004
 {% endaccordion %}
 
-{% accordion '## Place + Tribal/Cultural Affiliation' %}
+{% accordion '## Place with Tribal/Cultural Affiliation' %}
 
 For named Indigenous artists, if helpful, add a place where they worked in addition to their tribal or cultural affiliation. If there is any possibility that culture might be confused with place, add a helpful word like *tribe* (only if accurate for North American artists) or *culture* (when appropriate for African artists). Do not use *tribe* for African artists. See the [DAM Style Guide](https://pulse.denverartmuseum.org/display/PUB/Denver+Art+Museum+Style+Guide#DenverArtMuseumStyleGuide-T) on the use of *tribe*.
 

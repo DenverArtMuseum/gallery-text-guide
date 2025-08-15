@@ -11,28 +11,6 @@ Use full inclusive numbers for life dates, connected with an en dash (the middle
 
 If an artist is still living: Born 1989 or born 1989, depending on the format of other information.
 
-{% accordion '## Unknown Dates & Approximate Dates' %}
-For artists (named or unnamed) whose dates are unknown, it is preferable to indicate when that artist was active (based on the object date, if known) than to indicate *dates unknown*. It may also be appropriate to list a place with the dates. 
-
-### Examples        
-Active 1647–1668
-Active 1460s
-Active in Spain, 1600s
-Active about 1480–1510 in Florence
-
-If a date is in question, e.g., the artist was born in 1786 or 1788, there are various ways to style, but generally, 1786/1788 works well.
-
-If we only know approximate dates: About 1647–1712, 1647–about 1712. Don’t use *circa*, *c.*, or *ca.* on labels.  (They can be used in catalogs, though.)
-
-{% endaccordion %}
-
-{% accordion '## Company as Artist' %}
-When a company is the artist, give the “life” dates of the company along with its location.
-### Example          
-Strobridge Lithographing Company
-Cincinnati, Ohio, 1867–1960
-{% endaccordion %}
-
 {% accordion '## Multiple Artists and Attributions' %}
 
 ### More than one artist
@@ -82,3 +60,26 @@ About 1865
 Drawing after a painting by Anthonis Mor (about 1517–1576/1577)
 
 {% endaccordion %}
+
+{% accordion '## Unknown Dates & Approximate Dates' %}
+For artists (named or unnamed) whose dates are unknown, it is preferable to indicate when that artist was active (based on the object date, if known) than to indicate *dates unknown*. It may also be appropriate to list a place with the dates. 
+
+### Examples        
+Active 1647–1668
+Active 1460s
+Active in Spain, 1600s
+Active about 1480–1510 in Florence
+
+If a date is in question, e.g., the artist was born in 1786 or 1788, there are various ways to style, but generally, 1786/1788 works well.
+
+If we only know approximate dates: About 1647–1712, 1647–about 1712. Don’t use *circa*, *c.*, or *ca.* on labels.  (They can be used in catalogs, though.)
+
+{% endaccordion %}
+
+{% accordion '## When a Company Is the Artist' %}
+When a company is the artist, give the “life” dates of the company along with its location.
+### Example          
+Strobridge Lithographing Company
+Cincinnati, Ohio, 1867–1960
+{% endaccordion %}
+

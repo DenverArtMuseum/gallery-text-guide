@@ -42,17 +42,7 @@ Note that there is no reason to indicate *Unrecorded Hopi/Wari/Maya artist*.
 Curators may have specific reasons for using or not using the words *artist*, *designer*, or *maker*. If terms like *weaver*, *sculptor*, or *leatherworker* are appropriate, these can be used to convey a little more information to the reader, provided the term will be known to our audience. See also ["Non-English Language Styles"](/non-English-languages/non-English-styles/) for other examples.
 {% endaccordion %}
 
-{% accordion '## Manufacturer, etc. in Addition to Artist' %}
-
-Typically, the best place for the manufacturer is after the medium line. It is okay to drop company types, e.g., Inc., S. p. A., Srl, on labels. Use *manufactured by* only if the object is mass produced. If an object is made in limited quantities, use *made by*.
-
-### Examples
-Manufactured by Herman Miller, Zeeland, Michigan
-Manufactured by Gorham Manufacturing Company, Providence, Rhode Island
-Made by David Bohnoff, American, born 1968
-{% endaccordion %}
-
-{% accordion '## Artist/Designer Plus Maker' %}
+{% accordion '## Artist/Designer + Maker' %}
 List each separately as you would individual artists and indicate their role.
 
 ### Example
@@ -81,4 +71,14 @@ French, born in Algeria, 1936–2008
 House of Dior
 Established 1947
 
+{% endaccordion %}
+
+{% accordion '## Manufacturer + Artist' %}
+
+Typically, the best place for the manufacturer is after the medium line. It is okay to drop company types, e.g., Inc., S. p. A., Srl, on labels. Use *manufactured by* only if the object is mass produced. If an object is made in limited quantities, use *made by*.
+
+### Examples
+Manufactured by Herman Miller, Zeeland, Michigan
+Manufactured by Gorham Manufacturing Company, Providence, Rhode Island
+Made by David Bohnoff, American, born 1968
 {% endaccordion %}

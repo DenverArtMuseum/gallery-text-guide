@@ -9,7 +9,7 @@ For in-gallery comparative illustrations (comp images) and catalog images, we ty
 
 We typically don’t include an artist’s nationality in captions, but we could if relevant. If relevant, include an artist’s tribal or cultural affiliation.
 
-## Catalog Captions
+{% accordion '## Catalog Captions' %}
 
 The format for captions in catalogs can range widely. When objects are reproduced as plates (whole-page images), sometimes captions take a form that resembles a tombstone. If full details are given in an exhibition checklist, these captions may include only selected information. Copublishers may have particular caption styles/formats we are required to follow.
 
@@ -25,7 +25,9 @@ Aztec artist, *Maize Goddess Chicomecoatl*, central Mexico, 1400–1519. Volcani
 
 Ason Yellowhair (about 1913–2013, Navajo, Teesto, Navajo Reservation, Arizona), *Bird and Cornstalk Rug*, 1983. Dyed wool, 7 ft. 10 in. × 10 ft. 11 in (2.4 × 3.3 m). The Gloria F. Ross Collection of Contemporary Navajo Weaving at the Denver Art Museum, 1984.4.
 
-## Cutline Captions for MarComm
+{% endaccordion %}
+
+{% accordion '## Cutline Captions for MarComm' %}
 
 The Marketing and Communication department (MarComm) and the online collection catalog use the content of the Cutline Caption field in the Copyright tab in ARGUS to generate captions. Cutline captions appear directly below an image. In journalism, they are short descriptions of the photograph, e.g., “Original works by acclaimed Denver-born painter Jordan Casteel are installed behind a protective barrier at the Sie Welcome Center on Oct. 7, 2021. (Photo by Rebecca Slezak/The Denver Post).”
 
@@ -40,7 +42,11 @@ Mary Abbot, *All Green*, 1954. Oil paint on linen; 49 × 44 in. Denver Art Museu
 
 Thomas E. Warren, *Centripetal Spring Side Chair*, about 1849. Painted cast iron and steel, wood, and original upholstery; 21 1/2 × 18 7/8 × 20 1/2 in. Manufactured by American Chair Company, Troy, NY. Denver Art Museum: Funds from DAM Yankees, 1989.91.
 
-## Dimensions
+{% endaccordion %}
+
+## Caption Parts
+
+{% accordion '### Dimensions' %}
 We don’t include dimensions on tombstones in the galleries because the size of the work is evident when standing in front of it. If helpful for a comp image, we can include the dims in the caption. We also use dims in catalog captions/exhibition checklists (for both works in the exhibition and comp images) and in MarComm cutline captions. We always use inches (in.) and, if style and space permit, include centimeters (cm) in parentheses. 
 
 For 3-D works: height × width × depth
@@ -60,7 +66,9 @@ In some cases, exact dimensions might not be available or practical to include.
   31 × 76¼ in. (top portion); 26½ × 24 in. (bottom portion)
 - If it’s an installation with unmeasurable dims: Dimensions variable
 
-## Fractions
+{% endaccordion %}
+
+{% accordion '### Fractions' %}
 In catalogs, we usually set fractions as character fractions and eliminate the space in between (7⅝). MarComm does not use character fractions and uses a space in between (7 5/8). MarComm does not include centimeters in their captions.
 
 Simplify fractions to halves, quarters, and eighths only. Do not use thirds or fifths. If helpful, Publications has a handy fraction/decimal converter/rounder. 
@@ -71,8 +79,13 @@ Simplify fractions to halves, quarters, and eighths only. Do not use thirds or f
 ### MarComm example
 9 5/8 × 5 1/4 × 2 in.
 
-## Centimeters
+{% endaccordion %}
+
+{% accordion '### Centimeters' %}
 Round to one decimal place. If the decimal rounds to zero, drop the digit and the decimal point (6 cm not 6.0 cm). The abbreviation for centimeter is cm without a period.
 
-## Copyright and Source Information
+{% endaccordion %}
+
+{% accordion '### Copyright and Source Information' %}
 For in-gallery comp images, we usually include the copyright information and/or the source of the image in the caption. For catalog captions, this information can be included in captions, but it can also be collated on a separate page in the catalog’s back matter. The editor and/or the rights and reproduction manager make this decision.
+{% endaccordion %}
