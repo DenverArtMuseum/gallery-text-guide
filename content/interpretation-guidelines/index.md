@@ -11,3 +11,11 @@ order: 400
 By following Serrell’s definition of interpretive text, we’re making messages useful to visitors. We’re giving them something to do—to agree, disagree, draw conclusions, or make discoveries. Make your interpretive text a two-way street, not one-way communication from you to the reader.
 
 {% figure 'interpretive-guidelines-1' %}
+
+{% backmatter %}
+
+## Notes
+
+[^1] Beverly Serrell, *Exhibit Labels: An Interpretive Approach*, 2nd ed. (Rowman & Littlefield, 2015), 19. 
+
+{% endbackmatter %}
