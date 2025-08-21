@@ -1,23 +1,9 @@
 ---
-title: Gallery Text Content
+title: Writing Tips for Gallery Text
 layout: essay
 order: 501
 toc: false
 ---
-
->The ability to simplify means to eliminate the unnecessary so that the necessary may speak.—Hans Hofmann (painter, 1880–1966)
-
-In our visitor study of the 2022 Martin Building reinstallation, we found that visitors are most engaged when exhibition content prompts them to:
-- Make connections
-- Learn something new
-- Be surprised
-- Evoke memories
-- Reflect on a variety of diverse objects and voices
-- Bridge past and present
-
-Keep in mind that special exhibition text might be more experimental than what we find in permanent galleries.
-
-## Writing Tips to Keep in Mind . . . Because the editor will, too!
 
 - Write as you speak. Try reading your text out loud.
 - Words like *you* and *your* reach out to readers. Words like *we* and *our* put a friendly face on the museum. 

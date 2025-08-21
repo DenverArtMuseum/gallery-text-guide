@@ -9,12 +9,12 @@ toc: false
 
 Studies prove that people read more and stay in an exhibition longer if the labels are short and clear. We learned in our [2022 Martin Building evaluation](/downloads/martin-evaluation/) that visitors can feel overwhelmed when we provide too much information. Instead of long, complex labels, help the visitor learn something new with clear, focused text that tells a single story. Paradoxically, including less information increases the amount that visitors can and will absorb.[^1]
 
-| Gallery Text Type | Word Count | Purpose |
+| Gallery Text Type | Word Count* | Purpose |
 | ----------------- | ---------- | ------- |
-| Intro Text | No more than 150 words* | Introduces viewers to the Big Idea and important themes. It sets the stage for what follows. It may also contain information that would otherwise appear on every label, e.g.,  a credit line, collection, etc. |
-| Section Texts | No more than 150 words* | Gives viewers an overview of a gallery/section—what connections can viewers make between the artworks grouped together here? What more detailed context might help flesh out the Big Idea? |
-| Subsection/Group Labels | No more than 100 words* | Connects 2 or 3 works of art within a section without having extended labels for each. |
-| Extended Labels** | No more than 75 words* | Helps viewers make sense of a single artwork, sparks a question, or clarifies something puzzling. Each also relates to the Big Idea.|
+| Intro Text | No more than 150 words | Introduces viewers to the Big Idea and important themes. It sets the stage for what follows. It may also contain information that would otherwise appear on every label, e.g.,  a credit line, collection, etc. |
+| Section Texts | No more than 150 words | Gives viewers an overview of a gallery/section—what connections can viewers make between the artworks grouped together here? What more detailed context might help flesh out the Big Idea? |
+| Subsection/Group Labels | No more than 100 words | Connects 2 or 3 works of art within a section without having extended labels for each. |
+| Extended Labels** | No more than 75 words | Helps viewers make sense of a single artwork, sparks a question, or clarifies something puzzling. Each also relates to the Big Idea.|
 | Tombstones | n/a | Gives basic identifying information about an object (see [Tombstone Guidelines](/tombstone-guidelines/) for formatting and guidelines). All objects in an exhibition have tombstone information.|
 
 ### * A Note About Word Counts[^2]
