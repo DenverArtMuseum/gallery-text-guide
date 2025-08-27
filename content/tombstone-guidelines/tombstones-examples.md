@@ -7,7 +7,9 @@ toc: false
 
 Every collection (and exhibition) will have preferred conventions and even unique circumstances. Our goal is to make this information as standard as possible across collections, so visitors will know what to expect when reading tombstones no matter which gallery they are in.
 
-The following examples come from current and past tombstone labels. We've indicated when unique information is given as well as changes we might make if given the opportunity.
+Ideally, the information and wording on tombstone labels match what is in ARGUS and, thus, in the Online Collection. Given ARGUS conventions, though, this might not always be the case. Our goal is to have gallery labels follow DAM style and be as legible as possible to visitors.
+
+The following examples come from current and past tombstone labels. We've indicated when unique information is given as well as changes we should and might make if given the opportunity.
 
 {% accordion '## Architecture and Design' %}
 
