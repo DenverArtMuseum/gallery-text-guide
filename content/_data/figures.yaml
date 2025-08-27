@@ -91,143 +91,143 @@ figure_list:
   
   - id: 'photo-2'
     src: figures/photo-2.jpg
-    alt: "To do"
+    alt: "A designed tombstone label that reads: Eliot Porter, American, 1901-1990, Lichen-Covered Boulder, between San Javier and Comondú, Baja California, March 9, 1964. Dye transfer print. Gift of Diane Wolf, 1982.139.29."
   
   - id: 'photo-3'
     src: figures/photo-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Left to right, Dizquierda a derecha: Zig Jackson, Mandan, Hidatsa, and Arikara, born 1957. From the series Entering Zig's Indian Reservation: Hutchinson Island, Georgia, 1999. Gelatin silver print. Buffalo Enclosure, Golden Gate Park, San Francisco, California, 1997, printed later. Inkjet print. Amon Carter Museum of American ARt, Fort Worth, Texas, P2021.3, P2021.4."
   
   - id: 'ad-1'
     src: figures/ad-1.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Charles Eames, American 1907-1978. Ray Eames, American 1912-1988. Side Chair (model DCM), 1946. Molded plywood with zebrawood veneer, chrome-plated steel, and rubber. Manufactured by Herman Miller, Zeeland, Michigan. Funds from 1994 Collectors' Choice, 1995.120."
   
   - id: 'ad-2'
     src: figures/ad-2.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Bottom: Domus Flatware, about 1956. Stainless steel. Manufactured by Krupp Italiana, Milan. Gift of Dung Ngo, 2014.121.1-5."
   
   - id: 'ad-3'
     src: figures/ad-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: La Pierre Manufacturing Company, New York and Newark, New Jersey, active 1885-1929. Vase, about 1900. Glass with silver overlay. Funds in memory of Earl M. Kipp from his friends, 1985.349."
   
   - id: 'africa-1'
     src: figures/africa-1.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Attributed to Olowe of Ise, Yoruba culture, Nigera, 1860-1936. Epa Mask with Jangunjagun (Warrior) and Captive, late 1800s-early 1900s. Carved and painted wood. Funds by exchange, 2006.27."
   
   - id: 'africa-2'
     src: figures/africa-2.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Bamana artist, Mali. Female Chi Wara Headdress, before 1960. Wood. Anonymous gift, 2001.938."
   
   - id: 'africa-3'
     src: figures/africa-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: El Anatsui, Ewe culture, born 1944 in Ghana, lives and works in Nigeria. Rain Has No Father?, 2008. Found bottle tops and copper wire. Funds from Native Arts acquisition funds, U.S. Bank, Richard and Theresa Davis, Douglas Society, Denver Art Museum Volunteer Endowment, Alex Cranberg and Susan Morris, Geta and Janice Asfaw, Saron and Daniel Yohannes, Lee McIntire, Milroy and Sheryl Alexander, Dorothy and Richard Campbell, Wayne Carey and Olivia Thompson, Morris Clark, Rebecca H. Cordes, Kenneth and Rebecca Gart, Tim and Bobbi Hamill, Kalleen and Robert Malone, Meyer and Geri Saltzman, Ann and Gerry Gaul, Mery Ellen and Thomas Williams, Nancy and James Williams, Forrest Cason, First WEstern Trust Bank, Howard and Sandy Gelt, Gene Osborne, Boettcher Foundation, John and Eve Glesne, The Schlegel White Foundation, Jeffrey and Nancy Balter, and Tamara Banks, 2008.891."
   
   - id: 'aaa-1'
     src: figures/aaa-1.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Unknown Olmec artist, Gulf Coast region, Mexico. Standing Figure with Sprounting Plant Emerging from Head, 1000-400 BCE. Greenstone. Furnds from 1984 Collectors' Choice, 1985.14."
   
   - id: 'aaa-2'
     src: figures/aaa-2.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Unknown artist, Colima region, Mexico. Danding Dog, Comala style, about 300 BCE-300 CE. Slip-painted ceramic. Gift of Laurence DiRosario, 1970.292."
   
   - id: 'aaa-3'
     src: figures/aaa-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Unknown artist, Mexico or Guatemala. Olmec-Style Standing Figurine, about 200 BCE-200 CE. Greenstone. Gift of the Collection of Frederick and Jan Mayer, 1988.161."
 
   - id: 'asia-1'
     src: figures/asia-1.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Writst Rest in Form of a Musical Instrument (qin), China. 1800s, Qing dynasty (1644-1911). Bamboo. Lutz Bamboo Collection at the Denver Art Museum: Gift of Walter and Mona Lutz, 1987.330."
 
   - id: 'asia-2'
     src: figures/asia-2.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Box, China. Qianlong period (1736-1795), Qing dynasty (1644-1911). Lacquer on wood. Walter C. Mead Collection at the Denver Art Museum, 1933.9A-B."
 
   - id: 'asia-3'
     src: figures/asia-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Calligraphy by Otagaki Rengetsu, name rendered in Japanese characters, 1791-1875. Painting by Wanda Gesshin, name rendered in Japanese characters, 1800-1870. Stag and Poem, about 1865-70. Ink on paper. 2018.245. "
 
   - id: 'eaa-1'
     src: figures/eaa-1.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Gustave Caillebotte, French, 1848-1894. The Fields, Plains of Gennevilliers, Study in Yellow and Green, title in French, about 1884. Oil paint on canvas. Frederic C. Hamilton Collection, bequeathed to the Denver Art Museum."
 
   - id: 'eaa-2'
     src: figures/eaa-2.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Thomas Sully, American, born in England, 1783-1872. The Lost Child, 1837. Oil paint on panel. The T. Edward and Tullah Hanley Memorial Gift to the People of Denver and the area, 1974.412."
 
   - id: 'eaa-3'
     src: figures/eaa-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Jacopo del Casentino, Italian (Florence), 1297-after 1349. Madonna and Child Enthroned with Saints and Angels; Nativity and Crucifixion, about 1340. Tempera paint on panel. Simon Guggenheim Memorial Collection at the Denver Art Museum, 1958.99."
 
   - id: 'iaona-1'
     src: figures/iaona-1.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Nunivak Cup'ig artist, Nunivak Island (Nuniwar), Alaska. Mask, title translated to Cup'ig, 1952. Painted wood, feathers, sinew, and wire. Native Arts acquisition funds, 1952.381. "
 
   - id: 'iaona-2'
     src: figures/iaona-2.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: David P. Bradley, Chippewa, born 1954, New Mexico. Land O Bucks, Land O Fakes, Land O Lakes, 2006. Acrylic paint on paper over wood. Native Arts acquisition funds, 2010.396."
 
   - id: 'iaona-3'
     src: figures/iaona-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Ancestral Puebloan artist. Jar, Pueblo 3 period, 1150-1300. Painted ceramic. Gift of Charles MacAllister Wilcox, 1930.110."
 
   - id: 'laa-1'
     src: figures/laa-1.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Unknown artist. Strike-a-Light, title translated into Spanish. Peru or Bolivia, 1700s. Silver and iron. Bequest of Robert J. STroessner, 1992.73."
 
   - id: 'laa-2'
     src: figures/laa-2.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Gaspar Munoz de Salazar, Mexican, active early 1700s. Mystic Dinner (Dona Guiomar of Ulloa, Saint Teresa of Avila, Saint Peter of Alcantara, Christ), Mexico, about 1730. Oil paint on canvas. Gift of the Collection of Frederick and Jan Mayer, 2015.542."
 
   - id: 'laa-3'
     src: figures/laa-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Felipe Santiago Gutierrez, Mexican, 1824-1904. Portrait of an Old Man. Columbia, 1873-75. Oil paint on paper laid on canvas. Gift of the Stapleton Foundation of Latin American Colonial Art, made possible by the Renchard Family, 1990.559."
 
   - id: 'mca-1'
     src: figures/mca-1.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: David Schnell, German, born 1971. German word for Prospect (Prospect), 2005. Oil paint on canvas. Funds from the Alliance for Contemporary Art in Honor of Dianne Perry Vanderlip."
 
   - id: 'mca-2'
     src: figures/mca-2.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Mary Carlson, American, born 1951. She's so good ... You Don't Even Know She's There, 1992-93. Nylon veil. Gift of Polly and Mark Addison, 2015.250."
 
   - id: 'mca-3'
     src: figures/mca-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Ingar Dragset, born 1969, Trondheim, Norway; lives and works in Berlin. Michael Elmgreen, Born 1961, Copenhagen, Denmark; lives and works in Berlin. 24 Hours. 2003. Roll-up doorn, neon sign, and tin garbage can. Gift from Vicki and Kent Logan to the Collection of the Denver Art Museum, 2015.636A-G."
 
   - id: 'oceania-1'
     src: figures/oceania-1.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Asmat artist, West Papua, New Guinea, Indonesia. Bis Memorial Pole, 1900s. Painted wood and fiber. Gift of Mr. and MRs. George G. Anderman, 1991.976."
 
   - id: 'oceania-2'
     src: figures/oceania-2.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Marshallese artist, Marshall Islands. Hand-Woven Purse with Turtle Shell, mid-1900s. Coconut and/or pandanus fiber and turtle shell. Gift of Allan Ronnie Gerard, 2022.154."
 
   - id: 'oceania-3'
     src: figures/oceania-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Marquesan artist, French Polynesia. Ti'i (Stone Deity Figure), about 1800-50. Lava stone. Gift of Vincent and Mary Price, 1949.4545."
 
   - id: 'piwaa-1'
     src: figures/piwaa-1.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Thomas Moran, American, born in England, 1837-1926. Indian Pueblo of Laguna, New Mexico, 1905. Oil paint on canvas. Funds from Henry Roath, 2020.195."
 
   - id: 'piwaa-2'
     src: figures/piwaa-2.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Marsden HArtley, American, 1877-1943. New Mexico Recollection #6, 1922. Oil paint on canvas. William Sr. and Dorothy Harmsen Collection at the Denver Art Museum, 2001.455."
 
   - id: 'piwaa-3'
     src: figures/piwaa-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Gene Kloss (born Alice Geneva Glasier), American, 1903-1996. In the Rio Grande Gorge, about 1950. Oil paint on canvas. Funds from William Sr. and Dorothy Harmsen Collection by exchange, 2018.33."
 
   - id: 'taf-1'
     src: figures/taf-1.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Karl Lagerfeld for Chanel, Paris. Skirt Suit. Haute Couture Spring-Summer 1990. Wool jacket; silk chiffon skirt. Gift of Susan Gutfreund, 2020.339A-D. Prototype (original runway piece)."
 
   - id: 'taf-2'
     src: figures/taf-2.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Carrutos Coat. Made in collaboration with Santiago Grandados Cuevas and Jesus Rosas, Sahuayo, Michoacan. Spanish words for work clothes (Work Clothes) Collection, Fall-Winter 2022. Miniature metal carriages on wool."
 
   - id: 'taf-3'
     src: figures/taf-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads: Khamseh Lion Rug, Southwestern Iran. 1800s. Hand-knotted wool pile; wool warp and weft. Private collection."
   
   - id: 'interpretive-video'
     src: figures/interpretive-video.jpg
@@ -245,15 +245,15 @@ figure_list:
   
   - id: 'kirkland-1'
     src: figures/kirkland-1.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads:"
   
   - id: 'kirkland-2'
     src: figures/kirkland-2.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads:"
   
   - id: 'kirkland-3'
     src: figures/kirkland-3.jpg
-    alt: "to do"
+    alt: "A designed tombstone label that reads:"
   
   - id: 'timeline'
     src: figures/timeline.jpg
