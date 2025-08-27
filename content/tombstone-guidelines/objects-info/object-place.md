@@ -5,7 +5,9 @@ order: 754
 toc: false
 ---
 
-Some departments, like Latin American Art and Arts of the Ancient Americas, include an object’s place to help orient the visitors. In certain cases, it may be wise to be more specific than just naming a country—for example, we might name the city/country or the region/country. We may even have three elements on occasion, though this is the limit. When we do have three elements, at least one should have a qualifier to help visitors understand what the sequence is (e.g., a word like *province*, *region*, or *peninsula*) if the names are likely to be unfamiliar to our visitors. Always list from smallest to largest: city, state, country.
+Some departments, like Latin American Art, Arts of the Ancient Americas, and Native Arts, include an object’s place to help orient the visitors. In certain cases, it may be wise to be more specific than just naming a country—for example, we might name the city/country or the region/country. We may even have three elements on occasion, though this is the limit. When we do have three elements, at least one should have a qualifier to help visitors understand what the sequence is (e.g., a word like *province*, *region*, or *peninsula*) if the names are likely to be unfamiliar to our visitors. Always list from smallest to largest: city, state, country. In general, we want the place to be the most legible and understandable for visitors without being misleading.
+
+Also, just because we know an object was made by an artist/maker in a certain tribe, culture, or nation, we don't always know the place it was made. Do not assume an object's place based solely on the identity of the artist/maker.
 
 ### Examples        
 Azuero Peninsula, Pacific region, Central Panama 
@@ -19,7 +21,7 @@ For a list of national and international cities that don’t need to be accompan
 For romanizing Korean place names, we adhere to the [Revised Romanization of Korean](https://www.korean.go.kr/front_eng/roman/roman_01.do), approved in 2000 by Korea's Ministry of Culture and Tourism.
  
 {% accordion '## Collected, Recovered, or Acquired by in Addition to Place Made' %}
-Additional information can tell a lot about an object’s journey. As with situations where we have a manufacturer in addition to artist, make smart graphic choices to keep the information from appearing overwhelming. Also be clear about why we are including such information and do it in terms a lay audience understands—collected is vague and not likely to be understood—and if you are naming a person because he or she is well known in the field, let readers know this. Including such detailed information is at the curator’s discretion. 
+Additional information can tell a lot about an object’s journey. As with situations where we have a manufacturer in addition to artist, make smart graphic choices to keep the information from appearing overwhelming. Also, be clear about why we are including such information and do it in terms a lay audience understands—collected is vague and not likely to be understood—and if you are naming a person because he or she is well known in the field, let readers know this. Including such detailed information is at the curator’s discretion. 
 
 If it’s appropriate to include an object’s full provenance, consult with the managing editor and senior provenance researcher to discuss how best to communicate this history with the viewer.
 

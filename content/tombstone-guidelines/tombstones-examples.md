@@ -191,6 +191,7 @@ The following examples come from current and past tombstone labels. We've indica
 {% figure 'mca-1' %}
 
 - non-English title with English translation
+- Change: *Honor* in the credit line should lowercase: honor.
 
 {% figure 'mca-2' %}
 
@@ -221,7 +222,7 @@ The following examples come from current and past tombstone labels. We've indica
 
 - very specific date
 - date and medium share line to save space 
-- Possible change: comma instead of semicolon and lowercase *dye*. In general, we avoid semicolons on labels in tombstones and extended text.
+- Changes: 1. comma instead of semicolon and lowercase *dye*. In general, we avoid semicolons on labels in tombstones and extended text. 2. Per new rules in the 18th edition of *Chicago Manual of Style*, *between* in the title should be capped.
 
 {% figure 'photo-3' %}
 
