@@ -5,11 +5,11 @@ order: 401
 toc: false
 ---
 
-At the DAM, every exhibition will have a unique Big Idea and visitor experience goals that encompass its overall interpretative program. Interpretive strategies—which includes not only gallery text but also audio, video, interactive components, live programming, learning lounges, family games and interactives, and exhibition catalogs—work together to tell the complete story. Remember, not all strategies will be used in every exhibition. And no one interpretive strategy will be meaningful or useful to all visitors, nor can one strategy do everything.
+At the DAM, every exhibition will have a unique Big Idea and Visitor Experience Goals that encompass its overall interpretative program. Interpretive strategies—which includes not only gallery text but also audio, video, interactive components, live programming, learning lounges, family games and interactives, and exhibition catalogs—work together to tell the complete story. Remember, not all strategies will be used in every exhibition. And no one interpretive strategy will be meaningful or useful to all visitors, nor can one strategy do everything.
 
 {% accordion '## The Big Idea' %}
 
-An interpretive program for an exhibition should start with a Big Idea—a short, memorable statement of an exhibition’s scope and purpose. It is an important tool that keeps the project planning team focused and helps you decide what stories to tell (you can’t say it all). The project team, particularly the interpretive specialist and the curator, should craft and agree upon the Big Idea early in the planning process. Some DAM examples:
+An interpretive program for an exhibition should start with a Big Idea—a short, memorable statement of an exhibition’s scope and purpose. It is an important tool that keeps the project planning team focused and helps you decide what stories to tell (you can’t tell thm all). The project team, particularly the interpretive specialist and the curator, should craft and agree upon the Big Idea early in the planning process. Some DAM examples:
 
 {% figuregroup '3', 'big-idea-1, big-idea-2, big-idea-3' %}
 
