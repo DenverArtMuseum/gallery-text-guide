@@ -211,6 +211,29 @@ The following examples come from current and past tombstone labels. We've indica
 {% endaccordion %}
 
 {% accordion '## Modern and Contemporary Latin American Art' %}
+
+{% figure 'mclaa-1' %}
+
+- Nationality and medium lines are translated into Spanish. Note that in Spanish, a hyphen and not an en dash is used to separate years.
+
+- The original title is French and so translated into English and Spanish. It was decided not to italicize non-English words in order to give them all equal weight.
+
+- No credit line indicated on tombstone label because all objects were loaned by the Foxes, which was indicated on the introduction panel.
+
+{% figure 'mclaa-2' %}
+
+- No artist or credit line given because all works in the exhibition were by the same artist and came from the same collection.
+
+- Spanish title, which is the given title, is listed before English title and not italicized.
+
+{% figure 'mclaa-3' %}
+
+- Original title is a made-up word by the artist, so we chose not to translate it into English.
+
+- An explanation of part of the medium line is given in parentheses.
+
+- No credit line is indicated because all objects in the exhibition came from the same collection.
+
 {% endaccordion %}
 
 {% accordion '## Photography' %}

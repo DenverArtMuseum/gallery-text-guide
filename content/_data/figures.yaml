@@ -258,3 +258,15 @@ figure_list:
   - id: 'timeline'
     src: figures/timeline.jpg
     alt: 'a timeline of the writing and production process. It begins at the bottom left with a blue horizontal line indicating Curator writes and CA compiles tombstones. At the end of the line is a purple dot and a purple line moving up and to the left. This line indicates the timing for the IS review, Editing and approval, and translation. At the end of this line is an orange dot, and an orange line moves horizontally to the write. Orange dots indicate Label design and Proof deisgned labels. At the end of this line is a green dot, and a green lines moves up and to the right and ends with a large yellow star. The green dot indicates Production, and the yellow star Labels on the Wall/exhibition opens.'
+  
+  - id: 'mclaa-1'
+    src: figures/mclaa-1.jpg
+    alt: 'A designed tombstone label that reads: Jesus Rafael Soto, Venezuelan, 1923-2005. The nationality is then translated into Spanish. The title is given in French, English, and Spanish: Color on Black. 1996. Wood, paint, and mixed media. The medium line is then translated into Spanish.'
+  
+  - id: 'mclaa-2'
+    src: figures/mclaa-2.jpg
+    alt: 'A designed label that reads: Title in Spanish, then in English: Tunnel. 2003. Medium and duration in Spanish. Video with sound, duration: 6 min. 4 sec.'
+
+  - id: 'mclaa-3'
+    src: figures/mclaa-3.jpg
+    alt: "A designed label that reads: Carlos Cruz-Diez, Venezuelan, 1923-2019. Then the nationality translated into Spanish. Physichromie 1441 followed by the title translated into Spanish. 2005. Digital print on aluminum (chromatography) with plastic inserts. The medium line is then translated into Spanish."
