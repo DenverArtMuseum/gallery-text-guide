@@ -39,11 +39,10 @@ Use “unrecorded” for unknown makers, dressmakers, etc.
 Title of the Collection, Fall/Winter YEAR
 
 - Medium/Technique
-The best medium lines tell visitors what the object is made of and how it was made. Think of it as a little story: Find a way to relate the parts that makes it more understandable for the viewer. Instead of wood, paint, and fiber, use painted wood and fiber. Be clear, though, about the difference between what something is made of and how it is made. 
-• For example, brocade and tapestry are kinds of fabric construction. The underlying fiber is probably silk and/or wool, so silk and wool tapestry weave (dovetail, interlocked) and cotton plain weave with supplementary-weft patterning. If the technique is particularly complex or interesting, consider helping the viewer understand it better by including a special label about techniques, parenthetical explanations, etc. 
+The best medium lines tell visitors what the object is made of and how it was made. Think of it as a little story: Find a way to relate the parts that makes it more understandable for the viewer. Instead of wood, paint, and fiber, use painted wood and fiber. Be clear, though, about the difference between what something is made of and how it is made. For example, brocade and tapestry are kinds of fabric construction. The underlying fiber is probably silk and/or wool, so use *silk and wool tapestry weave (dovetail, interlocked)* and *cotton plain weave with supplementary-weft patterning*. If the technique is particularly complex or interesting, consider helping the viewer understand it better by including a special label about techniques, parenthetical explanations, etc. 
 
 - Credit Line
-Use Neusteter Textile Collection at the Denver Art Museum: credit line for works acquired before 2016.
+Use *Neusteter Textile Collection at the Denver Art Museum:* credit line for works acquired **before 2016**.
 
 {% endaccordion %}
 
@@ -298,20 +297,18 @@ z-twist {#ztwist}
 
 Dice Kayek, France, established 1992
 
-Ayşe Ege
-Turkish, born 1960
+Ayşe Ege (Turkish, born 1960)
 
-Ece Ege
-Turkish, born 1963
+Ece Ege (Turkish, born 1963)
 
-Madame (Alix) Grès
-French, 1903–1993
+Madame (Alix) Grès (French, 1903–1993)
 
-Zandra Rhodes
-British, born 1940
-
-Ramón Valdiosera
-Mexican, 1918–2017
 Maya de Mexico, established 1950s
+
+Zandra Rhodes (British, born 1940)
+
+Ramón Valdiosera (Mexican, 1918–2017)
+
+
 
 {% endaccordion %}
