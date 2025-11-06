@@ -21,8 +21,6 @@ order: 753
 - If the translation of the book has been published in English, title should be in title/headline case and italicized.
 - If the book has not been translated, translated title should be in sentence case and roman in square brackets after the Korean title
 
-
-
 {% endaccordion %}
 
 {% accordion '## Preferred Names and Verified Dates' %}
@@ -40,7 +38,6 @@ KIM Wonyong (1922–1993)
 KIM Yik-yung (born 1935)
 KO Yuseop (1905–1944)
 Bohnchang KOO (born 1953)
-Bernard Leach (1887–1979)
 LEE Dong Sik (born 1969)
 LEE Inchin (born 1957) 
 LEE Kanghyo (born 1961)
@@ -84,9 +81,12 @@ Shang dynasty (about 1600-1046 BCE)
 Tang dynasty (618–907)
 Three Kingdoms period (220–280 CE)
 
+{% endaccordion %}
 
+{% accordion '## Previous Catalog & Exhibition Style Sheets' %}
 
+[Lunar Phases](/_assets/downloads/lunar-phases-style-sheet/)
 
-
+[Tradition and Triumph (destroyed)](/_assets/downloads/tradition-and-triumph-style-sheet/)
 
 {% endaccordion %}
