@@ -3,7 +3,7 @@ title: Department Style Sheets
 layout: table-of-contents
 presentation: list
 image: figures/card-1.jpeg
-order: 750
+order: 770
 ---
 
 Style sheets help ensure consistency throughout and across texts. We rely on various style guides to fashion our texts (see below), but sometimes departments have made even further decisions about how to spell or style certain terms or have chosen to override some rules. Some departments prefer using places instead of nationalities on tombstones. Some departments prefer using the author-date system for citations instead of the notes-bibliography method that we usually follow.

@@ -2,8 +2,7 @@
 title: Arts of Asia Style Sheet
 layout: essay
 toc: false
-image: figures/card-1.jpeg
-order: 753
+order: 773
 ---
 
 {% accordion '## General Rules' %}
