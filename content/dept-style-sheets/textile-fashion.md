@@ -49,7 +49,7 @@ Use *Neusteter Textile Collection at the Denver Art Museum:* credit line for wor
 
 <div class="alphabetical-index">
 
-<a href="#a">A</a> <a href="#b">B</a> <a href="#c">C</a> <a href="#d">D</a> <a href="#e">E</a> <a href="#f">F</a> <span>G</span> <span>H</span> <a href="#i">I</a> <span>J</span> <span>K</span> <span>L</span> <a href="#m">M</a> <span>N</span> <span>O</span> <a href="#p">P</a> <span>Q</span> <a href="#r">R</a> <a href="#s">S</a> <a href="#t">T</a> <span>U</span> <a href="#v">V</a> <a href="#w">W</a> <span>X</span> <span>Y</span> <a href="#z">Z</a>
+<a href="#a">A</a> <a href="#b">B</a> <a href="#c">C</a> <a href="#d">D</a> <a href="#e">E</a> <a href="#f">F</a> <span>G</span> <a href="#h">H</a> <a href="#i">I</a> <a href="#j">J</a> <a href="#k">K</a> <a href="#l">L</a> <a href="#m">M</a> <span>N</span> <a href="#o">O</a> <a href="#p">P</a> <span>Q</span> <a href="#r">R</a> <a href="#s">S</a> <a href="#t">T</a> <span>U</span> <a href="#v">V</a> <a href="#w">W</a> <span>X</span> <span>Y</span> <a href="#z">Z</a>
 
 </div>
 
@@ -67,13 +67,14 @@ back-strap loom {#backstraploom}
 bark cloth {#barkcloth}
 : Cloth made from the inner bark of trees by repeatedly soaking and beating the harvested bark. 
 
-black tie {#blacktie}
+: **black tie** {#blacktie}
 
 ## C {#c}
-cigaline (BUCOL) {#cigaline}
 
 chain stitch {#chainstitch}
 : An embroidery stitch in which the thread forms a line of interlinked loops resembling a chain.
+
+: **cigaline (BUCOL)** {#cigaline}
 
 cochineal {#cochineal}
 : A natural dye obtained from an extract of the bodies of the female cochineal bug found on certain species of cactus native to Mexico and Central America. Cochineal produces pink and red dyes.
@@ -108,11 +109,8 @@ embroidery {#embroidery}
 felt {#felt}
 : A fabric, most commonly of wool, made by matting fibers through the repeated application of pressure, moisture, and often heat. 
 
-## G {#g}
-
-
 ## H {#h}
-Haute Couture in captions/tombstones, haute couture in running text {#hautecouture}
+**Haute Couture** in captions/tombstones, haute couture in running text {#hautecouture}
 
 ## I {#i}
 ikat {#ikat}
@@ -143,19 +141,19 @@ loom {#loom}
 looping {#looping}
 : A method of fabric construction in which yarn is twisted to create a loop through which another loop passes.
 
-Lurex {#lurex}
+: **Lurex** {#lurex}
 
 
 
 ## M {#m}
 
-menswear (not men’s wear) {#menswear} 
+**menswear** (not men’s wear) {#menswear} 
 
-micro-mini dress {#microminidress}
+: **micro-mini dress** {#microminidress}
 
-minidress {#minidress}
+: **minidress** {#minidress}
 
-miniskirt {#miniskirt}
+: **miniskirt** {#miniskirt}
 
 mordant {#mordant}
 : A chemical that is used to fix the dye in the yarn or cloth during the dyeing or painting process.
@@ -164,10 +162,6 @@ mordant-resist {#mordantresist}
 : A resist-dyeing process in which the cloth is either painted or printed with different mordants. During the dyeing process, the dye reacts only to areas where a mordant was applied and is resisted where there is no mordant.
 
 
-
-
-## N {#n}
-
 ## O {#o}
 *or nué* {#ornue}
 : A French term, meaning “shaded gold,” for a metal-thread embroidery technique in which gold threads are laid in parallel lines and couched in place with silk of various colors to create a shaded, painterly effect.
@@ -175,9 +169,9 @@ mordant-resist {#mordantresist}
 
 ## P {#p}
 
-pajama pants {#pajamapants}
+**pajama pants** {#pajamapants}
 
-pantsuit {#pantsuit}
+: **pantsuit** {#pantsuit}
 
 plain weave {#plainweave}
 : The simplest weave structure, in which alternate warp and weft yarns cross in a simple over-under path, usually at right angles; commonly referred to as *tabby weave*.
@@ -192,7 +186,7 @@ plying {#plying}
 raised work {#raisedwork}
 : A type of embroidery used to create relief by means of padding. 
 
-Ready-to-Wear in captions/tombstones, ready-to-wear in running text {#readytowear}
+: **Ready-to-Wear** in captions/tombstones, ready-to-wear in running text {#readytowear}
 
 resist-dyeing {#resistdyeing}
 : Any process in which the penetration of dye is selectively blocked in yarn or cloth for the purpose of creating a pattern.
@@ -220,7 +214,7 @@ sprang {#sprang}
 stitch-resist {#stitchresist}
 : A resist-dyeing process in which fabric is sewn with a running stitch and gathered tightly prior to dyeing in order to block the penetration of dye along the stitched line.
 
-streetwear {#streetwear}
+: **streetwear** {#streetwear}
 
 s-twist {#stwist}
 : The direction of a ply or twist of a yarn; when the yarn is held in the vertical position the twist element conforms to the slant of the letter S ( \ ).
@@ -248,7 +242,7 @@ tie-dyeing {#tiedyeing}
 treadle loom {#treadleloom}
 : A type of horizontal loom in which foot pedals, or treadles, activate a series of frames, or shafts, containing eyed vertical heddles that guide and separate the individual warps in a selected order. As the frames move up and down, they raise and lower the established series of warps to create an opening, or shed, in the warp that permits the passage of the weft.
 
-T-shirt {#tshirt}
+: **T-shirt** {#tshirt}
 
 twining {#twining}
 : The act of enclosing one or more elements by the twisting of two or more elements around it. Twining is one of the earliest forms of fabric construction, dating back as far as 25,000 B.C.
@@ -279,7 +273,7 @@ weft {#weft}
 weft-faced {#weftfaced}
 : A weave in which only the weft yarns are visible in the finished cloth; the warps are entirely concealed by the weft.
 
-womenswear (not women’s wear) {#womenswear}
+: **womenswear** (not women’s wear) {#womenswear}
 
 ## Z {#z}
 z-twist {#ztwist}
