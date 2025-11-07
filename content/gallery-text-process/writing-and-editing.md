@@ -3,6 +3,7 @@ title: Writing and Editing Process
 layout: essay
 order: 803
 toc: false
+menu: false
 ---
 
 Remember that there are helpful writing tips and guidelines in ["The Role of Gallery Text."](/gallery-text-role/) 

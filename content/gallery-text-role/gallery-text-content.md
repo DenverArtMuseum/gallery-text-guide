@@ -3,6 +3,7 @@ title: Writing Tips for Gallery Text
 layout: essay
 order: 501
 toc: false
+menu: false
 ---
 
 - Write as you speak. Try reading your text out loud.

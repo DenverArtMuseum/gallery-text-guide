@@ -3,6 +3,7 @@ title: Commonly Used Directional Labels
 layout: essay
 order: 905
 toc: false
+menu: false
 ---
 
 ## Do Not Touch

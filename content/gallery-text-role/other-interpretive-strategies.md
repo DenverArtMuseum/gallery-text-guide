@@ -3,6 +3,7 @@ title: Other Intepretive Strategies
 layout: essay
 order: 504
 toc: false
+menu: false
 ---
 
 {% accordion '## Community Voice Labels' %}

@@ -3,6 +3,7 @@ title: Artist's Dates
 layout: essay
 order: 706
 toc: false
+menu: false
 ---
 
 We typically rely on the preferred dates in [Getty Union List of Artist Names (ULAN)](https://www.getty.edu/research/tools/vocabularies/ulan/). That being said, ULAN isn’t always accurate or up to date. Defer to the curator’s expertise/subject area conventions.

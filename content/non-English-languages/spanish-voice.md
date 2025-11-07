@@ -3,6 +3,7 @@ title: DAM's Spanish Voice
 layout: essay
 order: 601
 toc: false
+menu: false
 ---
 
 The Denver metro area’s population is about one third Latino/a/x. As a bilingual institution, the DAM provides descriptive exhibition text in both English and Spanish. Seeing Spanish language in the galleries creates feelings of welcome, inclusion, and being valued for Latino/a/x visitors regardless of whether they speak Spanish. Bilingual texts also convey to all visitors that we have a diverse community and value inclusion.

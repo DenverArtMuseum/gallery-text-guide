@@ -3,6 +3,7 @@ title: Object's Title
 layout: essay
 order: 751
 toc: false
+menu: false
 ---
 
 Studies have shown that this is the most important piece of information for visitors. For this reason, titles should be easily visible at first glance on labels. All titles—given and descriptive—are set in bold. We don’t set titles in italics unless there are non-English words in the title (see ["Non-English Styles"](/non-English-languages/non-English-styles/)).

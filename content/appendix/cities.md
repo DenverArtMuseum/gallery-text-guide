@@ -3,6 +3,7 @@ title: US and International Cities
 layout: essay
 order: 1002
 toc: false
+menu: false
 ---
 
 The cities below don’t require the state or country to follow (based on Associated Press Style). In some situations, however, it may be preferable to list all countries for consistency’s sake.

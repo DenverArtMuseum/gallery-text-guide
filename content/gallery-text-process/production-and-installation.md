@@ -3,6 +3,7 @@ title: Graphic Production and Installation Process
 layout: essay
 order: 804
 toc: false
+menu: false
 ---
 
 1.	Once the final English/Spanish copy document is created, the **PM** sends it to the graphic designer, copying the Asst. PM Graphics. The **PM or Asst. PM Graphics** sends DAM’s Graphic Guidelines to new designers around this time as well.

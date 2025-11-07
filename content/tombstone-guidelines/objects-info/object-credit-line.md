@@ -3,6 +3,7 @@ title: Object's Credit Line and Object ID
 layout: essay
 order: 756
 toc: false
+menu: false
 ---
 
 {% accordion '## Credit Line' %}

@@ -3,6 +3,7 @@ title: EDI Critical Questions and Exhibition Planning
 layout: essay
 order: 1003
 toc: false
+menu: false
 ---
 
 The following questions are meant to center the Denver Art Museum’s Equity/Diversity/ Inclusion initiative in the exhibition planning process. These critical questions were developed collaboratively between interpretive specialists, curators, project managers, and publications staff. Our intention is that early in the planning process, project teams will get together to address these questions and therefore make commitments around EDI for each exhibition. 

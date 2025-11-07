@@ -3,6 +3,7 @@ title: Playlists and Music
 layout: essay
 order: 903
 toc: false
+menu: false
 ---
 
 If the music is playing in the gallery, we need to license it and include copyright information. If we are just directing visitors to a playlist we created, the format is more relaxed. Song title, artist, and date are the most important pieces of information. Very often a song will have a composer other than the singer, and that name should be included as space allows.

@@ -4,6 +4,7 @@ subtitle: Writing to Production
 layout: essay
 order: 802
 toc: false
+menu: false
 ---
 
 Each project’s timeline will be different, but most projects follow this timeline:

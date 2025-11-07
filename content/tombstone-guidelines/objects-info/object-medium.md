@@ -3,6 +3,7 @@ title: Object's Medium
 layout: essay
 order: 755
 toc: false
+menu: false
 ---
 
 The medium line is probably the most technical information we share with the viewer. Without compromising technical and/or specialty conventions, we strive to make this information as intelligible to the viewer as possible. The best medium lines tell visitors what the object is made of and how it was made. Think of it as a little story: Find a way to relate the parts that makes it more understandable for the viewer. Instead of wood, paint, and fiber, use painted wood and fiber. 

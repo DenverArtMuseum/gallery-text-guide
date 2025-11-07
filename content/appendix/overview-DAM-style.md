@@ -3,6 +3,7 @@ title: Overview of DAM Style Guide
 layout: essay
 order: 1001
 toc: false
+menu: false
 ---
 
 An extensive [DAM Style Guide](https://pulse.denverartmuseum.org/display/PUB/Denver+Art+Museum+Style+Guide) exists on the Publications Pulse Page. The standards have been agreed upon by Publications and Marketing (with input from other departments) to ensure consistent use of language and punctuation when communicating with the public.

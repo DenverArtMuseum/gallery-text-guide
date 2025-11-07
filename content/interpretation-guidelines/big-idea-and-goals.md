@@ -3,6 +3,7 @@ title: The Big Idea and Visitor Experience Goals
 layout: essay
 order: 401
 toc: false
+menu: false
 ---
 
 At the DAM, every exhibition will have a unique Big Idea and Visitor Experience Goals that encompass its overall interpretative program. Interpretive strategies—which includes not only gallery text but also audio, video, interactive components, live programming, learning lounges, family games and interactives, and exhibition catalogs—work together to tell the complete story. Remember, not all strategies will be used in every exhibition. And no one interpretive strategy will be meaningful or useful to all visitors, nor can one strategy do everything.
@@ -23,7 +24,6 @@ An interpretive program for an exhibition should start with a Big Idea—a short
 Each exhibition team should also articulate two to four visitor experience goals. What do we hope visitors do, see, think, and/or feel during their time in the exhibition? These are less about learning specific facts and more about making connections and discoveries, exploring ideas and sensations, and delighting in or questioning something.
 
 ### *Desert Rider* (2023) Visitor Experience Goals
-{% figuregroup 2 'visitor-experience-goals-3, visitor-experience-goals-4' %}
 
 - Make connections between the different vehicles, conversations, generations, and people represented in the show
 
@@ -33,6 +33,6 @@ Each exhibition team should also articulate two to four visitor experience goals
 
 - Feel connections to local (Southwest and Denver) communities
 
-{% figuregroup '2', 'visitor-experience-goals-1, visitor-experience-goals-2' %}
+{% figuregroup 3 'visitor-experience-goals-3, visitor-experience-goals-4, visitor-experience-goals-1' %}
 
 {% endaccordion %}

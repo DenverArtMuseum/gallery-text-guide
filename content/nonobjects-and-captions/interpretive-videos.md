@@ -3,6 +3,7 @@ title: Interpretive Videos
 layout: essay
 order: 901
 toc: false
+menu: false
 ---
 
 {% figure 'interpretive-video' %}

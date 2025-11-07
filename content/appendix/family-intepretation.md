@@ -3,6 +3,7 @@ title: Family Intepretation Guidelines
 layout: essay
 order: 1004
 toc: false
+menu: false
 ---
 
 ## Goals for family exhibition text

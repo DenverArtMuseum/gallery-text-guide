@@ -3,6 +3,7 @@ title: Captions
 layout: essay
 order: 904
 toc: false
+menu: false
 ---
 
 For in-gallery comparative illustrations (comp images) and catalog images, we typically use run-in captions instead of tombstone-style, stacked captions. Object parts that logically go together are separated by commas. Different parts are separated by periods: Artist, title, date. Medium, dims. Collection/source.

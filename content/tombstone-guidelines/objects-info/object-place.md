@@ -3,6 +3,7 @@ title: Object's Place
 layout: essay
 order: 754
 toc: false
+menu: false
 ---
 
 Some departments, like Latin American Art, Arts of the Ancient Americas, and Native Arts, include an object’s place to help orient the visitors. In certain cases, it may be wise to be more specific than just naming a country—for example, we might name the city/country or the region/country. We may even have three elements on occasion, though this is the limit. When we do have three elements, at least one should have a qualifier to help visitors understand what the sequence is (e.g., a word like *province*, *region*, or *peninsula*) if the names are likely to be unfamiliar to our visitors. Always list from smallest to largest: city, state, country. In general, we want the place to be the most legible and understandable for visitors without being misleading.

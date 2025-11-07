@@ -3,6 +3,7 @@ title: Additional Information for Artists
 layout: essay
 order: 707
 toc: false
+menu: false
 ---
 
 Depending on the installation, exhibition, artist, or object, it may be useful to give additional information that provides more context for the viewer. 

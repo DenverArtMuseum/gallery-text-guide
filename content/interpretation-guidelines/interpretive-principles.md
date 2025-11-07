@@ -3,6 +3,7 @@ title: Interpretive Principles
 layout: essay
 order: 402
 toc: false
+menu: false
 ---
 
 The DAM’s interpretive engagement team applies the following principles to all interpretive materials:

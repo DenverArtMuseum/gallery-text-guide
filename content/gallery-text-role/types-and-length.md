@@ -3,6 +3,7 @@ title: Types and Lengths of Gallery Texts
 layout: essay
 order: 503
 toc: false
+menu: false
 ---
 
 ## Text Length

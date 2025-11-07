@@ -3,7 +3,9 @@ title: Additional Sources
 subtitle: Accessibility and Label Philosophy
 layout: essay
 order: 1005
+image: figures/card-3.jpeg
 toc: false
+menu: false
 ---
 
 *Characteristics of Exemplary Interpretation*. National Interpretation Project: An Exploration of Standards and Best Practices for Interpretation. Technical Information Service, American Association of Museums, Washington, DC, 2001.

@@ -3,6 +3,7 @@ title: Examples of Extended Texts
 layout: essay
 order: 502
 toc: false
+menu: false
 ---
 
 {% figure 'lobdell', 'is-pulled-left' %}

@@ -3,6 +3,7 @@ title: Object's Date
 layout: essay
 order: 753
 toc: false
+menu: false
 ---
 
 - Use numerals (1800s) not ordinals (19th century).

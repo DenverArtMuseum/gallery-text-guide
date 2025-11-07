@@ -3,6 +3,7 @@ title: Gallery Text Team
 layout: essay
 order: 801
 toc: false
+menu: false
 ---
 Many people are involved in the production of gallery text, from conception to fabrication (see ["Interpretation Guidelines"](/interpretation-guidelines/)). Remember, we all have the same goals: to make art and information enjoyable, understandable, digestible, and engaging for our viewers. All parties should keep this in mind while working on gallery text. Often, roles overlap and intersect at various points.
 

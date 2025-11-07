@@ -3,6 +3,7 @@ title: Artist's Name
 layout: essay
 order: 703
 toc: false
+menu: false
 ---
 
 - The [Getty Union List of Artist Names (ULAN)](https://www.getty.edu/research/tools/vocabularies/ulan/) includes artists’ preferred names and variants. Sometimes this information does not necessarily match a subject area’s convention. Defer to the curator’s expertise/subject area convention.

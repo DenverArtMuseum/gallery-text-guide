@@ -3,7 +3,10 @@ title: Artist's Place
 layout: essay
 order: 705
 toc: false
+menu: false
 ---
+
+{% figure 'artist-place', 'is-pulled-left' %}
 
 {% accordion '## Including Birth Place' %}
 
@@ -47,4 +50,3 @@ We do not use *New York City* as the location in an artist’s bio line—*New Y
 For a list of national and international cities that don’t need to be accompanied by state or country name, see the [Appendix](/appendix/cities/).
 {% endaccordion %}
 
-{% figure 'artist-place' %}

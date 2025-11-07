@@ -3,6 +3,7 @@ title: Styles for Non-English Languages
 layout: essay
 order: 602
 toc: false
+menu: false
 ---
 
 Styles and formatting might depend on the original language or the frequency of use in an exhibition, but generally we follow these guidelines:

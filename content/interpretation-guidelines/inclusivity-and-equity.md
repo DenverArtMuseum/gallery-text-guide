@@ -3,6 +3,7 @@ title: Inclusivity and Equity
 layout: essay
 order: 403
 toc: false
+menu: false
 ---
 
 Authors should be sensitive about race, gender, sexuality, disability, family status, and other key issues. Language matters, so choose your words with thoughtful intention. We all have biases that emerge in our writing. 

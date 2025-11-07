@@ -3,6 +3,7 @@ title: Artist's Nationality
 layout: essay
 order: 704
 toc: false
+menu: false
 ---
 
 Nationality is not always an easy thing to assign and is variously used to indicate legal citizenship status as well as cultural identity. In general: 
