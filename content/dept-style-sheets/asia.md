@@ -87,6 +87,6 @@ Three Kingdoms period (220–280 CE)
 
 [Lunar Phases](/_assets/downloads/lunar-phases-style-sheet/)
 
-[Tradition and Triumph (destroyed)](/_assets/downloads/tradition-and-triumph-style-sheet/)
+[Her Brush](/_assets/downloads/tradition-and-triumph-style-sheet/)
 
 {% endaccordion %}

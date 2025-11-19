@@ -1,6 +1,13 @@
-**Lunar Phases Style Sheet**
+---
+title: Lunar Phases Catalog Style Sheet
+layout: essay
+order: 12000
+toc: false
+menu: false
+---
+December 2024
 
-(based on *Perfectly Imperfect*)
+Based on *Perfectly Imperfect* style sheet
 
 ## General
 

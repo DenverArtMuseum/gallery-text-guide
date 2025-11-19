@@ -1,22 +1,31 @@
-Style Sheet Fong collection Sept 9 2020
+---
+title: Her Brush Catalog Style Sheet
+layout: essay
+order: 12000
+toc: false
+menu: false
+---
+September 2020
 
-Formatting:
+created for *Tradition and Triumph* publication
 
-(translated by \_\_\_\_\_\_\_\_\_\_\_\_\_)
+## Formatting
 
-**[artist names (in exhibition)]{.underline}**
+(translated by XXX)
+
+## artist names (in exhibition)
 
 Araki Kanpo (1831–1915)
 
-Atomi Gyokushi (1859-1943)
+Atomi Gyokushi (1859–1943)
 
 Chō (Yamagata) Kōran (1804–1879) m. Yanagawa Seigan
 
 Ema Saikō (1787–1861)
 
-Hakuin Ekaku 1686-1769 \[these are the correct dates\]
+Hakuin Ekaku (1686–1769) [these are the correct dates]
 
-Hashimoto Seikō 1821-1898
+Hashimoto Seikō (1821–1898)
 
 Hine Taizen
 
@@ -26,19 +35,19 @@ Ichikawa Beian
 
 Iijimi Kōga (1829–1900)
 
-Ike Taiga (1723–1776
+Ike Taiga (1723–1776)
 
 Kaji of Gion
 
-Kamei Shōkin 1798-1857
+Kamei Shōkin (1798–1857)
 
-Kamei Shōkin (1797–1857) daughter of Kamei Shōyō (1773–1836) and wife of Mitoma Katō Kanō Motonobu \[per Andrew’s note 1/4/20\]
+Kamei Shōkin (1797–1857) daughter of Kamei Shōyō (1773–1836) and wife of Mitoma Katō Kanō Motonobu (per Andrew’s note 1/4/20)
 
-Kano Tsunenobu 1636–1713
+Kano Tsunenobu (1636–1713)
 
 Seikō
 
-Kiyohara Yukinobu (1643–1682); stamp = Kōryōsan
+Kiyohara Yukinobu (1643–1682); stamp=Kōryōsan
 
 Kōsai
 
@@ -58,55 +67,55 @@ Murata Kōkoku (1831–1912)
 
 Nakabayashi Seishuku (1829-1912)
 
-Nonoguchi Ryuho (1599–1669) ANDREW HAS ADDED A LONG MARK OVER THE u
+Nonoguchi Ryūho (1599–1669) (ANDREW HAS ADDED A LONG MARK OVER THE u)
 
-Noguchi Shōhin (1847–-1917)
+Noguchi Shōhin (1847–1917)
 
-Nukina Kaioku 1778-1863
+Nukina Kaioku (1778–1863)
 
-Yoshida Shūran (1797-1866)
+Yoshida Shūran (1797–1866)
 
 Sakuragi
 
 Oda Shitsushitsu
 
-Okada Beisanjin (1744-1820) father of the below
+Okada Beisanjin (1744–1820) father of the below
 
-Okada Hankō 1782-1846
+Okada Hankō (1782–1846)
 
-Okuhara Seiko (1837-1913)
+Okuhara Seiko (1837–1913)
 
 Ōtagaki Rengetsu
 
-Sasazaki Shōchiku 1781-1851
+Sasazaki Shōchiku (1781–1851)
 
 Takabatake Shikibu (1785–1881)
 
-Tani Bunchō (1763-1840 or 1841)
+Tani Bunchō (1763–1840 or 1841)
 
 the wives of Uragami Shunkin, Rai San’yō, and Okada Hankō ????
 
-Tokuyama (Ike) [Gyokuran]{.mark} (1727–1784) aka Machi
+Tokuyama (Ike) (Gyokuran) (1727–1784) aka Machi
 
-Tachihara Shunsa 1818-1858
+Tachihara Shunsa (1818–1858)
 
-Uragami Shunkin 1779-1846
+Uragami Shunkin (1779–1846)
 
 Uragami Gyokudō (1745–1820) father of the above
 
 Utagawa Kunisada, later known as Toyokuni III (1786–1865)
 
-Tomioka Tessai 1837-1924
+Tomioka Tessai (1837–1924)
 
-Tomioka Haruko 1847-1940, 2^nd^ wife of Tomioka Tessai (m. 1872)
+Tomioka Haruko (1847-1940), 2nd wife of Tomioka Tessai (m. 1872)
 
-Yosano Akiko (1878-1942)
+Yosano Akiko (1878–1942)
 
 Yuri of Gion
 
 Yuri (1694–1764) daughter of Kaji, mother of Machi aka Ike Gyokuran
 
-**[artist names]{.underline}**
+## artist names
 
 Aoki Mokubei (1767–1833)
 
@@ -116,13 +125,13 @@ Chiyo (Tosa) Mitsuhisa
 
 Daitsū Bunchi b. Princess Ume no Miya
 
-Dong Qichang (1555–1636
+Dong Qichang (1555–1636)
 
 Hashimoto Hōkoku (husband of Hashimoto Seiko)
 
 Tosa Mitsunobu (1434–1525)
 
-Ema Ransai \[physician father of Ema Saikō\]
+Ema Ransai (physician father of Ema Saikō)
 
 Hirata Suiseki (1801–1868)
 
@@ -136,7 +145,7 @@ Raishu (1789–1852)
 
 Koike Chikyoku (1814–1878)
 
-Kano Motonobu (1476–1559
+Kano Motonobu (1476–1559)
 
 Kiyohara Morihiro
 
@@ -144,13 +153,13 @@ Kō Fuyō (1722–1784)
 
 Kuroda Kōryō (1823–1895)
 
-Kō Raikin \[wife of Kō Fuyō\]
+Kō Raikin (wife of Kō Fuyō)
 
 Kusumi Morikage (ca. 1620–1690)
 
 Mi Ff
 
-Miyazaki Yūzen (1654-1736
+Miyazaki Yūzen (1654–1736)
 
 Noguchi Shōkei (daughter of Noguchi Shōhin)
 
@@ -158,7 +167,7 @@ Ono Ozū (1559/1568–1631)
 
 Ōhashi or Ōhashi-dayu (dates unknown)
 
-Ōishi Junkyō (1888-1968)
+Ōishi Junkyō (1888–1968)
 
 Ōtagaki Rengetsu DATES? D. 1875
 
@@ -172,7 +181,7 @@ Kano Tan’yū (1602–1674)
 
 Nakayama Miya (1840–1871)
 
-Rai San’yō 1780-1832
+Rai San’yō (1780-1832)
 
 Sakuragi (Sakuragi-dayu, dates unknown)
 
@@ -186,11 +195,11 @@ Song Ziyan (dates unknown)
 
 Su Shi
 
-Takeuchi Shōran **(dates?)**
+Takeuchi Shōran (dates?)
 
 Torii Kiyonobu (d. 1729)
 
-Tagami Kikusha (1753-1826):
+Tagami Kikusha (1753-1826)
 
 Tani Kankan (1770–1799) wife of Tani Bunchō
 
@@ -200,7 +209,7 @@ Tani Shükō (1772–1832) youngest sister of Tani Bunchō
 
 Tōkai Okon (1816–1888)
 
-Tanomura Chikuden (1777-1835
+Tanomura Chikuden (1777–1835)
 
 Tawaraya Sōtatsu
 
@@ -218,9 +227,9 @@ Yanagisawa Ki’en (1703–1758)
 
 Zheng Xie (1693-1765)
 
-**[poets and other famous people]{.underline}**
+## poets and other famous people
 
-[Akiyama]{.underline} Terukazu (art historian)
+Akiyama Terukazu (art historian)
 
 Amaterasu-ōmikami (Shinto Sun Goddess)
 
@@ -230,19 +239,19 @@ Budai
 
 Confucius (Kongzi, 551–479 BCE)
 
-Emperor Gomizuno-o (1596-1680)
+Emperor Gomizuno-o (1596–1680)
 
 Gion Nankai (1676–1751)
 
-[Gyokurin (1751–1814)]{.mark}
+Gyokurin (1751–1814)
 
 Hirose Tansō (1782–1856) scholar
 
 Hakuō Dōtai (d. 1682; Zen teacher who rejected Ryonen)
 
-Hakuin Ekaku (1685–1768) Zen master \[these dates are incorrect per ALM\]
+Hakuin Ekaku (1685–1768) Zen master (these dates are incorrect per Andrew)
 
-Ihara Saikaku 1642–1693
+Ihara Saikaku (1642–1693)
 
 Kagawa Kageki (1768–1843)
 
@@ -256,7 +265,7 @@ Kagawa Kageki
 
 Kamo Mabuchi (1697–1769)
 
-Kidō Kōin (1833-1877)
+Kidō Kōin (1833–1877)
 
 Konoe Nobutada (1565–1614) court noble & painter
 
@@ -264,11 +273,11 @@ Matsudaira Higo-no-kami Katamori
 
 Mikuma Rokō Lady Murasaki
 
-Mikuma Shikō (1730–1795
+Mikuma Shikō (1730–1795)
 
-Michizane aka Sugawara Michizane (9^th^ c) becomes deity Tenjin—845-903
+Michizane aka Sugawara Michizane (9th century) becomes deity Tenjin 845–903
 
-Tosa Mitsuoki (1617-1691)
+Tosa Mitsuoki (1617–1691)
 
 Miyazaki Ameishi (d. 1758)
 
@@ -278,9 +287,9 @@ Oda Nobunaga (Momoyama warlord)
 
 Okumura Masanobu
 
-Pu Songling (1640-1715)
+Pu Songling (1640–1715)
 
-Rai San’yō m. Rie d. 1831
+Rai San’yō m. Rie (d. 1831)
 
 Gotō Shōin (1797–1864) student of Rai
 
@@ -288,7 +297,7 @@ Kano Tan’yū
 
 Reizei Tamemura
 
-Ryūtei Tanehiko (1783–1842),
+Ryūtei Tanehiko (1783–1842)
 
 Sesshū Tōyō (1420–1506)
 
@@ -306,23 +315,23 @@ Itō Tōsho (1728–1804)
 
 Toyotomi Hideyoshi
 
-Emperor Uda (9^th^ c)
+Emperor Uda (9th c)
 
 Wang Jian (c. 768–c.835)
 
 Yanagawa Seigan (1789–1858) husband of Chō Kōran
 
-Zheng Sixiao (1241–1318),
+Zheng Sixiao (1241–1318)
 
 Zhuang Zhou (369–286 BCE) Daoist sage
 
-**[Placenames]{.underline}**
+## Placenames
 
 Cap Prefecture after a noun: Nara Prefecture but not province
 
-Aizu \[province\]
+Aizu province
 
-Chickuzen \[province\]
+Chickuzen province
 
 Chōshū
 
@@ -342,7 +351,7 @@ Honshu island
 
 Fukuoka
 
-Kaga \[province\]
+Kaga province
 
 Kasuga Shrine, Shinto shrine in Nara
 
@@ -358,13 +367,13 @@ Great Shrine at Ise
 
 Manpukuji
 
-Matsuya \[teahouse\]
+Matsuya teahouse
 
-Mino \[province\]
+Mino province
 
 Mishima Tamagawa (Jewel River)
 
-Nagato \[province\]
+Nagato province
 
 Nagasaki
 
@@ -378,7 +387,7 @@ Ritsumeikan (later Ritsumeikan University)
 
 Sannomaru Museum, Imperial Household Collection
 
-Shimabara \[pleasure quarters in Kyoto\]
+Shimabara (pleasure quarters in Kyoto)
 
 Satsuma
 
@@ -388,13 +397,13 @@ Tamagawa—means Tama River
 
 Tessai Museum
 
-Tōdai-ji in Nara , Lotus Hall
+Tōdai-ji in Nara, Lotus Hall
 
 Tokyo National Museum
 
 University of Hawai’i *but* Hawaii
 
-Wachigai \[house in Shimabara—Kyoto pleasure quarters\]
+Wachigai (house in Shimabara—Kyoto pleasure quarters)
 
 Yasaka Shrine
 
@@ -402,13 +411,11 @@ Yoshino, Nara Prefecture
 
 Yoshiwara (Edo pleasure quarters)
 
-**[Titles]{.underline}**
+## Titles
 
 *Myōjō* (*Bright Star*)
 
-[*Compendium of Nanga Painters, Past and Present* (*Kokon Nanga yōran*), 1853]{.mark}
-
-[1853 Compendium of Nanga Artists Old and New (Kokon Nanga yōran)]{.mark} maske p. 21
+[*Compendium of Nanga Painters, Past and Present* (*Kokon Nanga yōran*), 1853
 
 *Leaves from a Small Lily* (*Sayuriba*)
 
@@ -428,7 +435,8 @@ Yoshiwara (Edo pleasure quarters)
 
 Who’s Who of Kyoto (Heian jinbutsushi)
 
-**[Styles and schools lowercase school]{.underline}**
+
+## Styles and schools (lowercase school)
 
 Kanō specialized in *kanga*, Chinese-style painting
 
@@ -436,7 +444,7 @@ Maryuma
 
 Nagasaki
 
-Nanga {Japanese term for literari painting, meaning “Southern Painting”)
+Nanga (Japanese term for literari painting, meaning “Southern Painting”)
 
 Neo-Confucian, Neo-Confucianism
 
@@ -450,7 +458,7 @@ Tosa specialized in Japanese painting, *yamato-e*
 
 White Seagull Society (Hakuōsha)
 
-**[Other proper nouns]{.underline}**
+## Other proper nouns
 
 Avalokiteshvara (Kannon)
 
@@ -482,11 +490,11 @@ Kabuki
 
 Kagura (ceremonial dance)
 
-Kannon, Bodhisattva of Mercy \[or can this also be Compassion? Entry 3\]
+Kannon, Bodhisattva of Mercy (or can this also be Compassion?)
 
 Kōfūsha
 
-Kokugaku \[meaning?\]
+Kokugaku (meaning???)
 
 Queen Mother of the West (Jap. Seiōbo, Ch. Xiwangmu)
 
@@ -496,7 +504,7 @@ Obaku Zen
 
 Peeresses’ School (now Gakushūin)—or Peers’ School, see maske p 27
 
-Reizei \[noble family\]
+Reizei (noble family)
 
 Rinpa
 
@@ -504,7 +512,7 @@ Rinzai Zen
 
 Shinto
 
-[shogun]{.mark}
+shogun
 
 Taihu (kind of rock)
 
@@ -514,11 +522,11 @@ Three Perfections
 
 Tōkaidō
 
-Tokugawa \[govt\]
+Tokugawa (govt)
 
 World’s Columbian Exposition 1893 (aka Chicago World’s Fair)
 
-**[Japanese & Chinese words]{.underline}**
+## Japanese & Chinese words
 
 Format for parenthetical: (Japanese, Seiōbo; Chinese, Xiwangmu)
 
@@ -530,13 +538,13 @@ Format for parenthetical: (Japanese, Seiōbo; Chinese, Xiwangmu)
 
 *cuiniao* (kingfisher in Chinese)
 
-[daimyo]{.mark}
+daimyo
 
 *fusuma-e* (sliding door paintings) also *fusuma*
 
 *geiko*
 
-[geisha]{.mark}
+geisha
 
 *gyōsōsho* (running Chinese script)
 
@@ -548,7 +556,7 @@ Format for parenthetical: (Japanese, Seiōbo; Chinese, Xiwangmu)
 
 *haiga* (picture paired with short poem)
 
-[haiku]{.mark}
+haiku
 
 *harimaze-e* (pasted picture)
 
@@ -560,7 +568,7 @@ Format for parenthetical: (Japanese, Seiōbo; Chinese, Xiwangmu)
 
 *ichigyōsho* (one-line calligraphy)
 
-Kagura a kind of dance
+Kagura (a kind of dance)
 
 *kanga* Chinese-style painting
 
@@ -600,7 +608,7 @@ Kagura a kind of dance
 
 *Rangaku* (Dutch Studies)
 
-Ch. *Sanjue*, J. *Sansetsu* \[Three Perfections)
+Ch. *Sanjue*, J. *Sansetsu* (Three Perfections)
 
 *sencha* (steeped leaf tea)
 
@@ -622,7 +630,7 @@ Ch. *Sanjue*, J. *Sansetsu* \[Three Perfections)
 
 *suibokuga* loose painting style assoc. with Zen
 
-susuki—name of grasses species, roman
+susuki (name of grasses species, roman)
 
 *suzumushi* (bell crickets)
 
@@ -642,7 +650,7 @@ susuki—name of grasses species, roman
 
 *ukiyo* or *uyiko-e* (Floating World)
 
-*ume (*plum)
+*ume* (plum)
 
 *uzura* (quail)
 
@@ -664,7 +672,7 @@ cluster mallows (*fuyuaoi*) and pinks (*nadeshiko*)
 
 *zashiki (*Japanese reception room)
 
-**[words & phrases]{.underline}**
+## words & phrases
 
 art form
 
@@ -684,30 +692,30 @@ teahouse
 
 teapot
 
-Qing dynasty China OR Edo period Japan: do not hyphenate these & similar constructions
+## time periods
 
-**[time periods]{.underline}**
+Qing dynasty China OR Edo period Japan: do not hyphenate these & similar constructions
 
 Heian period (794–1185)
 
-[Edo period (1615–1868)]{.mark} note I am changing from 1603s—search for and correct
+Edo period (1615–1868) (note I am changing from 1603s—search for and correct)
 
 Meiji period, 1868-1912
 
 Meiji Restoration
 
-Ming and Qing dynasties (14^th^-19^th^ centuries)
+Ming and Qing dynasties (14th–19th centuries)
 
-Nanbokucho period 14^th^ c—northern and southern imperial courts
+Nanbokucho period (14th century) northern and southern imperial courts
 
-Nara period (710-794)
+Nara period (710–794)
 
-Muromachi and Momoyama periods (14th-16th centuries)
+Muromachi and Momoyama periods (14th–16th centuries)
 
 Northern Song (960–1127)
 
 Tang dynasty (618–907)
 
-Three Kingdoms period (220–280 CE
+Three Kingdoms period (220–280 CE)
 
 Shang dynasty (about 1600-1046 BCE)
