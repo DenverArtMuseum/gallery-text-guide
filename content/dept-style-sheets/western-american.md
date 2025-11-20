@@ -101,7 +101,6 @@ C. M. Russell Museum
 catalogue raisonné (not italicized)
 Charles M. Russell Center for the Study of Art of the American West 
 Chief Mato-Topé (Mandan) (but title of Bodmer’s print: *Mató-Tope*)
-Chippewa (Ojibwa)
 The City University of New York 
 cofounded
 *Collier’s Weekly* (periodical)
@@ -176,6 +175,7 @@ Nutachi (Missouria tribe)
 ## O {#o}
 oeuvre (no italics)
 oil on canvas: OK in narrative text, but include “paint” in tombstone/caption 
+Ojibwe (Chippewa)
 Okipa ceremony (Mandan) (but Catlin’s painting: *The Cutting Scene, Mandan O-kee-pa Ceremony*)
 Old Masters
 Old West (OK though not required to put in quotes first reference, then simple caps; ditto Wild West)
