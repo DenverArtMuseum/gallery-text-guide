@@ -1,7 +1,7 @@
 ---
-title: Her Brush Catalog Style Sheet
+title: Her Brush Japanese Women Artists from the Fong-Johnstone Collection Style Sheet
 layout: essay
-order: 12000
+order: 12017
 toc: false
 menu: false
 ---
