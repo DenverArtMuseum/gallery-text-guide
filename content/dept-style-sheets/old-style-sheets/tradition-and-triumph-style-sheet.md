@@ -5,7 +5,7 @@ order: 12017
 toc: false
 menu: false
 ---
-September 2020
+Date: September 2020
 
 created for *Tradition and Triumph* publication
 
@@ -13,7 +13,7 @@ created for *Tradition and Triumph* publication
 
 (translated by XXX)
 
-## artist names (in exhibition)
+## Artist Names (in exhibition)
 
 Araki Kanpo (1831–1915)
 
@@ -115,7 +115,7 @@ Yuri of Gion
 
 Yuri (1694–1764) daughter of Kaji, mother of Machi aka Ike Gyokuran
 
-## artist names
+## Artist Names
 
 Aoki Mokubei (1767–1833)
 
@@ -227,7 +227,7 @@ Yanagisawa Ki’en (1703–1758)
 
 Zheng Xie (1693-1765)
 
-## poets and other famous people
+## Poets and Other Famous People
 
 Akiyama Terukazu (art historian)
 
@@ -436,7 +436,7 @@ Yoshiwara (Edo pleasure quarters)
 Who’s Who of Kyoto (Heian jinbutsushi)
 
 
-## Styles and schools (lowercase school)
+## Styles and Schools (lowercase school)
 
 Kanō specialized in *kanga*, Chinese-style painting
 
@@ -458,7 +458,7 @@ Tosa specialized in Japanese painting, *yamato-e*
 
 White Seagull Society (Hakuōsha)
 
-## Other proper nouns
+## Other Proper Nouns
 
 Avalokiteshvara (Kannon)
 
@@ -526,7 +526,7 @@ Tokugawa (govt)
 
 World’s Columbian Exposition 1893 (aka Chicago World’s Fair)
 
-## Japanese & Chinese words
+## Japanese & Chinese Words
 
 Format for parenthetical: (Japanese, Seiōbo; Chinese, Xiwangmu)
 
@@ -672,7 +672,7 @@ cluster mallows (*fuyuaoi*) and pinks (*nadeshiko*)
 
 *zashiki (*Japanese reception room)
 
-## words & phrases
+## Words and Phrases
 
 art form
 
@@ -692,7 +692,7 @@ teahouse
 
 teapot
 
-## time periods
+## Time Periods
 
 Qing dynasty China OR Edo period Japan: do not hyphenate these & similar constructions
 

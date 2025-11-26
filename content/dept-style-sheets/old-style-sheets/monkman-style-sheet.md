@@ -6,210 +6,212 @@ toc: false
 menu: false
 ---
 
-[**Queen’s University Office of Indigenous Initiatives**](https://www.queensu.ca/indigenous/ways-knowing/terminology-guide#:~:text=The%20term%20'First%20Nations'%20can,referred%20to%20as%20'First%20Nations.)
+Date: November 2025
+Developed by Leslie Murrell
 
--   Terms to use:
+## Sources
+[*Queen’s University Office of Indigenous Initiatives*](https://www.queensu.ca/indigenous/ways-knowing/terminology-guide#:~:text=The%20term%20'First%20Nations'%20can,referred%20to%20as%20'First%20Nations.)
 
-    -   Indigenous – umbrella term for First Nations (status and non-status), Métis, and Inuit
+[Native Governance Center style guide](https://nativegov.org/resources/terminology-style-guide/)
 
-    -   First Nations – never used for Métis or Inuit – can be used for cultural groups (Mohawk Nation)
+[List of peoples](https://nativegov.org/who-we-serve/)
 
-    -   Métis – a specific Indigenous group, but not considered First Nations – note the acute accent
+[Journalists for Human Rights Indigenous Reports Program style guide](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https:/jhr.ca/wp-content/uploads/2017/12/JHR2017-Style-Book-Indigenous-People.pdf)
 
-    -   Inuit – a specific Indigenous group, but not considered First Nations – translates to “the people,” so adding “people” after is redundant – singular is Inuk
+## Terms to use:
 
--   Terms to avoid:
+Indigenous – umbrella term for First Nations (status and non-status), Métis, and Inuit
 
-    -   Native – seen as less respectful in scholarly contexts [(usage is perceived differently in the United States and is considered acceptable)]{.mark}
+First Nations – never used for Métis or Inuit – can be used for cultural groups (Mohawk Nation)
 
-    -   Eskimo – considered derogatory by the Inuit
+Métis – a specific Indigenous group, but not considered First Nations – note the acute accent
 
-    -   Canada’s Native People/Indigenous Canadian/Native Canadian – the Indigenous predate Canada, so it’s simply inaccurate
+Inuit – a specific Indigenous group, but not considered First Nations – translates to “the people,” so adding “people” after is redundant – singular is Inuk
 
-    -   Aboriginal – refers to First Nations, Métis, and Inuit – used in government documents and generally seen as outdated – if used, use as an adjective (never a noun)
+## Terms to avoid:
 
-    -   Indian – also used in government documents and considered outdated beyond that context
+Native – seen as less respectful in scholarly contexts [(usage is perceived differently in the United States and is considered acceptable)]{.mark}
 
-**Other resources:**
+Eskimo – considered derogatory by the Inuit
 
--   [Native Governance Center style guide](https://nativegov.org/resources/terminology-style-guide/)
+Canada’s Native People/Indigenous Canadian/Native Canadian – the Indigenous predate Canada, so it’s simply inaccurate
 
-    -   [List of peoples](https://nativegov.org/who-we-serve/)
+Aboriginal – refers to First Nations, Métis, and Inuit – used in government documents and generally seen as outdated – if used, use as an adjective (never a noun)
 
--   [Journalists for Human Rights Indigenous Reports Program style guide](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https:/jhr.ca/wp-content/uploads/2017/12/JHR2017-Style-Book-Indigenous-People.pdf)
+Indian – also used in government documents and considered outdated beyond that context
 
-**Key Terms**
+## Key Terms
 
--   2SLGBTQIA+
+2SLGBTQIA+
 
--   Black, Indigenous, and/or People of Color (BIPOC) – “People of Color” capped out of respect (and included in one of the M-W examples)
+Black, Indigenous, and/or People of Color (BIPOC) – “People of Color” capped out of respect (and included in one of the M-W examples)
 
--   gender-fluid
+gender-fluid
 
--   missing and murdered Indigenous women (MMIW)
+missing and murdered Indigenous women (MMIW)
 
--   nonbinary
+nonbinary
 
--   readymade
+readymade
 
--   survivance
+survivance
 
--   Two-Spirit – so capitalized
+Two-Spirit – so capitalized
 
-**Proper nouns (names and places)**
+## Proper nouns (names and places)
 
--   Amnesty International
+Amnesty International
 
--   Anishinaabe
+Anishinaabe
 
--   Aotearoa Māori
+Aotearoa Māori
 
--   L. Frank Baum (1856–1919)
+L. Frank Baum (1856–1919)
 
--   Albert Bierstadt
+Albert Bierstadt
 
--   Ancestor(s)
+Ancestor(s)
 
--   Theodor de Bry
+Theodor de Bry
 
--   George Catlin (1796–1872)
+George Catlin (1796–1872)
 
--   Chimú
+Chimú
 
--   Salvador Dalí – accent in the surname
+Salvador Dalí – accent in the surname
 
--   The Field Museum of Natural History in Chicago on first mention, thereafter “the Field”
+The Field Museum of Natural History in Chicago on first mention, thereafter “the Field”
 
--   Julius Friesser
+Julius Friesser
 
--   Group of Seven painters (active about 1920 to 1933)
+Group of Seven painters (active about 1920 to 1933)
 
--   Hawai’i – with okina
+Hawai’i – with okina
 
--   Hudson River School (about 1825–70)
+Hudson River School (about 1825–70)
 
--   Hudson’s Bay
+Hudson’s Bay
 
--   Human Dignity Trust
+Human Dignity Trust
 
--   International Lesbian, Gay, Bisexual, Trans and Intersex Association (ILGA World)
+International Lesbian, Gay, Bisexual, Trans and Intersex Association (ILGA World)
 
--   Christian Louboutin
+Christian Louboutin
 
--   Métis
+Métis
 
--   The Metropolitan Museum of Art – capital “The”
+The Metropolitan Museum of Art – capital “The”
 
--   Miss Chief Eagle Testickle
+Miss Chief Eagle Testickle
 
--   Moche
+Moche
 
--   Norval Morrisseau
+Norval Morrisseau
 
--   Antonio Gisbert Pérez (1834–1901)
+Antonio Gisbert Pérez (1834–1901)
 
--   Louis Riel
+Louis Riel
 
--   Royal Canadian Mounted Police – Mountie – capped
+Royal Canadian Mounted Police – Mountie – capped
 
--   Edvard Munch
+Edvard Munch
 
--   Sacajawea
+Sacajawea
 
--   Thomas Scott
+Thomas Scott
 
--   Stó:lō
+Stó:lō
 
--   Sundance ceremony
+Sundance ceremony
 
--   Third Annual Intertribal Native American, First Nations, Gay and Lesbian American Conference (1990)
+Third Annual Intertribal Native American, First Nations, Gay and Lesbian American Conference (1990)
 
--   Prime Minister Justin Trudeau (born 1971)
+Prime Minister Justin Trudeau (born 1971)
 
--   Truth and Reconciliation Commission
+Truth and Reconciliation Commission
 
--   Turtle Island
+Turtle Island
 
--   Diego Velázquez
+Diego Velázquez
 
--   Wi-Jun-Jon (The Pigeon’s Egg Head)
+Wi-Jun-Jon (The Pigeon’s Egg Head)
 
-**Works**
+## Works
 
--   *History is Painted by the Victors* – capitalization per artist
+*History is Painted by the Victors* – capitalization per artist
 
--   *Honour Dance* – spelling per artist
+*Honour Dance* – spelling per artist
 
--   *Les Castors Du Roi* – capitalization per artist
+*Les Castors Du Roi* – capitalization per artist
 
--   *Les Demoiselles d’Avignon*
+*Les Demoiselles d’Avignon*
 
-**Cree words**
+## Cree words
 
--   [Not italicized]{.underline}
+Note: **not** italicized
 
--   amisk (singular of amiskwak)
+amisk (singular of amiskwak)
 
--   amiskwak Nation (Beaver Nation)
+amiskwak Nation (Beaver Nation)
 
--   kâ wâsihkopayicik – the ones who shine (fabulous dandies)
+kâ wâsihkopayicik – the ones who shine (fabulous dandies)
 
--   kêhtê-amisk (amiskwak elder)
+kêhtê-amisk (amiskwak elder)
 
--   mamahtâwisiwin – state of being when tapping into the mystery of the universe
+mamahtâwisiwin – state of being when tapping into the mystery of the universe
 
--   miskinâhk-oministik (Turtle Island)
+miskinâhk-oministik (Turtle Island)
 
--   nêhiyawak (Cree people)
+nêhiyawak (Cree people)
 
--   mîmîkwîsiwak (Little People)
+mîmîkwîsiwak (Little People)
 
--   ocêkwi sîpiy (Fisher River Cree First Nation)
+ocêkwi sîpiy (Fisher River Cree First Nation)
 
--   wîsahkêcâhk (Cree trickster character)
+wîsahkêcâhk (Cree trickster character)
 
--   Elder – not colored, but capped
+Elder – not colored, but capped
 
--   Protocols – not colored, but capped
+Protocols – not colored, but capped
 
-**Other Non-English terms**
+## Other Non-English terms
 
--   [Not italicizing words describing people nor Indigenous terms from the Americas]{.underline}
+Note: Not italicizing words describing people nor Indigenous terms from the Americas
 
--   muxe (Mexico)
+muxe (Mexico)
 
--   toi whakairo (Maori) – carved objects
+toi whakairo (Maori) – carved objects
 
--   takatāpui (Maori)
+takatāpui (Maori)
 
--   nommo (West Africa)
+nommo (West Africa)
 
--   wakashū (Japan)
+wakashū (Japan)
 
--   hijra (Bangladesh, India, Pakistan)
+hijra (Bangladesh, India, Pakistan)
 
--   māhū (Hawai‘i)
+māhū (Hawai‘i)
 
--   wahi pana (Hawai‘i) – sacred sites
+wahi pana (Hawai‘i) – sacred sites
 
--   makak (Ojibwe)
+makak (Ojibwe)
 
--   Tlingit Chilkat robe
+Tlingit Chilkat robe
 
--   Onöndawa’ga:’ Gawë꞉noʼ (Seneca language)
+Onöndawa’ga:’ Gawë꞉noʼ (Seneca language)
 
--   Kanien’kéha (Mohawk language)
+Kanien’kéha (Mohawk language)
 
--   Onʌyotaʔa*·*ka (Oneida language)
+Onʌyotaʔa*·*ka (Oneida language)
 
--   Gaswéñdah (Two Row Wampum)
+Gaswéñdah (Two Row Wampum)
 
--   Rotinonhsión:ni (Haudenosaunee) confederacy
+Rotinonhsión:ni (Haudenosaunee) confederacy
 
--   Onoñda’gegá’’ (Onondaga) Nation
+Onoñda’gegá’’ (Onondaga) Nation
 
-**Formatting**
+## Formatting
 
--   (2023, fig. 3) – for date and callout in same sentence
+(2023, fig. 3) – for date and callout in same sentence
 
--   (detail) – right after title in caption
+(detail) – right after title in caption

@@ -5,278 +5,277 @@ order: 12018
 toc: false
 menu: false
 ---
-The Life and Art of Tokio Ueyama
+Date: March 2024
+Developed by Leslie Murrell
 
-Style Sheet
+## People
 
-People
+Tokio Ueyama (1889–1954); last name after first use, except in a sentence/paragraph that also discusses Suye
 
--   Tokio Ueyama (1889–1954) – last name after first use, except in a sentence/paragraph that also discusses Suye
+Suye Ueyama, nee Tsukada (1897–1969); use first name to distinguish from Tokio
 
--   Suye Ueyama, nee Tsuka[d]{.underline}a (1897–1969) – use first name to distinguish from Tokio
+the Ueyamas
 
--   the Ueyamas
+Diego Rivera
 
--   Diego Rivera
+Edward Weston
 
--   Edward Weston
+Jean Charlot
 
--   Jean Charlot
+Mr. and Mrs. Wilson
 
--   Mr. and Mrs. Wilson
+Karin Higa (1966–2013)
 
--   Karin Higa (1966–2013)
+ShiPu Wang
 
--   ShiPu Wang
+Ignacio Zuloaga (1870–1945)
 
--   Ignacio Zuloaga (1870–1945)
+Hojin Miyoshi
 
--   Hojin Miyoshi
+Sekishun Masuzo Uyeno
 
--   Sekishun Masuzo Uyeno
+T. B. Okamura
 
--   T. B. Okamura
+Ione Rayburn
 
--   Ione Rayburn
+Nowland B. Zane (1885–1945)
 
--   Nowland B. Zane (1885–1945)
+Margaret Skavlan
 
--   Margaret Skavlan
+Gordon Chang
 
--   Gordon Chang
+Antony Anderson, *Los Angeles Times*
 
--   Antony Anderson, *Los Angeles Times*
+Arthur Millier
 
--   Arthur Millier
+Paul Landacre
 
--   Paul Landacre
+President Franklin D. Roosevelt
 
--   President Franklin D. Roosevelt
+Koichi Nomiyama (1900–1984)
 
--   Koichi Nomiyama (1900–1984)
+Tomoye Sawa, aka Gakuhajo
 
--   Tomoye Sawa, aka Gakuhajo
+Irene Tsukada Simonian
 
--   Irene Tsukada Simonian
+Dane Ishibashi
 
--   Dane Ishibashi
+Bonnie Clark; not *Dr.*
 
--   Bonnie Clark; not *Dr.*
+Theodore Wores
 
--   Theodore Wores
+John A. Stanton
 
--   John A. Stanton
+M. Earl Cummings
 
--   M. Earl Cummings
+Robert H. Fletcher (couldn’t confirm online)
 
--   Robert H. Fletcher ([couldn’t confirm online]{.mark})
+Harry Everett Alderson (couldn’t confirm online)
 
--   Harry Everett Alderson ([couldn’t confirm online]{.mark})
+C. Chapel Judson
 
--   C. Chapel Judson
+Alice B. Chittenden
 
--   Alice B. Chittenden
+Jeff Gunderson, Archivist/Librarian of the SFAI Legacy Foundation + Archives
 
--   Jeff Gunderson, Archivist/Librarian of the SFAI Legacy Foundation + Archives
+Helen A. Anderson
 
--   Helen A. Anderson
+Ruth W. Burns
 
--   Ruth W. Burns
+Jessie P. Calhoun
 
--   Jessie P. Calhoun
+Josephene Chambers
 
--   Josephene Chambers
+Harvey Stewart Hastings
 
--   Harvey Stewart Hastings
+Edna A. Jones
 
--   Edna A. Jones
+Jessie G. Layne
 
--   Jessie G. Layne
+Marion Leaver
 
--   Marion Leaver
+Josephine L. Preble
 
--   Josephine L. Preble
+Claude B. Zachary, University Archivist and Manuscripts Librarian, USC Libraries
 
--   Claude B. Zachary, University Archivist and Manuscripts Librarian, USC Libraries
+Hoang Tran, Director of Archives & Collections, PAFA
 
--   Hoang Tran, Director of Archives & Collections, PAFA
+Henry McCarter
 
--   Henry McCarter
+Hugh Breckenridge
 
--   Hugh Breckenridge
+Daniel Garber
 
--   Daniel Garber
+Memphis Despain
 
--   Memphis Despain
+Noriko Okada
 
--   Noriko Okada
+David Hirai
 
--   David Hirai
+Reginald Poland
 
--   Reginald Poland
+Grace Keiko Nozaki
 
--   Grace Keiko Nozaki
+Timothy L. Pflueger
 
--   Timothy L. Pflueger
+Reverend Taizo Kitagawa (can’t confirm online)
 
--   Reverend Taizo Kitagawa ([can’t confirm online]{.mark})
+Tomoye Sawa, known professionally as Gakuhajo
 
--   Tomoye Sawa, known professionally as Gakuhajo
+Frank Tsuchiya
 
--   Frank Tsuchiya
+Frank Torizawa
 
--   Frank Torizawa
+## Places
 
-Places
+Pennsylvania Academy of the Fine Arts; PAFA after first use
 
--   Pennsylvania Academy of the Fine Arts – PAFA after first use
+Little Tokyo, East First Street, downtown Los Angeles
 
--   Little Tokyo, East First Street, downtown Los Angeles
+Granada Relocation Center
 
--   Granada Relocation Center
+Amache
 
--   Amache
+Bunkado
 
--   Bunkado
+Japanese American National Museum
 
--   Japanese American National Museum
+West Coast
 
--   West Coast
+California School of Design (later renamed the San Francisco Art Institute)
 
--   California School of Design (later renamed the San Francisco Art Institute)
+University of Southern California
 
--   University of Southern California
+the Azores
 
--   the Azores
+Gibraltar
 
--   Gibraltar
+Castel dell’Ovo, in Naples
 
--   Castel dell’Ovo, in Naples
+Bunrindo
 
--   Bunrindo
+Japanese Union Church
 
--   Japanese Union Church
+San Francisco Museum of Art, Palace of Fine Arts
 
--   San Francisco Museum of Art, Palace of Fine Arts
+Los Angeles Museum of History, Science, and Art; now the Los Angeles County Museum of Art
 
--   Los Angeles Museum of History, Science, and Art; now the Los Angeles County Museum of Art
+Fine Arts Gallery of San Diego; now the San Diego Museum of Art
 
--   Fine Arts Gallery of San Diego; now the San Diego Museum of Art
+Sumida Music Store ([an’t confirm online)
 
--   Sumida Music Store ([can’t confirm online]{.mark})
+University of Oregon, Eugene
 
--   University of Oregon, Eugene
+Chapingo
 
--   Chapingo
+Cuernavaca
 
--   Cuernavaca
+Taxco
 
--   Taxco
+Church of Santa Prisca, Taxco
 
--   Church of Santa Prisca, Taxco
+Mission Inn, Riverside, California
 
--   Mission Inn, Riverside, California
+Miyako Hotel
 
--   Miyako Hotel
+Red Rock Canyon
 
--   Red Rock Canyon
+Red Rock Canyon State Park
 
--   Red Rock Canyon State Park
+Kanto
 
--   Kanto
+Kinki
 
--   Kinki
+Kansai
 
--   Kansai
+Shikoku
 
--   Shikoku
+Kyushu
 
--   Kyushu
+Toyajyo Elementary School (can’t confirm online)
 
--   Toyajyo Elementary School ([can’t confirm online]{.mark})
+Pearl Harbor – attacked December 7, 1941
 
--   Pearl Harbor – attacked December 7, 1941
+Santa Anita Assembly Center
 
--   Santa Anita Assembly Center
+Amache Silk Screen Shop (<https://encyclopedia.densho.org/Amache%20Silk%20Screen%20Shop/>)
 
--   Amache Silk Screen Shop (<https://encyclopedia.densho.org/Amache%20Silk%20Screen%20Shop/>)
+Arkansas River
 
--   Arkansas River
+Mark Hopkins Institute of Art (later San Francisco Art Institute)
 
--   Mark Hopkins Institute of Art (later San Francisco Art Institute)
+Rafu Nichibei Art Salon
 
--   Rafu Nichibei Art Salon
+Koyasan Beikoku Betsuin
 
--   Koyasan Beikoku Betsuin
+Wakayama (Ueyama’s home prefecture)
 
--   Wakayama (Ueyama’s home prefecture)
+Katsuura coast
 
--   Katsuura coast
+## Other Proper Nouns, etc.
 
-Other Proper Nouns, etc.
+Exclusionary Period, 1882–1952
 
--   Exclusionary Period, 1882–1952
+Chinese Exclusion Art, 1882
 
--   Chinese Exclusion Art, 1882
+Gentlemen’s Agreement, 1907–08
 
--   Gentlemen’s Agreement, 1907–08
+Alien Land Law, California, 1913
 
--   Alien Land Law, California, 1913
+Immigration Act (Johnson-Reed Act), 1924
 
--   Immigration Act (Johnson-Reed Act), 1924
+McCarran-Walter Act (Immigration and Nationality Act), 1952
 
--   McCarran-Walter Act (Immigration and Nationality Act), 1952
+*Paintings and Drawings by Representative Modern Artists*, 1920
 
--   *Paintings and Drawings by Representative Modern Artists*, 1920
+*Paintings and Drawings by American Artists Showing the Later Tendencies in Art*, 1921
 
--   *Paintings and Drawings by American Artists Showing the Later Tendencies in Art*, 1921
+William Emlen Cresson Memorial Travel Scholarship
 
--   William Emlen Cresson Memorial Travel Scholarship
+the ship *Canopic*
 
--   the ship *Canopic*
+SS *France*; the ship *France*
 
--   SS *France*; the ship *France*
+Shaku-do-sha
 
--   Shaku-do-sha
+East West Art Society
 
--   East West Art Society
+Painters and Sculptors of Southern California – [italicize]{.mark}? (pg. 8)
 
--   Painters and Sculptors of Southern California – [italicize]{.mark}? (pg. 8)
+Association of Christian Women ([can’t confirm online]{.mark})
 
--   Association of Christian Women ([can’t confirm online]{.mark})
+*Revista de Revistas* (capitalization from <https://digitalcollections.smu.edu/digital/collection/pwl/id/62>)
 
--   *Revista de Revistas* (capitalization from <https://digitalcollections.smu.edu/digital/collection/pwl/id/62>)
+Los Angeles Art Association
 
--   Los Angeles Art Association
+Golden Gate International Exposition, San Francisco, 1940 (not italicized)
 
--   Golden Gate International Exposition, San Francisco, 1940 (not italicized)
+Executive Order No. 9066 – signed February 19, 1942
 
--   Executive Order No. 9066 – signed February 19, 1942
+War Relocation Authority (WRA) – Executive Order 9102 – signed March 18, 1942
 
--   War Relocation Authority (WRA) – Executive Order 9102 – signed March 18, 1942
+the *Granada Pioneer*
 
--   the *Granada Pioneer*
+Amache Consumers Enterprises, Inc.; the co-op store at Amache
 
--   Amache Consumers Enterprises, Inc.; the co-op store at Amache
+*shikata ga nai*
 
--   *shikata ga nai*
+*gaman*
 
--   *gaman*
+*biwa*
 
--   *biwa*
+442nd Regimental Combat Team – established February 1, 1943
 
--   442nd Regimental Combat Team – established February 1, 1943
+100th Infantry Battalion – activated June 12, 1942
 
--   100th Infantry Battalion – activated June 12, 1942
+Los Angeles Palette Club ([can’t confirm online]{.mark})
 
--   Los Angeles Palette Club ([can’t confirm online]{.mark})
+Manzanar War Relocation Center, California
 
--   Manzanar War Relocation Center, California
+Friends of Amache
 
--   Friends of Amache
+Amache Preservation Society
 
--   Amache Preservation Society
+Issei (first-generation)
 
--   Issei (first-generation)
-
--   Nisei (second-generation)
+Nisei (second-generation)

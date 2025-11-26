@@ -442,347 +442,326 @@ Xicotencatl
 
 *NOTE: In the essays, there are currently highlighted placeholders for English translations for some of these terms*
 
--   [altepetl]{.underline} (city-state affiliation)
+*altepetl* (city-state affiliation)
 
--   [amate]{.underline} (paper)
+*amate* (paper)
 
--   [biombos]{.underline} (folding screens intended for the private rooms)
+*biombos* (folding screens intended for the private rooms)
 
--   [braceros]{.underline}
+*braceros*
 
--   [cabareteras]{.underline} (urban melodramas)
+*cabareteras* (urban melodramas)
 
--   [cacique]{.underline} (chief)
+*cacique* (chief)
 
--   [calavera]{.underline} (skull)
+*calavera* (skull)
 
--   [calendarios]{.underline}
+*calendarios*
 
--   [carnales]{.underline}
+*carnales*
 
--   [castas]{.underline} (casteism)
+*castas* (casteism)
 
--   La Chingada (Note: proper noun not italic)
+La Chingada (Note: proper noun not italic)
 
--   [científicos]{.underline} (scientists, writers, artists, and intellectuals)
+*científicos* (scientists, writers, artists, and intellectuals)
 
--   [cihuacoatl]{.underline}
+*cihuacoatl*
 
--   [cihuatl]{.underline} (adult married women)
+*cihuatl* (adult married women)
 
--   [cihuatlanqui]{.underline} (an honored woman who specialized in arranging and negotiating marriages among elite families)
+*cihuatlanqui* (an honored woman who specialized in arranging and negotiating marriages among elite families)
 
--   [cihuatlatoani]{.underline} (female ruler)
+*cihuatlatoani* (female ruler)
 
--   [conquista]{.underline}
+*conquista*
 
--   [corridos]{.underline}
+*corridos*
 
--   [costumbrismo]{.underline}
+*costumbrismo*
 
--   [criolla]{.underline}
+*criolla*
 
--   [criollos]{.underline} (Mexican-born Spaniards)
+*criollos* (Mexican-born Spaniards)
 
--   [encomienda]{.underline}
+*encomienda*
 
--   [enconchados]{.underline} (shell mosaic paintings)
+*enconchados* (shell mosaic paintings)
 
--   [extranjeros]{.underline} (foreigners)
+*extranjeros* (foreigners)
 
--   [fotonovelas]{.underline}
+*fotonovelas*
 
--   [gavacho]{.underline}
+*gavacho*
 
--   [huipil]{.underline}
+*huipil*
 
--   [ichpochtli]{.underline} (an unmarried young woman)
+*ichpochtli* (an unmarried young woman)
 
--   [la lengua]{.underline}
+*la lengua*
 
--   [lienzos]{.underline} (painted cloth sheets)
+*lienzos* (painted cloth sheets)
 
--   La Llorona (Note: proper noun not italic)
+La Llorona (Note: proper noun not italic)
 
--   [lotería]{.underline}
+*lotería*
 
--   [macuahuitl]{.underline} (obsidian-bladed club)
+*macuahuitl* (obsidian-bladed club)
 
--   [Malia teuccihuatl]{.underline} (“Malia the lordly woman,” or “woman ruler”)
+*Malia teuccihuatl* (“Malia the lordly woman,” or “woman ruler”)
 
--   [malinal]{.underline} (glyph)
+*malinal* (glyph)
 
--   [malinches]{.underline}
+*malinches*
 
--   [malinchismo]{.underline}
+*malinchismo*
 
--   [malinchista]{.underline}
+*malinchista*
 
--   [la matriz]{.underline} (the womb)
+*la matriz* (the womb)
 
--   [mentalité]{.underline}
+*mentalité*
 
--   [mestizaje]{.underline}
+*mestizaje*
 
--   [mestizo]{.underline}
+*mestizo*
 
--   [monografías]{.underline}
+*monografías*
 
--   [mujeres malas]{.underline} (socially constructed “bad women”)
+*mujeres malas* (socially constructed “bad women”)
 
--   [nepantla]{.underline} (in-between)
+*nepantla* (in-between)
 
--   [panadería]{.underline} (bakery)
+*panadería* (bakery)
 
--   [patria]{.underline} (fatherland/homeland)
+*patria* (fatherland/homeland)
 
--   [pochos]{.underline}
+*pochos*
 
--   [pochteca]{.underline} (Aztec merchant)
+*pochteca* (Aztec merchant)
 
--   [quechquemitl]{.underline}
+*quechquemitl*
 
--   [la raza cósmica]{.underline}
+*la raza cósmica*
 
--   [rebozo]{.underline} (shawl)
+*rebozo* (shawl)
 
--   [Sentimentalismo]{.underline}
+*Sentimentalismo*
 
--   [tlacuilos]{.underline} (scribes or painters); also [tlacuiloque]{.underline}
+*tlacuilos* (scribes or painters); also *tlacuiloque*
 
--   [tlatoani]{.underline} (emperor)
+*tlatoani* (emperor)
 
--   [traidora]{.underline} (traitor)
+*traidora* (traitor)
 
--   [la traidora]{.underline}
+*la traidora*
 
--   [vendepatria]{.underline} (traitor)
+*vendepatria* (traitor)
 
--   [vendida]{.underline}
+*vendida*
 
--   [xiuhpohualli]{.underline} (“year count”)
+*xiuhpohualli* (“year count”)
 
-*Other* (Note: Most spellings and changes are per Webster’s)
+### Other (Note: Most spellings and changes are per Webster’s)
 
--   Latinx
+Latinx
 
--   Maya
+Maya
 
--   postindependence
+postindependence
 
--   postrevolutionary
+postrevolutionary
 
-*Works*
+### Works
 
--   NOTE: In the essays, for works originally written/published in Spanish, the style is to give [Spanish title]{.underline} (English trans) upon first appearance, Spanish thereafter. Spanish alone suffices in the notes and bibliography. For those titles below that do not currently have an English translation listed, there are placeholders in the essays and these will be added at author review.
+NOTE: In the essays, for works originally written/published in Spanish, the style is to give *Spanish title* (English trans) upon first appearance, Spanish thereafter. Spanish alone suffices in the notes and bibliography. For those titles below that do not currently have an English translation listed, there are placeholders in the essays and these will be added at author review.
 
-```{=html}
-<!-- -->
-```
--   Style for books is italic (coded as underline) (e.g., [Amor y conquista]{.underline})
+Style for books is italic (e.g., *Amor y conquista*)
 
-```{=html}
-<!-- -->
-```
--   Style for stories, essays, songs, and poems is “Quote Marks” (e.g., “Los hijos de la Malinche”)
+Style for stories, essays, songs, and poems is “Quote Marks” (e.g., “Los hijos de la Malinche”)
 
--   Style for annals and codices is caps, no italic/underline (e.g., Annals of Tlatelolco)
+Style for annals and codices is caps, no italic/underline (e.g., Annals of Tlatelolco)
 
--   See placement of date in the following: [El naranjo]{.underline} (1993; The orange tree)
+See placement of date in the following: *El naranjo* (1993; The orange tree)
 
--   See “Capitalization” below for details about capitalization in titles
+See “Capitalization” below for details about capitalization in titles
 
-```{=html}
-<!-- -->
-```
--   [El abismo de las flores de sangre ó, La Malinche y Xicotencatl]{.underline}
+*El abismo de las flores de sangre ó, La Malinche y Xicotencatl*
 
--   [Amor y conquista]{.underline}
+*Amor y conquista*
 
--   Annals of Cuauhtitlan
+Annals of Cuauhtitlan
 
--   Annals of Tlatelolco
+Annals of Tlatelolco
 
--   [Antigüedades de Palenque]{.underline}
+*Antigüedades de Palenque*
 
--   [Atala]{.underline}
+*Atala*
 
--   [Biblioteca del niño Mexicano]{.underline}
+*Biblioteca del niño Mexicano*
 
--   Codex Aubin
+Codex Aubin
 
--   Codex Azcatitlan
+Codex Azcatitlan
 
--   Codex Chimalpopoca
+Codex Chimalpopoca
 
--   Codex en Cruz
+Codex en Cruz
 
--   Codex Mexicanus
+Codex Mexicanus
 
--   Codex Telleriano-Remensis \[HYPHEN\]
+Codex Telleriano-Remensis [HYPHEN]
 
--   [Cuarenta siglos de arte mexicano]{.underline}
+*Cuarenta siglos de arte mexicano*
 
--   [Descripción de la ciudad y provincia de Tlaxcala]{.underline}
+*Descripción de la ciudad y provincia de Tlaxcala*
 
--   [Diosa y hembra]{.underline}
+*Diosa y hembra*
 
--   [Fernand Cortez, ou La conquête du Mexique]{.underline} (Hernán Cortés, or the Conquest of Mexico)
+*Fernand Cortez, ou La conquête du Mexique* (Hernán Cortés, or the Conquest of Mexico)
 
--   Florentine Codex
+Florentine Codex
 
--   “Los hijos de la Malinche” (The sons of Malinche) \[Note: This is sometimes used with the English title only; queried\]
+“Los hijos de la Malinche” (The sons of Malinche) [Note: This is sometimes used with the English title only; queried]
 
--   [Historia antigua de México]{.underline}
+*Historia antigua de México*
 
--   [Historia de la bella Mallitzin ó doña Marina]{.underline}
+*Historia de la bella Mallitzin ó doña Marina*
 
--   [Historia de la conquista de México]{.underline}
+*Historia de la conquista de México*
 
--   [Historia de las Indias de Nueva España]{.underline} (History of the Indies of New Spain)
+*Historia de las Indias de Nueva España* (History of the Indies of New Spain)
 
--   [Historia de Tlaxcala]{.underline}
+*Historia de Tlaxcala*
 
--   [Histoire générale des Voyages]{.underline}
+*Histoire générale des Voyages*
 
--   [Historia verdadera de la conquista de la Nueva España]{.underline}
+*Historia verdadera de la conquista de la Nueva España*
 
--   [The Labyrinth of Solitude]{.underline} \[use Spanish title?\]
+*The Labyrinth of Solitude* [use Spanish title?]
 
--   Lienzo de Tlaxcala
+Lienzo de Tlaxcala
 
--   [Literatura Chicana: Texto y context]{.underline}
+*Literatura Chicana: Texto y context*
 
--   [Malinche]{.underline}
+*Malinche*
 
--   “Malinche as Translator” \[start with Spanish title?\]
+“Malinche as Translator” [start with Spanish title?]
 
--   [Malintzin’s Choices: An Indian Woman in the Conquest of Mexico]{.underline}
+*Malintzin’s Choices: An Indian Woman in the Conquest of Mexico*
 
--   [Manuscrito del aperreamiento]{.underline} (Dogging manuscript)
+*Manuscrito del aperreamiento* (Dogging manuscript)
 
--   [Los mártires del Anáhuac]{.underline}
+*Los mártires del Anáhuac*
 
--   [El naranjo]{.underline} (The orange tree)
+*El naranjo* (The orange tree)
 
--   [Las ocho relaciones]{.underline} (Relations of Chimalpahin)
+*Las ocho relaciones* (Relations of Chimalpahin)
 
--   [Pièce d’un procès]{.underline}
+*Pièce d’un procès*
 
--   Texas fragment
+Texas fragment
 
--   [Todos los gatos son pardos]{.underline}
+*Todos los gatos son pardos*
 
--   [La verdadera historia de Malinche]{.underline}
+*La verdadera historia de Malinche*
 
--   “Water Pouring Song” \[start with Spanish title?\]
+“Water Pouring Song” [start with Spanish title?]
 
--   [Xicoténcatl]{.underline}
+*Xicoténcatl*
 
-Capitalization
+## Capitalization
 
--   For Spanish titles, only cap initial word and proper nouns for titles—e.g., [Historia de la conquista de México]{.underline} (BUT cap any word that appears after a colon in a title, per usual YUP style)
+For Spanish titles, only cap initial word and proper nouns for titles—e.g., *Historia de la conquista de México* (BUT cap any word that appears after a colon in a title, per usual YUP style)
 
--   English titles follow typical headline caps; EXCEPT English titles used as translations that follow a Spanish title use initial/proper noun caps only: e.g., [El naranjo]{.underline} (The orange tree)
+English titles follow typical headline caps; EXCEPT English titles used as translations that follow a Spanish title use initial/proper noun caps only: e.g., *El naranjo* (The orange tree)
 
-```{=html}
-<!-- -->
-```
--   lowercase job titles (e.g., president), unless they precede the person’s name (e.g., President Obama)
+lowercase job titles (e.g., president), unless they precede the person’s name (e.g., President Obama)
 
--   Note CMS 8.79 on styles: Lowercase the names of styles, unless capitalization is needed to distinguish them from the generic words used in everyday speech.
+Note CMS 8.79 on styles: Lowercase the names of styles, unless capitalization is needed to distinguish them from the generic words used in everyday speech.
 
-```{=html}
-<!-- -->
-```
--   Aztec Empire
+Aztec Empire
 
--   Book XII
+Book XII
 
--   Chicano Movement
+Chicano Movement
 
--   La Chingada
+La Chingada
 
--   Chontal Maya
+Chontal Maya
 
--   Columbus Quincentenary
+Columbus Quincentenary
 
--   Conquest
+Conquest
 
--   conquistador
+conquistador
 
--   the Crown
+the Crown
 
--   cubist
+cubist
 
--   feast of Toxcatl
+feast of Toxcatl
 
--   Golden Age (of cinema)
+Golden Age (of cinema)
 
--   independence
+independence
 
--   Indian
+Indian
 
--   Indigenous
+Indigenous
 
--   Inquisition
+Inquisition
 
--   La Llorona
+La Llorona
 
--   [malinches]{.underline}
+*malinches*
 
--   [malinchismo]{.underline}
+*malinchismo*
 
--   [malinchista]{.underline}
+*malinchista*
 
--   Mexican Revolution
+Mexican Revolution
 
--   Mexica Triple Alliance
+Mexica Triple Alliance
 
--   Nahuatl
+Nahuatl
 
--   Native
+Native
 
--   neoclassicism
+neoclassicism
 
--   Orientalism
+Orientalism
 
--   Restored Republic
+Restored Republic
 
--   Romanticism (movement); romantic (more generally)
+Romanticism (movement); romantic (more generally)
 
--   surrealist
+surrealist
 
-> Hyphenation
+## Hyphenation
 
--   Per CMS, no hyphen following –ly words
+Per CMS, no hyphen following –ly words
 
--   black-and-white (adj.)
+black-and-white (adj.)
 
--   early twentieth century; early twentieth-century art (adj.)
+early twentieth century; early twentieth-century art (adj.)
 
--   late twentieth century; late twentieth-century art (adj.)
+late twentieth century; late twentieth-century art (adj.)
 
--   mid-twentieth century; mid-twentieth-century art (adj.)
+mid-twentieth century; mid-twentieth-century art (adj.)
 
--   mixed-race person (adj.)
+mixed-race person (adj.)
 
--   twentieth century (n); twentieth-century art (adj.)
+twentieth century (n); twentieth-century art (adj.)
 
-Italicization
+## Italicization
 
--   Foreign words are italic only upon their first appearance, Roman thereafter in each chapter
+Foreign words are italic only upon their first appearance, Roman thereafter in each chapter
 
-```{=html}
-<!-- -->
-```
--   Translations of foreign titles are not italic—e.g., [El naranjo]{.underline} (The orange tree)
+Translations of foreign titles are not italic—e.g.,*El naranjo* (The orange tree)
 
-```{=html}
-<!-- -->
-```
--   Italicize punctuation following italicized words \[NOTE: Since italic is coded as underline, this means that the comma after an underlined word should also be underlined.\]
+ Italicize punctuation following italicized words 
 
--   No ital. needed if a word is in Webster’s
+No ital. needed if a word is in Webster’s
 
--   No ital. for proper nouns
+No ital. for proper nouns

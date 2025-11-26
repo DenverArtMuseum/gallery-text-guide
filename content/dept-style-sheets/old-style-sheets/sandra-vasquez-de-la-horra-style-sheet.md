@@ -6,86 +6,85 @@ toc: false
 menu: false
 ---
 
-Names
+Date: May 2023
+Developed by Leslie Murrell
 
--   Sandra Vásquez de la Horra
+## Names
 
-    -   Vásquez de la Horra thereafter
+Sandra Vásquez de la Horra; Vásquez de la Horra thereafter
 
-Proper nouns
+## Proper nouns
 
--   Atacama Desert
+Atacama Desert
 
--   Valle de la Luna
+Valle de la Luna
 
--   San Pedro de Atacama
+San Pedro de Atacama; San Pedro is fine when mentioned within the context of the Atacama Desert
 
-    -   San Pedro is fine when mentioned within the context of the Atacama Desert
+Valle Nevado
 
--   Valle Nevado
+Peñuelas Lake
 
--   Peñuelas Lake
+Cerro Mauco
 
--   Cerro Mauco
+Chiloé Island
 
--   Chiloé Island
+Andes Mountains
 
--   Andes Mountains
+Rocky Mountains
 
--   Rocky Mountains
+Candomblé
 
--   Candomblé
+Olorum
 
--   Olorum
+Viña del Mar
 
--   Viña del Mar
+Universidad Viña del Mar
 
--   Universidad Viña del Mar
+Augusto Pinochet
 
--   Augusto Pinochet
+Alfredo Jaar
 
--   Alfredo Jaar
+Cecilia Vicuña
 
--   Cecilia Vicuña
+Jorge Tacla
 
--   Jorge Tacla
+Voluspa Jarpa
 
--   Voluspa Jarpa
+Jannis Kounellis
 
--   Jannis Kounellis
+Rosemarie Trockel
 
--   Rosemarie Trockel
+Joseph Beuys
 
--   Joseph Beuys
+Nam June Paik
 
--   Nam June Paik
+Gerhard Richter
 
--   Gerhard Richter
+Anselm Kiefer
 
--   Anselm Kiefer
+Candida Höfer
 
--   Candida Höfer
+Katharina Grosse
 
--   Katharina Grosse
+Albrecht Dürer
 
--   Albrecht Dürer
+Cy Twombly
 
--   Cy Twombly
+Hans Theo Richter Prize
 
--   Hans Theo Richter Prize
+Sächsische Akademie der Künste
 
--   Sächsische Akademie der Künste
+Käthe Kollwitz Prize
 
--   Käthe Kollwitz Prize
+Berlin Academy of Arts
 
--   Berlin Academy of Arts
+Pliny the Elder
 
--   Pliny the Elder
+*Natural History*
 
--   *Natural History*
+Kora
 
--   Kora
+## Terms
 
-Terms
-
--   *orixá* \<italicized on first mention\>
+*orixá* <italicized on first mention>

@@ -1,23 +1,22 @@
 ---
 title: Paris to Hollywood The Fashion and Influence of Véronique and Gregory Peck Style Sheet
 layout: essay
-order: 12018
+order: 12019
 toc: false
 menu: false
 ---
-Peck style sheet
+Developed May 2020
 
-5/1/20
-
+## Rules
 Decades: spell out (seventies, eighties) but 1960s also OK
 
-**Proper names—People**
+## Proper names—People
 
 Lauren Bacall
 
 Roland Barthes
 
-\[the\] Begum Aga Khan
+[the] Begum Aga Khan
 
 Gisèle Baudouin
 
@@ -45,7 +44,7 @@ Véronique Peck (note accent in first name)
 
 Princess Grace and Prince Rainier
 
-**Proper names—Places**
+## Proper names—Places
 
 Cinecittà
 
@@ -63,7 +62,7 @@ Saint-Jean-Cap-Ferrat
 
 Villa Torrigiani—in [Florence]{.underline} (there’s another one elsewhere)
 
-**Proper names—Designers**
+## Proper names—Designers
 
 Azzedine Alaïa
 
@@ -73,7 +72,7 @@ BUCOL
 
 Giorgio Armani
 
-Balenciaga \[Cristóbal Balenciaga\]
+Balenciaga [Cristóbal Balenciaga]
 
 Marc Bohan
 
@@ -97,7 +96,7 @@ Madame Renée, Madame Colette, Madame Simone Noir
 
 Mingolini-Gugenheim
 
-Moschino \[Franco Moschino\]
+Moschino [Franco Moschino]
 
 Thea Porter
 
@@ -121,7 +120,7 @@ Madelei Vionnet
 
 Gustav Zumsteg
 
-**Fabrics and styles**
+## Fabrics and styles
 
 black tie
 
@@ -147,7 +146,7 @@ streetwear
 
 T-shirt
 
-**Foreign words**
+## Foreign words
 
 *France-Soir*
 
@@ -159,6 +158,6 @@ T-shirt
 
 *vendeuses*
 
-**Events**
+## Events
 
 First Italian fashion show, 1951

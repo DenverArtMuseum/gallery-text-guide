@@ -6,19 +6,16 @@ toc: false
 menu: false
 ---
 
-**Style Sheet for Robert Adams Companion Guide**
+Date: May 2021
+Developed by Valerie Hellstein
 
-Created: May 5, 2021
+## Sources
 
-**Sources:**
-
-*Chicago Manual of Style*, 17^th^ ed.
-
+*Chicago Manual of Style*, 17th ed.
 DAM Style Guide
-
 Merriam-Webster collegiate dictionary, 11^th^ ed.
 
-**Artists illustrated in catalog**
+## Artists illustrated in catalog
 
 Robert Adams, American, born 1937
 
@@ -102,7 +99,7 @@ Edward Weston, American, 1886–1958
 
 William Wylie, American, born 1957
 
-**Terms and Other Names**
+## Terms and Other Names
 
 **A**
 
@@ -212,7 +209,7 @@ Dorothea Lange
 
 light-filled (adj.)
 
-“Loch Lomond” \[Scottish folk song\]
+“Loch Lomond” [Scottish folk song]
 
 long-term (adj.)
 
@@ -306,11 +303,11 @@ up close (adv. and adj.)
 
 Vietnam War
 
-*Viêt Nam: Untitled, But Thap* \[title of An-My Lê photo, **per artist**\]
+*Viêt Nam: Untitled, But Thap* [title of An-My Lê photo, per artist]
 
 **W**
 
-*Warbaby* \[ship name\]
+*Warbaby* [ship name]
 
 William Wegman
 
@@ -328,18 +325,18 @@ zigzags (v.)
 
 Fred Zinnemann
 
-**Punctuation**
+## Punctuation
 
 Serial comma
 
-**Numbers and Dates**
+## Numbers and Dates
 
 35 mm (space, no period; per DAM style)
 
-Spell out numbers one through one hundred \[CMoS 9.2\]
+Spell out numbers one through one hundred [CMoS 9.2]
 
 one hundred-exposure roll of flexible film
 
-50˚ S \[with space before S\]
+50˚ S [with space before S]
 
-**Miscellaneous notes**
+

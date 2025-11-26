@@ -5,190 +5,185 @@ order: 120015
 toc: false
 menu: false
 ---
-**Russell in Denver Style Sheet**
+Date: April 2023
+Developed by Leslie Murrell
 
-**Digital catalog**
+## Names
 
-**Names**
+Charles M. Russell on first mention
 
--   Charles M. Russell on first mention
+- Charles acceptable after since the two main subjects have the same last name \<preferred over “Charlie” per Christoph\>
 
-    -   Charles acceptable after since the two main subjects have the same last name \<preferred over “Charlie” per Christoph\>
+- “Marion” on first mention? The middle name is included on the tombstones.
 
-    -   [“Marion” on first mention? The middle name is included on the tombstones.]{.mark}
+Nancy Russell on first mention
 
--   Nancy Russell on first mention
+-  Nancy acceptable after since the two main subjects have the same last name
 
-    -   Nancy acceptable after since the two main subjects have the same last name
+The Russells
 
--   The Russells
+The Russells’ arrival
 
--   The Russells’ arrival
+Cyrus Boutwell
 
--   Cyrus Boutwell
+Charles Waldo Love
 
--   Charles Waldo Love
+Allen Tupper True
 
--   Allen Tupper True
+John E. Thompson
 
--   John E. Thompson
+William Shaw Ward
 
--   William Shaw Ward
+Roland Reed
 
--   Roland Reed
+Thomas A. Petrie
 
--   Thomas A. Petrie
+Joan Carpenter Troccoli
 
--   Joan Carpenter Troccoli
+Brian W. Dippie
 
--   Brian W. Dippie
+Lauren Anuszeswki [check with Valerie on spelling]
 
--   Lauren Anuszeswki \<[check with Valerie on spelling]{.mark}\>
+Pike Miller
 
--   Pike Miller
+“Pony” Bill Davis [confirm in Back-Tracking; can’t find online]
 
--   “Pony” Bill Davis \<[confirm in Back-Tracking; can’t find online]{.mark}\>
+Olney Newell
 
--   Olney Newell
+Frederic G. Renner
 
--   Frederic G. Renner
+Will Rogers
 
--   Will Rogers
+James Willard Schultz
 
--   James Willard Schultz
+Natahki (Fine Shield Woman)
 
--   Natahki (Fine Shield Woman)
+Carrie Adell Strahorn
+ Lieutenant John H. Beacom
 
--   Carrie Adell Strahorn
+Nis-sύ kai-yo
 
--   Lieutenant John H. Beacom
+Frank B. Linderman
 
--   Nis-sύ kai-yo
+Rick Stewart
 
--   Frank B. Linderman
+Benjamin Zoppo
 
--   Rick Stewart
+## Proper nouns
 
--   Benjamin Zoppo
+The Brown Palace Hotel and Spa <their website caps “The” even in running text, which I’ll allow on first mention>; the Brown Palace after <per CMS 8.68>
 
-**Proper nouns**
+Union Pacific Railroad
 
--   The Brown Palace Hotel and Spa \<their website caps “The” even in running text, which I’ll allow on first mention\>
+Kansas Pacific
 
-    -   the Brown Palace after \<per CMS 8.68\>
+Atchison, Topeka and Santa Fe Railway
+ Union Station
 
--   Union Pacific Railroad
+Colorado State Capitol building
 
--   Kansas Pacific
+Tabor Grand Opera House
 
--   Atchison, Topeka and Santa Fe Railway
+Denverite
 
--   Union Station
+Panic of 1893
 
--   Colorado State Capitol building
+National Western Stock Show
 
--   Tabor Grand Opera House
+Denver Tramway Strike
 
--   Denverite
+Prohibition
 
--   Panic of 1893
+Ku Klux Klan
 
--   National Western Stock Show
+Denver Artists’ Club
 
--   Denver Tramway Strike
+Denver Art Association
 
--   Prohibition
+McNichols Civic Center Building
 
--   Ku Klux Klan
+Civic Center Park
 
--   Denver Artists’ Club
+Colorado Museum of Natural History
 
--   Denver Art Association
+Denver Museum of Nature and Science
 
--   McNichols Civic Center Building
+Chappell House
 
--   Civic Center Park
+Denver Art Museum
 
--   Colorado Museum of Natural History
+Brinton Terrace
 
--   Denver Museum of Nature and Science
+Fine Arts Academy of Denver
 
--   Chappell House
+Denver Academy of Fine and Applied Arts
 
--   Denver Art Museum
+Queen Anne style
 
--   Brinton Terrace
+Italian Renaissance style
 
--   Fine Arts Academy of Denver
+the *Rocky Mountain News* <“the” lowercased in running text, deleted entirely for citations>
 
--   Denver Academy of Fine and Applied Arts
+Cactus Club
 
--   Queen Anne style
+*The Masterworks of Charles M. Russell: A Retrospective of Paintings and Sculpture*
 
--   Italian Renaissance style
+Gilcrease Museum
 
--   the *Rocky Mountain News* \<“the” lowercased in running text, deleted entirely for citations\>
+Museum of Fine Arts, Houston, <note comma after “Houston” in running text; per their website>
 
--   Cactus Club
+Petrie Institute of Western American Art
 
--   *The Masterworks of Charles M. Russell: A Retrospective of Paintings and Sculpture*
+*Western Passages*
 
--   Gilcrease Museum
+Amon Carter Museum of American Art <name changed to this in 2010>
 
--   Museum of Fine Arts, Houston, \<note comma after “Houston” in running text; per their website\>
+- but Amon Carter Museum of Western Art for citation from 1966 <original name of museum>
 
--   Petrie Institute of Western American Art
+- but Amon Carter Museum for citation from 1993 and 1994 <name from 1977 to 2010>
 
--   *Western Passages*
+National Cowboy & Western Heritage Museum <keeping “&”>
 
--   Amon Carter Museum of American Art \<name changed to this in 2010\>
+Magness Collection
 
-    -   but Amon Carter Museum of Western Art for citation from 1966 \<original name of museum\>
+Glacier National Park; the park
 
-    -   but Amon Carter Museum for citation from 1993 and 1994 \<name from 1977 to 2010\>
+Judith Basin
 
--   National Cowboy & Western Heritage Museum \<keeping “&”\>
+*Fifteen Thousand Miles by Stage: A Woman’s Unique Experience during Thirty Years of Path Finding and Pioneering from the Missouri to the Pacific and from Alaska to Mexico*
 
--   Magness Collection
+Blackfeet
 
--   Glacier National Park; the park
+Kootenai
 
--   Judith Basin
+Bull Head Lodge
 
--   *Fifteen Thousand Miles by Stage: A Woman’s Unique Experience during Thirty Years of Path Finding and Pioneering from the Missouri to the Pacific and from Alaska to Mexico*
+*How the Buffalo Lost His Crown*
 
--   Blackfeet
+*Indian Why Stories: Sparks from War Eagle’s Lodge-Fire*
 
--   Kootenai
+*Indian Old-Man Stories: More Sparks from War Eagle’s Lodge-Fire*
 
--   Bull Head Lodge
+Roman Bronze Works
 
--   *How the Buffalo Lost His Crown*
+*Rawhide Rawlins Stories*
 
--   *Indian Why Stories: Sparks from War Eagle’s Lodge-Fire*
+*Great Falls Tribune*
 
--   *Indian Old-Man Stories: More Sparks from War Eagle’s Lodge-Fire*
+*Back-Trailing on the Old Frontiers*
 
--   Roman Bronze Works
+*More Rawhides*
 
--   *Rawhide Rawlins Stories*
+Montana Newspaper Association
 
--   *Great Falls Tribune*
+*Trails Plowed Under: Stories of the Old West*
 
--   *Back-Trailing on the Old Frontiers*
+Folsom Galleries
 
--   *More Rawhides*
+Mint Exhibition Railroad Car <capped as such in TAP fn. 22—unable to confirm online>
 
--   Montana Newspaper Association
+Minneapolis Institute of Arts <name until 2015, then they dropped the final “s”>
 
--   *Trails Plowed Under: Stories of the Old West*
+## Terms
 
--   Folsom Galleries
-
--   Mint Exhibition Railroad Car \<capped as such in TAP fn. 22—unable to confirm online\>
-
--   Minneapolis Institute of Arts \<name until 2015, then they dropped the final “s”\>
-
-**Terms**
-
--   Cow town (noun); cow-town (adjective)
+Cow town (noun); cow-town (adjective)

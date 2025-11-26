@@ -1,15 +1,20 @@
 ---
 title: Who Tells a Tale Adds a Tail Latin America and Contemporary Art Style Sheet
 layout: essay
-order: 12019
+order: 12021
 toc: false
 menu: false
 ---
-**Style Sheet: Who Tells a Tale Adds a Tail (***Quien cuenta un cuento añade un poco*)
 
-**Sources:** CMoS 17th ed., DAM style guide, M-W Unabridged, *Dreyer’s English*
+Date: June 2022
+Developed by Valerie Hellstein
 
-**Artist Names**
+ Who Tells a Tale Adds a Tail (*Quien cuenta un cuento añade un poco*)
+
+## Sources
+CMoS 17th ed., DAM style guide, M-W Unabridged, *Dreyer’s English*
+
+## Artist Names
 
 Eddie Rodolfo Aparicio (American, born 1990, lives and works Los Angeles)
 
@@ -47,7 +52,7 @@ Alan Sierra (Mexican, born 1990, lives and works in Basel, Switzerland)
 
 Yuli Yamagata (Brazilian, born 1989, lives and works in São Paulo)
 
-**Proper names**
+## Proper Nouns
 
 Abya Yala
 
@@ -69,7 +74,7 @@ Cordillera Central
 
 Diablo Cojuelo
 
-*Dos tipos de cuidado* (1953) \[Mexican film\]
+*Dos tipos de cuidado* (1953) [Mexican film]
 
 Ethnological Museum of Berlin
 
@@ -77,13 +82,13 @@ Dalton Gata
 
 Global South
 
-Huila \[Columbian state\]
+Huila [Columbian state]
 
-International Institute of Social History \[in Amsterdam\]
+International Institute of Social History [in Amsterdam]
 
 Island of Ayiti
 
-Kafka’s *The Metamorphosis* \[per *Dryer’s English*, p. 42\]
+Kafka’s *The Metamorphosis* [per *Dryer’s English*, p. 42]
 
 Barbara Kruger
 
@@ -99,7 +104,7 @@ Clarice Lispector
 
 Mapuche
 
-Mapudungun \[Mapuche language\]
+Mapudungun [Mapuche language]
 
 Maracaibo
 
@@ -107,13 +112,13 @@ Gabriel García Márquez
 
 Massif du Nord
 
-The Mistake Room \[an exhibition space in LA\]
+The Mistake Room [an exhibition space in LA]
 
 Moche
 
-Northside \[Denver neighborhood…per *Westword*\]
+Northside [Denver neighborhood…per *Westword*]
 
-*Ñuqa kausakusaq qhepayki-tapas / I will outlive you* (2017) \[Martínez Garay work\]
+*Ñuqa kausakusaq qhepayki-tapas / I will outlive you* (2017) [Martínez Garay work]
 
 Hélio Oiticica
 
@@ -139,9 +144,7 @@ Shining Path
 
 Luis Alberto Spinetta
 
-*telar*
-
-Tolima \[Columbian state\]
+Tolima [Columbian state]
 
 Tzʼutujil Maya
 
@@ -153,9 +156,9 @@ Jeanette Vizguerra
 
 Wallmapu
 
-Westwood \[Denver neighborhood\]
+Westwood [Denver neighborhood]
 
-**Words**
+## Words
 
 3-D
 
@@ -167,7 +170,7 @@ barrios (n. pl.)
 
 class signaling (n.)
 
-cosmoplastic \[not in the dictionary, but allowing authorial license\]
+cosmoplastic [not in the dictionary, but allowing authorial license]
 
 cosplayer
 
@@ -183,7 +186,7 @@ extractivism (n.)
 
 *konukos*
 
-*machi weyes* \[Mapuche healers\]
+*machi weyes* [Mapuche healers]
 
 *marica*
 
@@ -213,9 +216,9 @@ reexamine
 
 toward (not towards)
 
-*weye* \[healer\]
+*weye* [healer]
 
-**Rules**
+## Rules
 
 Website titles not italicized (CMoS 8.2)
 

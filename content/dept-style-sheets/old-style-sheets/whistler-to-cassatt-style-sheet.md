@@ -1,16 +1,17 @@
 ---
-title: Whistlyer to Cassatt American Painters in France Style Sheet
+title: Whistler to Cassatt American Painters in France Style Sheet
 layout: essay
-order: 12019
+order: 12020
 toc: false
 menu: false
 ---
-*Whistler to Cassatt: American Painters in France* Style Guide\
-Updated December 11, 2020
+Date: December 2020
 
-Sources: Chicago Manual of Style, Merriam-Webster, Getty ULAN (for artist names/dates)
+## Sources
+Chicago Manual of Style, Merriam-Webster, Getty ULAN (for artist names/dates)
 
-**Words** (not comprehensive; foreign language terms are italicized upon first use in each chapter unless otherwise noted)
+## Words 
+(not comprehensive; foreign language terms are italicized upon first use in each chapter unless otherwise noted)
 
 atelier (never italicized on its own)
 
@@ -50,8 +51,9 @@ femme fatale (no ital. Web.)
 
 inter alia (no ital. Web.)
 
-*léché\
-*mise-en-scène (no ital. Web.)
+*léché*
+
+mise-en-scène (no ital. Web.)
 
 *petits salons*
 
@@ -61,7 +63,8 @@ succès de scandale (no ital. Web.)
 
 *ukiyo-e*
 
-**People** (on first mention, include life dates \[leaving it up to Yale whether or not to stick with this\])
+## People
+(on first mention, include life dates [leaving it up to Yale whether or not to stick with this])
 
 Lawrence Alma-Tadema (1836–1912)
 
@@ -109,11 +112,11 @@ Alexandre Cabanel (1823–1889)
 
 John Constable
 
-Joseph DeCamp (
+Joseph DeCamp 
 
 Julien-Jules-Alphonse Deturck (1862–1937)
 
-Carolus-Duran (1837–1917) – *do not shorten to “Duran”*
+Carolus-Duran (1837–1917); *do not shorten to “Duran”*
 
 Mary Cassatt (1844–1926)
 
@@ -167,15 +170,15 @@ Frank Duveneck (1848–1919)
 
 Thomas Eakins (1844–1916)
 
-Henri Fantin-Latour (1836–1904) – *shorten to Fantin-Latour, not just “Fantin”*
+Henri Fantin-Latour (1836–1904); *shorten to Fantin-Latour, not just “Fantin”*
 
 Pierre-Èdouard Frére
 
-Frederick Carl Frieseke (1874–1939
+Frederick Carl Frieseke (1874–1939)
 
 Thomas Gainsborough (1727–1788)
 
-Elizabeth Jane Gardner (1837–1922) – *on first mention, footnote that she married William-Adolphe Bouguereau (1825–1905) in 1896*
+Elizabeth Jane Gardner (1837–1922); *on first mention, footnote that she married William-Adolphe Bouguereau (1825–1905) in 1896*
 
 Théophile Gautier (1811–1872)
 
@@ -251,7 +254,7 @@ John Marin (1870–1953)
 
 George du Maurier (1834–1896)
 
-Luc Olivier Merson (1846–1920) \[Nat’l Gallery\]
+Luc Olivier Merson (1846–1920) [Nat’l Gallery]
 
 Willard Leroy Metcalf (1858–1925)
 
@@ -261,7 +264,7 @@ Jean-François Millet (1814–1875)
 
 Claude Monet (1840–1926)
 
-Samuel F.B. Morse (1791–1872) – *note no space between initials*
+Samuel F.B. Morse (1791–1872); *note no space between initials*
 
 Henry Mosler (1841–1920)
 
@@ -375,7 +378,8 @@ Grant Wood (1891–1942)
 
 Adolphe Yvon (1817–1893)
 
-**Proper Names** (never italicized unless in the title of an artwork)
+## Proper Names
+(never italicized unless in the title of an artwork)
 
 Académie Carmen
 
@@ -454,7 +458,7 @@ Villiers-le-Bel
 
 French addresses: 11 passage Stanislas
 
-**Art Styles**
+## Art Styles
 
 Abstract Expressionism
 
@@ -492,7 +496,7 @@ Symbolist
 
 Tonalism
 
-**Events**
+## Events
 
 Whistler moved to London 1859
 
@@ -532,7 +536,7 @@ Cassatt joined the Impressionists in 1879
 
 Impressionists: eight exhibits between 1874 and 1886 after being spurned by Salon jurors
 
-**Whistler Paintings**
+## Whistler Paintings
 
 *The Coast of Brittany* or *Alone with the Tide*, 1861
 
@@ -570,7 +574,7 @@ Whistler’s *La Princesse du pays de la porcelain*
 
 *Sea and Rain: Variations in Violet and Green*, 1865
 
-**Other Artists**
+## Other Artists
 
 William Merritt Chase’s 1886 pastel *The White Rose* *(Portrait of Miss Jessup)*
 
@@ -654,54 +658,55 @@ Metcalf, *Marché de Kousse-Kousse à Tunis,* 1888 Salon
 
 Metcalf, *Ebbing Tide, Version 2*, 1907
 
-**Endnotes\
-***Archive/Manuscript Collection*
+## Endnotes
+### Archive/Manuscript Collection
 
 Lida Rose McCabe, “Mme. Bouguereau, Pathfinder,” New York Times Book Review and Magazine, February 19, 1922, p. 16, box 1, Elizabeth Gardner Bouguereau papers, 1853–1977, bulk 1864–1920, Archives of American Art, Smithsonian Institution (hereafter cited as Bouguereau papers).
 
-*Book*
+### Book
 
 Joëlle Bolloch, “Female Painters at the Paris Salon,” in Laurence Madeline et al, *Women Artists in Paris, 1850–1900* (New Haven: Yale University Press, 2017), 263
 
 Pierre Curie, “Female American Artists in Paris,” in *Mary Cassatt: An American Impressionist in Paris*, ed. Nancy Mowll Mathews and Pierre Curie (Brussels: Fonds Mercator, 2018), 158.
 
-*Dissertation/Thesis*
+### Dissertation/Thesis
 
 Denise Noël, “Les femmes peintres au Salon, 1863–1889,” (\[PhD diss./master’s thesis\], Université Paris VII-Denis Diderot, 1997), 163.
 
-*Journal*
+### Journal
 
 Tamar Garb, “Revising the Revisionists: The Formation of the Union des Femmes Peintres et Sculpteurs,” *Art Journal* 48, no. 1 (Spring 1989): 65
 
-*Magazine*
+### Magazine
 
 Clement King Shorter, ed., “Julian’s Studios. An Interview with their Creator,” *Sketch*, vol. 2, June 18, 1893, 473.
 
-*Website*
+### Website
 
 Linda Nochlin, “Why Have There Been No Great Women Artists,” ARTnews, January 1971, republished as an online retrospective, Linda Nochlin, “From 1971: Why Have There Been No Great Women Artists,” *ARTnews*, May 30, 2015, https://www.artnews.com/art-news/retrospective/why-have-there-been-no-great-women-artists-4201.
 
 Archives, École nationale supérieure des Beaux-Arts, Paris (hereafter cited as AÉBA)
 
-**Bibliography\
-***Archive/Manuscript Collection*
+## Bibliography
+
+### Archive/Manuscript Collection
 
 Bouguereau, Elizabeth Gardner. Papers. Archives of American Art, Smithsonian Institution.
 
-*Book*
+### Book
 
 Madeline, Laurence, Bridget Alsdorf, Jane R. Becker, Joëlle Bolloch, Vibeke Waallan Hansen, and Richard Kendall. *Women Artists in Paris, 1850–1900*. New Haven: Yale University Press, 2017.
 
 Mathews, Nancy Mowll and Pierre Curie, eds. *Mary Cassatt: An American Impressionist in Paris*. Brussels: Fonds Mercator, 2018. Distributed by Yale University Press.
 
-*Journal*
+### Journal
 
 Garb, Tamar. “Revising the Revisionists: The Formation of the Union des Femmes Peintres et Sculpteurs.” *Art Journal* 48, no. 1 (Spring 1989): 63–70.
 
-*Magazine*
+### Magazine
 
 Shorter, Clement King, ed. “Julian’s Studios. An Interview with their Creator.” *Sketch*, vol. 2, June 18, 1893, 136.
 
-*Website*
+### Website
 
 Nochlin, Linda. “From 1971: Why Have There Been No Great Women Artists?” *ARTnews*, May 30, 2015 , <https://www.artnews.com/art-news/retrospective/why-have-there-been-no-great-women-artists-4201>.
