@@ -5,3 +5,11 @@ toc: false
 menu: false
 order: 774
 ---
+
+{% accordion '## Previous Catalog Style Sheets' %}
+
+[Nature as Muse: Inventing Impressionist Landscape](/old-style-sheets/nature-as-muse-style-sheet)
+
+[Whistler to Cassatt: American Painters in France](/old-style-sheets/whistler-to-cassatt-style-sheet/)
+
+{% endaccordion %}

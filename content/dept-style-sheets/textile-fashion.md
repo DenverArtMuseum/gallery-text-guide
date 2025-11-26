@@ -303,6 +303,10 @@ Zandra Rhodes (British, born 1940)
 
 Ramón Valdiosera (Mexican, 1918–2017)
 
+{% endaccordion %}
 
+{% accordion '## Previous Catalog Style Sheets' %}
+
+[Paris to Hollywood: The Fashion and Influence of Véronique and Gregory](/old-style-sheets/veronique-peck/)
 
 {% endaccordion %}

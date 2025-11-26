@@ -225,3 +225,12 @@ Yakama Nation
 
 {% endaccordion %}
 
+{% accordion '## Previous Catalog Style Sheets' %}
+The style sheet for *Near East to Far West: Fictions of French and American Colonialism* was incorporated into the former PIWAA Style Sheet, which is the basis for this department style sheet.
+
+[The Russells in Denver, 1921](/old-style-sheets/russell-in-denver-style-sheet/)
+
+[The Life and Art of Tokio Ueyama](/old-style-sheets/ueyama-style-sheet/)
+
+{% endaccordion %}
+
