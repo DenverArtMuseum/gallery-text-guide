@@ -87,4 +87,4 @@ Kora
 
 ## Terms
 
-*orixá* <italicized on first mention>
+*orixá* &lt;italicized on first mention>
