@@ -2,6 +2,6 @@
 title: Contents
 layout: table-of-contents
 order: 2
-presentation: grid
+presentation: brief
 search: false
 ---

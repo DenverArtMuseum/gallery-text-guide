@@ -3,7 +3,7 @@ title: DAM Values
 layout: essay
 order: 302
 menu: true
-toc: false
+toc: true
 ---
 We should write text that reflects DAM's values.
 
