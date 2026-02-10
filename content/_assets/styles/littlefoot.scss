@@ -31,7 +31,7 @@
 
   // Button font, size, and shape
   --button-border-radius: 50%;
-  --button-font-family: $quire-footnotes-font;
+  --button-font-family: $quire-primary-font;
   --button-font-size: .65em;
   --button-height: auto;
   --button-line-height: 1;
@@ -43,7 +43,7 @@
   // Popover font, size, and shape
   --popover-border: thin solid #949494;
   --popover-border-radius: 0.5rem;
-  --popover-font-family: #{$quire-footnotes-font};
+  --popover-font-family: #{$quire-primary-font};
   --popover-max-height: 15em;
   --popover-max-width: 90%;
   --popover-horizontal-padding: 1.4rem;

@@ -37,8 +37,8 @@ Many of the stories we tell in the galleries are complicated, nuanced, and eleva
 
 ## Notes
 
-[^1] Beverly Serrell, *Exhibit Labels: An Interpretive Approach*, 3rd ed. (Rowman & Littlefield, 2024), 32–33, 83–87, 94–95, 98, and 142; Kathleen McLean, *Planning for People in Museum Exhibitions* (The Association of Science-Technology Centers, 1993), 19; Elizabeth Gilmore and Jennifer Sabine, “Writing Readable Text: Evaluation of the Ekarv Method,” in *The Educational Role of the Museum*, ed. Eilean Hooper-Greenhill (Routledge, 1999), 205–10.
+[^1]: Beverly Serrell, *Exhibit Labels: An Interpretive Approach*, 3rd ed. (Rowman & Littlefield, 2024), 32–33, 83–87, 94–95, 98, and 142; Kathleen McLean, *Planning for People in Museum Exhibitions* (The Association of Science-Technology Centers, 1993), 19; Elizabeth Gilmore and Jennifer Sabine, “Writing Readable Text: Evaluation of the Ekarv Method,” in *The Educational Role of the Museum*, ed. Eilean Hooper-Greenhill (Routledge, 1999), 205–10.
 
-[^2] Serrell recommends even shorter word counts than we have listed in this document. Ibid., 83.
+[^2]: Serrell recommends even shorter word counts than we have listed in this document. Ibid., 83.
 
 {% endbackmatter %}

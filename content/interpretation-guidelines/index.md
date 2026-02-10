@@ -16,6 +16,6 @@ By following Serrell’s definition of interpretive text, we’re making message
 
 ## Notes
 
-[^1] Beverly Serrell, *Exhibit Labels: An Interpretive Approach*, 2nd ed. (Rowman & Littlefield, 2015), 19. 
+[^1]: Beverly Serrell, *Exhibit Labels: An Interpretive Approach*, 2nd ed. (Rowman & Littlefield, 2015), 19. 
 
 {% endbackmatter %}

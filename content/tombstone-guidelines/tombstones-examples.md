@@ -324,6 +324,6 @@ The following examples come from current and past tombstone labels. We've indica
 
 ## Notes
 
-[^1] According to *The Chicago Manual of Style*, "The Kirkland" is alphabetized by "The" and not "Kirkland" because "The" is officially part of the name. It's like The Hague.
+[^1]: According to *The Chicago Manual of Style*, "The Kirkland" is alphabetized by "The" and not "Kirkland" because "The" is officially part of the name. It's like The Hague.
 
 {% endbackmatter %}
