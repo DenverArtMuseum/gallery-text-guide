@@ -5,6 +5,48 @@
     clear: both;
   }
 
+  /* Apply a “clearfix” to the .content of a quire page.
+   * Honestly, I don't know why this wasn't already done in
+   * Quire's default styles.
+   *
+   * Alternatively, we could have applied clear: both; to the
+   * navigation buttons container (which might still be a good
+   * idea), but I like fixing the container personally. It will
+   * handle more edge and corner cases than simply fixing the nav
+   * buttons.
+  **/
+  .quire-page__content {
+    .container {
+      .content {
+        &::after {
+          content: "";
+          display: table;
+          clear: both;
+        }
+      }
+    }
+  }
+
+  /* Quire should have done this by default. Having accordions wrap
+   * around floats is just a plain terrible idea.
+   *
+   * This is also where you could customize the margins around/between
+   * accordions. If you only want accordions to be further apart from 
+   * each other and not other elements, use
+   * .accordion-section + .accordion-section to only select accordions
+   * adjacent to accordions (increase margin-top).
+  **/
+  .accordion-section {
+    clear: both;
+
+    // Suggested change for accordion margins
+    margin: 2em 0; // Quire default is 1rem top and bottom margins
+
+    & + .accordion-section { // selects .accordion-section but only if it is immediately after another .accordion-section
+      margin-top: 3em;
+    }
+  }
+
   // Format table in “Big Idea” dropdown
   /* Unfortunately, the way Quire formats figure groups is pretty rough.
    * I would completely redo the figure group margins/padding, and then 

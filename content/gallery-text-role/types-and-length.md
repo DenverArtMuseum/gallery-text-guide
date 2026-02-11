@@ -8,7 +8,7 @@ menu: false
 
 ## Text Length
 
-Studies prove that people read more and stay in an exhibition longer if the labels are short and clear. We learned in our [2022 Martin Building evaluation](/downloads/martin-evaluation/) that visitors can feel overwhelmed when we provide too much information. Instead of long, complex labels, help the visitor learn something new with clear, focused text that tells a single story. Paradoxically, including less information increases the amount that visitors can and will absorb.[^1]
+Studies prove that people read more and stay in an exhibition longer if the labels are short and clear. We learned in our [2022 Martin Building evaluation](/_assets/downloads/martin-evaluation.pdf) that visitors can feel overwhelmed when we provide too much information. Instead of long, complex labels, help the visitor learn something new with clear, focused text that tells a single story. Paradoxically, including less information increases the amount that visitors can and will absorb.[^1]
 
 | Gallery Text Type | Word Count* | Purpose |
 | ----------------- | ---------- | ------- |
