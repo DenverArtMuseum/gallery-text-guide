@@ -111,7 +111,8 @@ felt {#felt}
 : A fabric, most commonly of wool, made by matting fibers through the repeated application of pressure, moisture, and often heat. 
 
 ## H {#h}
-**Haute Couture** in captions/tombstones, haute couture in running text {#hautecouture}
+Haute Couture {#haute-couture}
+: Haute Couture in captions/tombstones, haute couture in running text {#hautecouture}
 
 ## I {#i}
 ikat {#ikat}
