@@ -14,9 +14,23 @@ An interpretive program for an exhibition should start with a Big Idea—a short
 
 {% figuregroup '3', 'big-idea-1, big-idea-2, big-idea-3' %}
 
-| *Star Wars and the Power of Costume* (2016) | *Monet: The Truth of Nature* (2019) | *Amoako Boafo: The Soul of Black Folks* (2019) |
-| ---- | ---- | ---- |
-| This exhibition explores the creative process behind the costumes in the Star Wars films, as well as the important role that costumes play in bringing fantasy characters to life. | Landscape lent itself better (than objects or portraits) to Monet’s pursuit of capturing light and other intangible qualities in paint. | Amoako Boafo's unique approach to portraiture encourages viewers to intimately connect with subjects. |
+<table class="big-idea">
+  <thead>
+    <tr>
+      <th><cite>Star Wars and the Power of Costume</cite> (2016)</th>
+      <th><cite>Monet: The Truth of Nature</cite> (2019)</th>
+      <th><cite>Amoako Boafo: The Soul of Black Folks</cite> (2019)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>This exhibition explores the creative process behind the costumes in the Star Wars films, as well as the important role that costumes play in bringing fantasy characters to life.</td>
+      <td>Landscape lent itself better (than objects or portraits) to Monet’s pursuit of capturing light and other intangible qualities in paint.</td>
+      <td>Amoako Boafo's unique approach to portraiture encourages viewers to intimately connect with subjects.</td>
+    </tr>
+  </tbody>
+</table>
+
 {% endaccordion %}
 
 {% accordion '## Visitor Experience Goals' %}

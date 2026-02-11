@@ -5,6 +5,29 @@
     clear: both;
   }
 
+  // Format table in “Big Idea” dropdown
+  /* Unfortunately, the way Quire formats figure groups is pretty rough.
+   * I would completely redo the figure group margins/padding, and then 
+   * that would make it easier to align other content more cleanly, and it
+   * also just be easier to maintain the figure group CSS.
+   * 
+   * The below table formatting isn't exactly what I would normally do, but
+   * it gets us close to aligning with the figure group.
+  **/
+  table.big-idea {
+    th, td {
+      padding:1.5em .625em;
+      width: 33.3333%;
+
+      &:first-child {
+        padding-left:0;
+      }
+      &:last-child {
+        padding-right:0;
+      }
+    }
+  }
+
   .q-figure--group .q-figure--image {
     container: figgroup/inline-size;
     img.q-figure__image {
