@@ -2,7 +2,7 @@
 title: Other Intepretive Strategies
 layout: essay
 order: 504
-toc: false
+toc: true
 menu: false
 ---
 

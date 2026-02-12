@@ -2,7 +2,7 @@
 title: The Life and Art of Tokio Ueyama Style Sheet
 layout: essay
 order: 12018
-toc: false
+toc: true
 menu: false
 ---
 Date: March 2024

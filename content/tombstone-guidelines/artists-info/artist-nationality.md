@@ -2,7 +2,7 @@
 title: Artist's Nationality
 layout: essay
 order: 704
-toc: false
+toc: true
 menu: false
 ---
 

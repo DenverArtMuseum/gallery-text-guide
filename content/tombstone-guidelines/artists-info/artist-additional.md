@@ -2,7 +2,7 @@
 title: Additional Information for Artists
 layout: essay
 order: 707
-toc: false
+toc: true
 menu: false
 ---
 

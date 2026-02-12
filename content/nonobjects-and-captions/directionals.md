@@ -2,7 +2,7 @@
 title: Commonly Used Directional Labels
 layout: essay
 order: 905
-toc: false
+toc: true
 menu: false
 ---
 

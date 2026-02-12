@@ -2,7 +2,7 @@
 title: Overview of DAM Style Guide
 layout: essay
 order: 1001
-toc: false
+toc: true
 menu: false
 ---
 

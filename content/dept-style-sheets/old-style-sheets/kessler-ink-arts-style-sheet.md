@@ -2,7 +2,7 @@
 title: Fantastic Brush Twentieth-Century Chinese Ink Art from the Robert and Lisa Kessler Collection Style Sheet
 layout: page
 order: 12006
-toc: false
+toc: true
 menu: false
 ---
 

@@ -2,7 +2,7 @@
 title: Object's Medium
 layout: essay
 order: 755
-toc: false
+toc: true
 menu: false
 ---
 

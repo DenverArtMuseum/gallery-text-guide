@@ -2,7 +2,7 @@
 title: Traitor, Survivor, Icon The Legacy of La Malinche Style Sheet
 layout: page
 order: 12009
-toc: false
+toc: true
 menu: false
 ---
 

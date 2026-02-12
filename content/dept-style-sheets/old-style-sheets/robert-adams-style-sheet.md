@@ -2,7 +2,7 @@
 title: Companion to the Robert and Kerstin Adams Photography Collection at the Denver Art Museum Style Sheet
 layout: page
 order: 12014
-toc: false
+toc: true
 menu: false
 ---
 

@@ -2,7 +2,7 @@
 title: US and International Cities
 layout: essay
 order: 1002
-toc: false
+toc: true
 menu: false
 ---
 

@@ -2,7 +2,7 @@
 title: Interpretive Videos
 layout: essay
 order: 901
-toc: false
+toc: true
 menu: false
 ---
 

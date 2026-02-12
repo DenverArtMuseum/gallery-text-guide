@@ -2,7 +2,7 @@
 title: Inclusivity and Equity
 layout: essay
 order: 403
-toc: false
+toc: true
 menu: false
 ---
 

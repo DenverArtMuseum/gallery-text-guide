@@ -2,7 +2,7 @@
 title: Artist's Name
 layout: essay
 order: 703
-toc: false
+toc: true
 menu: false
 ---
 

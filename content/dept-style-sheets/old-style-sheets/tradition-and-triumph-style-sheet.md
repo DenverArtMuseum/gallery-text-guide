@@ -2,7 +2,7 @@
 title: Her Brush Japanese Women Artists from the Fong-Johnstone Collection Style Sheet
 layout: essay
 order: 12017
-toc: false
+toc: true
 menu: false
 ---
 Date: September 2020

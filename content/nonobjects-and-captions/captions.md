@@ -2,7 +2,7 @@
 title: Captions
 layout: essay
 order: 904
-toc: false
+toc: true
 menu: false
 ---
 

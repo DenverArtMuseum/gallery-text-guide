@@ -2,7 +2,7 @@
 title: Nature As Muse Style Sheet
 layout: page
 order: 12012
-toc: false
+toc: true
 menu: false
 ---
 

@@ -2,7 +2,7 @@
 title: Latin American Art Symposium Volumes Style Sheet
 layout: page
 order: 12007
-toc: false
+toc: true
 menu: false
 ---
 

@@ -2,7 +2,7 @@
 title: Materiality Symposium Volume Style Sheet
 layout: page
 order: 12010
-toc: false
+toc: true
 menu: false
 ---
 

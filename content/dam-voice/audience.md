@@ -2,7 +2,7 @@
 title: DAM Audience
 layout: essay
 order: 301
-menu: true
+menu: false
 toc: true
 ---
 

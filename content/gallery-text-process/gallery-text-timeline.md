@@ -3,7 +3,7 @@ title: Gallery Text Timeline
 subtitle: Writing to Production
 layout: essay
 order: 802
-toc: false
+toc: true
 menu: false
 ---
 

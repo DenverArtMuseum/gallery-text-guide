@@ -2,7 +2,7 @@
 title: Russells in Denver, 1921 Style Sheet
 layout: page
 order: 120015
-toc: false
+toc: true
 menu: false
 ---
 Date: April 2023

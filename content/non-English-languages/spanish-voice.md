@@ -2,7 +2,7 @@
 title: DAM's Spanish Voice
 layout: essay
 order: 601
-toc: false
+toc: true
 menu: false
 ---
 

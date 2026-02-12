@@ -2,7 +2,7 @@
 title: Andrea Carlson A Constant Sky Style Sheet
 layout: page
 order: 12000
-toc: false
+toc: true
 menu: false
 ---
 

@@ -2,7 +2,7 @@
 title: Family Intepretation Guidelines
 layout: essay
 order: 1004
-toc: false
+toc: true
 menu: false
 ---
 

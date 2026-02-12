@@ -2,7 +2,7 @@
 title: Paris to Hollywood The Fashion and Influence of Véronique and Gregory Peck Style Sheet
 layout: essay
 order: 12019
-toc: false
+toc: true
 menu: false
 ---
 Developed May 2020

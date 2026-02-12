@@ -2,7 +2,7 @@
 title: Gio Ponti in the American West Style Sheet
 layout: page
 order: 12013
-toc: false
+toc: true
 menu: false
 ---
 

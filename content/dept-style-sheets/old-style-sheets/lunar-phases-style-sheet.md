@@ -2,7 +2,7 @@
 title: Lunar Phases Korean Moon Jars Style Sheet
 layout: page
 order: 12008
-toc: false
+toc: true
 menu: false
 ---
 December 2024

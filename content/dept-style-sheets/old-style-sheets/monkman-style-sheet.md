@@ -2,7 +2,7 @@
 title: Kent Monkman History is Painted by the Victor Style Sheet
 layout: page
 order: 12011
-toc: false
+toc: true
 menu: false
 ---
 

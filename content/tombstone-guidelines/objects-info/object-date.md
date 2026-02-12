@@ -2,7 +2,7 @@
 title: Object's Date
 layout: essay
 order: 753
-toc: false
+toc: true
 menu: false
 ---
 

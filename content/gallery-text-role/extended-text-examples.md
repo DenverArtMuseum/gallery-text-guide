@@ -2,7 +2,7 @@
 title: Examples of Extended Texts
 layout: essay
 order: 502
-toc: false
+toc: true
 menu: false
 ---
 

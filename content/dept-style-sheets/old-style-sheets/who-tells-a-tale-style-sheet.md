@@ -2,7 +2,7 @@
 title: Who Tells a Tale Adds a Tail Latin America and Contemporary Art Style Sheet
 layout: essay
 order: 12021
-toc: false
+toc: true
 menu: false
 ---
 

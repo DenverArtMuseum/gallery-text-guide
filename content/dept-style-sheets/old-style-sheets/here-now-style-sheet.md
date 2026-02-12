@@ -2,7 +2,7 @@
 title: Here Now Indigenous Arts of North America at the Denver Art Museum Style Sheet
 layout: page
 order: 12005
-toc: false
+toc: true
 menu: false
 ---
 

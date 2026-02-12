@@ -2,7 +2,7 @@
 title: Each Other Marie Watt and Cannupa Hanska Luger Style Sheet
 layout: page
 order: 12003
-toc: false
+toc: true
 menu: false
 ---
 

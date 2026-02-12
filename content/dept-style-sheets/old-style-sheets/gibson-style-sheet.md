@@ -2,7 +2,7 @@
 title: Jeffrey Gibson Like a Hammer Style Sheet
 layout: page
 order: 12004
-toc: false
+toc: true
 menu: false
 ---
 

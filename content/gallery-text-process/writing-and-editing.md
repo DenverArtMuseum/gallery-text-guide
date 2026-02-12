@@ -2,7 +2,7 @@
 title: Writing and Editing Process
 layout: essay
 order: 803
-toc: false
+toc: true
 menu: false
 ---
 

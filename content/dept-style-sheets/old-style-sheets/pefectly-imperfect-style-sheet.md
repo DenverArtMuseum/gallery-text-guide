@@ -2,7 +2,7 @@
 title: Perfectly Imperfect Korean Buncheong Ceramics Style Sheet
 layout: essay
 order: 12022
-toc: false
+toc: true
 menu: false
 ---
 

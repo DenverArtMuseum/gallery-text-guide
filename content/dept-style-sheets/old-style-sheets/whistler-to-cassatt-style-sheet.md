@@ -2,7 +2,7 @@
 title: Whistler to Cassatt American Painters in France Style Sheet
 layout: essay
 order: 12020
-toc: false
+toc: true
 menu: false
 ---
 Date: December 2020
