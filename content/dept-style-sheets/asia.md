@@ -1,7 +1,8 @@
 ---
 title: Arts of Asia Style Sheet
 layout: essay
-toc: false
+toc: true
+
 menu: false
 order: 773
 ---

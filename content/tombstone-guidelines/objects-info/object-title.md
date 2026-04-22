@@ -2,7 +2,7 @@
 title: Object's Title
 layout: essay
 order: 751
-toc: false
+toc: true
 menu: false
 ---
 

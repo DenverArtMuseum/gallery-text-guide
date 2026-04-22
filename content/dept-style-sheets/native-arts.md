@@ -1,7 +1,7 @@
 ---
 title: Native Arts Style Sheet
 layout: essay
-toc: false
+toc: true
 menu: false
 order: 778
 ---

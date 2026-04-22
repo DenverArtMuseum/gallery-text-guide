@@ -2,7 +2,7 @@
 title: Quotes
 layout: essay
 order: 902
-toc: false
+toc: true
 menu: false
 ---
 

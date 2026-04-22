@@ -1,7 +1,7 @@
 ---
 title: Textile Arts and Fashion Style Sheet
 layout: essay
-toc: false
+toc: true
 menu: false
 order: 780
 ---

@@ -2,7 +2,7 @@
 title: The Big Idea and Visitor Experience Goals
 layout: essay
 order: 401
-toc: false
+toc: true
 menu: false
 ---
 

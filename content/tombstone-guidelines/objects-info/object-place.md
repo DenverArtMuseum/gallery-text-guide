@@ -2,7 +2,7 @@
 title: Object's Place
 layout: essay
 order: 754
-toc: false
+toc: true
 menu: false
 ---
 

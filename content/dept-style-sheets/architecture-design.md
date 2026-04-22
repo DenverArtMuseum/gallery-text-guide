@@ -1,7 +1,7 @@
 ---
 title: Architecture and Design Style Sheet
 layout: essay
-toc: false
+toc: true
 menu: false
 order: 772
 ---

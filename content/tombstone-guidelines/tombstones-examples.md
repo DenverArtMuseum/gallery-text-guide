@@ -2,7 +2,8 @@
 title: Tombstone Examples by Collection
 layout: essay
 order: 760
-toc: false
+toc: true
+menu: false
 ---
 
 Every collection (and exhibition) will have preferred conventions and even unique circumstances. Our goal is to make this information as standard as possible across collections, so visitors will know what to expect when reading tombstones no matter which gallery they are in.

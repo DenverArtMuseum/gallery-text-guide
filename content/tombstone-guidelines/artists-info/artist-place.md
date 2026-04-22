@@ -2,7 +2,7 @@
 title: Artist's Place
 layout: essay
 order: 705
-toc: false
+toc: true
 menu: false
 ---
 

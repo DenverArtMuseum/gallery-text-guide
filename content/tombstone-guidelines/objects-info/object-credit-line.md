@@ -2,7 +2,7 @@
 title: Object's Credit Line and Object ID
 layout: essay
 order: 756
-toc: false
+toc: true
 menu: false
 ---
 

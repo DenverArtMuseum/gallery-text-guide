@@ -4,7 +4,7 @@ subtitle: Accessibility and Label Philosophy
 layout: essay
 order: 1005
 image: figures/card-3.jpeg
-toc: false
+toc: true
 menu: false
 ---
 

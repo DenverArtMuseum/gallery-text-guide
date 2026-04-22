@@ -2,8 +2,8 @@
 title: DAM Audience
 layout: essay
 order: 301
-menu: true
-toc: false
+menu: false
+toc: true
 ---
 
 {% figuregroup '2', 'dam-audience-1, dam-audience-2' %}

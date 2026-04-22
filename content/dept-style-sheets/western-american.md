@@ -1,7 +1,7 @@
 ---
 title: Western American Art Style sheet
 layout: essay
-toc: false
+toc: true
 menu: false
 order: 782
 ---

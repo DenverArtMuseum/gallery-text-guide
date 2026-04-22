@@ -2,7 +2,7 @@
 title: Artist's Dates
 layout: essay
 order: 706
-toc: false
+toc: true
 menu: false
 ---
 

@@ -2,7 +2,7 @@
 title: Writing Tips for Gallery Text
 layout: essay
 order: 501
-toc: false
+toc: true
 menu: false
 ---
 

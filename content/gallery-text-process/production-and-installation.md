@@ -2,7 +2,7 @@
 title: Graphic Production and Installation Process
 layout: essay
 order: 804
-toc: false
+toc: true
 menu: false
 ---
 

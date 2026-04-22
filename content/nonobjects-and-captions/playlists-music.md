@@ -2,7 +2,7 @@
 title: Playlists and Music
 layout: essay
 order: 903
-toc: false
+toc: true
 menu: false
 ---
 

@@ -2,7 +2,7 @@
 title: EDI Critical Questions and Exhibition Planning
 layout: essay
 order: 1003
-toc: false
+toc: true
 menu: false
 ---
 

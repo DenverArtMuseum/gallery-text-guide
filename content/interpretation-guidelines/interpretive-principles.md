@@ -2,7 +2,7 @@
 title: Interpretive Principles
 layout: essay
 order: 402
-toc: false
+toc: true
 menu: false
 ---
 

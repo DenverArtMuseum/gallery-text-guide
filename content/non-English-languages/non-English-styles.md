@@ -2,7 +2,7 @@
 title: Styles for Non-English Languages
 layout: essay
 order: 602
-toc: false
+toc: true
 menu: false
 ---
 
