@@ -1,5 +1,5 @@
 ---
-title: Cover
+title: Writing and Formatting Gallery Text at the DAM
 layout: cover
 order: 1
 menu: false
