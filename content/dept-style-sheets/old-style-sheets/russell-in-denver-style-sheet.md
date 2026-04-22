@@ -12,7 +12,7 @@ Developed by Leslie Murrell
 
 Charles M. Russell on first mention
 
-- Charles acceptable after since the two main subjects have the same last name \<preferred over “Charlie” per Christoph\>
+- Charles acceptable after since the two main subjects have the same last name &lt;preferred over “Charlie” per Christoph&rt;
 
 - “Marion” on first mention? The middle name is included on the tombstones.
 
@@ -71,7 +71,7 @@ Benjamin Zoppo
 
 ## Proper nouns
 
-The Brown Palace Hotel and Spa <their website caps “The” even in running text, which I’ll allow on first mention>; the Brown Palace after <per CMS 8.68>
+The Brown Palace Hotel and Spa &lt;their website caps “The” even in running text, which I’ll allow on first mention&rt;; the Brown Palace after &lt;per CMS 8.68&rt;
 
 Union Pacific Railroad
 
@@ -122,7 +122,7 @@ Queen Anne style
 
 Italian Renaissance style
 
-the *Rocky Mountain News* <“the” lowercased in running text, deleted entirely for citations>
+the *Rocky Mountain News* &lt;“the” lowercased in running text, deleted entirely for citations&rt;
 
 Cactus Club
 
@@ -130,19 +130,19 @@ Cactus Club
 
 Gilcrease Museum
 
-Museum of Fine Arts, Houston, <note comma after “Houston” in running text; per their website>
+Museum of Fine Arts, Houston, &lt;note comma after “Houston” in running text; per their website&rt;
 
 Petrie Institute of Western American Art
 
 *Western Passages*
 
-Amon Carter Museum of American Art <name changed to this in 2010>
+Amon Carter Museum of American Art &lt;name changed to this in 2010&rt;
 
-- but Amon Carter Museum of Western Art for citation from 1966 <original name of museum>
+- but Amon Carter Museum of Western Art for citation from 1966 &lt;original name of museum&rt;
 
-- but Amon Carter Museum for citation from 1993 and 1994 <name from 1977 to 2010>
+- but Amon Carter Museum for citation from 1993 and 1994 &lt;name from 1977 to 2010&rt;
 
-National Cowboy & Western Heritage Museum <keeping “&”>
+National Cowboy & Western Heritage Museum &lt;keeping “&”&rt;
 
 Magness Collection
 
@@ -180,9 +180,9 @@ Montana Newspaper Association
 
 Folsom Galleries
 
-Mint Exhibition Railroad Car <capped as such in TAP fn. 22—unable to confirm online>
+Mint Exhibition Railroad Car &lt;capped as such in TAP fn. 22—unable to confirm online&rt;
 
-Minneapolis Institute of Arts <name until 2015, then they dropped the final “s”>
+Minneapolis Institute of Arts &lt;name until 2015, then they dropped the final “s”&rt;
 
 ## Terms
 
