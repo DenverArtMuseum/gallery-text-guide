@@ -21,8 +21,8 @@ The DAM welcomes diverse audiences with wide ranging backgrounds and experiences
 {% backmatter %}
 
 ## Notes 
-[^1] Beverly Serrell, *Exhibit Labels: An Interpretive Approach*, 3rd ed. (Rowman & Littlefield, 2024), 89–96, 141–52. 
-[^2] Serrell, *Exhibit Labels*, 145.
-[^3] Serrell, *Exhibit Labels*, 142–43, 155.
+[^1]: Beverly Serrell, *Exhibit Labels: An Interpretive Approach*, 3rd ed. (Rowman & Littlefield, 2024), 89–96, 141–52. 
+[^2]: Serrell, *Exhibit Labels*, 145.
+[^3]: Serrell, *Exhibit Labels*, 142–43, 155.
 
 {% endbackmatter %}

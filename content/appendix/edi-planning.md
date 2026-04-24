@@ -41,5 +41,5 @@ Curators or ISes can initiate this conversation, ideally in advance of the proje
 
 ## Notes
 
-[^1] Note that the catalog, digital strategies/web-based interpretation, and programming are other avenues for telling stories. This document focuses on the installed in-gallery experience.
+[^1]: Note that the catalog, digital strategies/web-based interpretation, and programming are other avenues for telling stories. This document focuses on the installed in-gallery experience.
 {% endbackmatter %} 
