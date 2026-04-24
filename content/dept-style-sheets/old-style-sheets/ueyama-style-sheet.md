@@ -1,6 +1,6 @@
 ---
 title: The Life and Art of Tokio Ueyama Style Sheet
-layout: essay
+layout: page
 order: 12020
 toc: false
 menu: false

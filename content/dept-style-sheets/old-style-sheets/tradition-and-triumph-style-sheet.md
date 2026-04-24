@@ -1,6 +1,6 @@
 ---
 title: Her Brush Japanese Women Artists from the Fong-Johnstone Collection Style Sheet
-layout: essay
+layout: page
 order: 12019
 toc: false
 menu: false

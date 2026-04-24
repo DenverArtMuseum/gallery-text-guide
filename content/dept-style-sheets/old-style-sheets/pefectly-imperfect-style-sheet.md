@@ -1,6 +1,6 @@
 ---
 title: Perfectly Imperfect Korean Buncheong Ceramics Style Sheet
-layout: essay
+layout: page
 order: 12013
 toc: false
 menu: false

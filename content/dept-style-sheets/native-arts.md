@@ -100,6 +100,6 @@ sweet grass, space between
 
 [Each Other: Marie Watt and Cannupa Hanska Luger](/dept-style-sheets/old-style-sheets/each-other-style-sheet/)
 
-[Jeffrey Gibson: Like a Hammer](/dept-style-sheets/old-style-sheets/gibson-style-sheet)
+[Jeffrey Gibson: Like a Hammer](/dept-style-sheets/old-style-sheets/gibson-style-sheet/)
 
 {% endaccordion %}
