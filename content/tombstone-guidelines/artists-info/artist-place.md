@@ -6,8 +6,6 @@ toc: true
 menu: false
 ---
 
-{% figure 'artist-place', 'is-pulled-left' %}
-
 {% accordion '## Including Birth Place' %}
 
 For artists born somewhere other than where they later established residence, include place of birth. However, if an artist is born to American parents, but their place of birth happens to be overseas, no need to mention unless it is important in some way to the exhibited material.
@@ -49,4 +47,6 @@ We do not use *New York City* as the location in an artist’s bio line—*New Y
 
 For a list of national and international cities that don’t need to be accompanied by state or country name, see the [Appendix](/appendix/cities/).
 {% endaccordion %}
+
+{% figure 'artist-place' %}
 
