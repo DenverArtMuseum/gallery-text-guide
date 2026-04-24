@@ -287,6 +287,6 @@ Zona 5-A
 
 {% accordion '## Previous Catalog Style Sheets' %}
 
-[Traitor, Survivor, Icon: The Legacy of La Malinche](/old-style-sheets/malinche-style-sheet/)
+[Traitor, Survivor, Icon: The Legacy of La Malinche](/dept-style-sheets/old-style-sheets/malinche-style-sheet/)
 
 {% endaccordion %}

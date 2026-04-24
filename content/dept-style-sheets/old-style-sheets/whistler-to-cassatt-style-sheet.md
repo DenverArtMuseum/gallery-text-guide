@@ -1,7 +1,7 @@
 ---
 title: Whistler to Cassatt American Painters in France Style Sheet
 layout: essay
-order: 12020
+order: 12022
 toc: false
 menu: false
 ---

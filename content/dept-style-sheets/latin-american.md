@@ -272,6 +272,6 @@ well-known
 
 {% accordion '## Previous Style Sheets' %}
 
-[Materiality: Making Spanish America, Mayer Center Symposum XVIII](/old-style-sheets/materiality-style-sheet/)
+[Materiality: Making Spanish America, Mayer Center Symposum XVIII](/dept-style-sheets/old-style-sheets/materiality-style-sheet/)
 
 {% endaccordion %}

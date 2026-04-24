@@ -92,14 +92,14 @@ sweet grass, space between
 
 {% accordion '## Previous Catalog Style Sheets' %}
 
-[Andrea Carlson: A Constant Sky](/old-style-sheets/andrea-carlson-style-sheet/)
+[Andrea Carlson: A Constant Sky](/dept-style-sheets/old-style-sheets/andrea-carlson-style-sheet/)
 
-[Kent Monkman: History is Painted by the Victor](/old-style-sheet/monkman-style-sheet/)
+[Kent Monkman: History is Painted by the Victor](/dept-style-sheets/old-style-sheets/monkman-style-sheet/)
 
-[Here Now: Indigenous Arts of North America](/old-style-sheet/here-now-style-sheet/)
+[Here Now: Indigenous Arts of North America](/dept-style-sheets/old-style-sheets/here-now-style-sheet/)
 
-[Each Other: Marie Watt and Cannupa Hanska Luger](/old-style-sheets/each-other/style-sheet/)
+[Each Other: Marie Watt and Cannupa Hanska Luger](/dept-style-sheets/old-style-sheets/each-other-style-sheet/)
 
-[Jeffrey Gibson: Like a Hammer](/old-style-sheets/gibson-style-sheet)
+[Jeffrey Gibson: Like a Hammer](/dept-style-sheets/old-style-sheets/gibson-style-sheet)
 
 {% endaccordion %}

@@ -1,7 +1,7 @@
 ---
 title: The Life and Art of Tokio Ueyama Style Sheet
 layout: essay
-order: 12018
+order: 12020
 toc: false
 menu: false
 ---

@@ -58,10 +58,10 @@ Three Kingdoms period (220–280 CE)
 
 {% accordion '## Previous Catalog Style Sheets' %}
 
-[Lunar Phases: Korean Moon Jars](/old-style-sheets/lunar-phases-style-sheet/)
+[Lunar Phases: Korean Moon Jars](/dept-style-sheets/old-style-sheets/lunar-phases-style-sheet/)
 
-[Perfectly Imperfect: Korean Buncheong Ceramics](/old-style-sheets/perfectly-imperfect-style-sheet/)
+[Perfectly Imperfect: Korean Buncheong Ceramics](/dept-style-sheets/old-style-sheets/perfectly-imperfect-style-sheet/)
 
-[Her Brush: Japanese Women Artists from the Fong-Johnstone Collection](/old-style-sheets/tradition-and-triumph-style-sheet/)
+[Her Brush: Japanese Women Artists from the Fong-Johnstone Collection](dept-style-sheets/old-style-sheets/tradition-and-triumph-style-sheet/)
 
 {% endaccordion %}

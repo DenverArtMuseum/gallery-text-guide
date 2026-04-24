@@ -308,6 +308,6 @@ Ramón Valdiosera (Mexican, 1918–2017)
 
 {% accordion '## Previous Catalog Style Sheets' %}
 
-[Paris to Hollywood: The Fashion and Influence of Véronique and Gregory](/old-style-sheets/veronique-peck/)
+[Paris to Hollywood: The Fashion and Influence of Véronique and Gregory](/dept-style-sheets/old-style-sheets/veronique-peck-style-sheet/)
 
 {% endaccordion %}

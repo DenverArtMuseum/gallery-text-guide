@@ -8,7 +8,7 @@ order: 772
 
 {% accordion '## Previous Catalog Style Sheets' %}
 
-[Biophilia: Nature Reimagined](/old-style-sheets/biophilia-style-sheet/)
-[Gio Ponti in the American West](/old-style-sheets/ponti-style-sheet/)
+[Biophilia: Nature Reimagined](/dept-style-sheets/old-style-sheets/biophilia-style-sheet/)
+[Gio Ponti in the American West](/dept-style-sheets/old-style-sheets/ponti-style-sheet/)
 
 {% endaccordion %}
