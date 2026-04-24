@@ -1,4 +1,7 @@
 @media screen {
+  .backmatter { //This forces div.backmatter element to clear all floats
+    clear: both;
+  }
   .q-figure--group .q-figure--image {
     container: figgroup/inline-size;
     img.q-figure__image {
