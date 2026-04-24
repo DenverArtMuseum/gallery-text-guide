@@ -3,6 +3,26 @@
     clear: both;
   }
 
+  .quire-page_content {
+    .container {
+      .content {
+        &::after {
+          content: "";
+          display: table;
+          clear: both;
+        }
+      }
+    }
+  }
+
+  .accordion-section {
+    clear: both;
+    margin: 2em 0;
+    & + .accordion-section {
+      margin-top: 3em;
+    }
+  }
+
   table.big-idea {
     th, td {
       padding:1.5em .625em;
