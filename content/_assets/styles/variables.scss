@@ -28,6 +28,7 @@ $ibm-sans: 'IBM Plex Sans Condensed', sans-serif;
 $noto-sans: 'Noto Sans', sans-serif;
 $noto-serif: 'Noto Serif', serif;
 $times-serif: Times, serif;
+
 // Pre-defined fonts: DAM
 // -----------------------------------------------------------------------------
 // All of the default Quire fonts are commented out in fonts/index.scss
@@ -47,6 +48,16 @@ $typeface-zenkaku: "Zen Kaku Gothic New", "ヒラギノ角ゴ Pro W3", "Hiragino
 // -----------------------------------------------------------------------------
 $quire-base-font-size: 18px;
 $quire-page-paragraph-style: line-space; // or use indent
+
+// More easily alter page width and content size (default is really small)
+// -----------------------------------------------------------------------------
+$quire-base-type-padding-vert: 2.5rem;
+$quire-base-type-padding-horiz: 2.5rem;
+// Assuming we're using Montserrat, column width should be 60ch + padding
+// Assuming 20px font size because that's what we use the most
+// Adjust for smaller base-font-sizes: 16px = 43rem, 18px = 48
+// Adjust for different typefaces. Aim for readable ch width
+$quire-page-content-width: 53rem + (2 * $quire-base-type-padding-horiz);
 
 // Cover typography
 // -----------------------------------------------------------------------------
