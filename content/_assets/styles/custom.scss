@@ -82,9 +82,56 @@
 
 .label-container {
   display: grid;
-  grid-template-columns: 200px 200px 300px 200px;
-  gap: 15px 10px 10px;
+  // Grid syntax is weird sometimes, but the point is to make it
+  // easy to specify repeating patterns without lots of long lines
+  // of hard to read code.
+  //
+  // So repeat(4, minmax(1em, 1fr)) breaks down like this:
+  //   1. Create 4 columns of a certain size
+  //   2. That size is, at minimum, 1em wide, and at most 1fr
+  //   3. fr means fractional length. It's a fraction of the total
+  //      available space in a grid dimension. If each column is
+  //      1fr, then each column takes up the same fraction of the
+  //      available width.
+  //      If you had 1 column with a 200px dimension, and three
+  //      columns with 1fr, then those three columns would each be
+  //      an equal size of whatever width remains after 200px is used
+  //      for the one explicitly defined column.
+  //      If 1 column is 2fr and the other three are 1fr, then the width
+  //      is distributed such that the the three 1fr columns are all the
+  //      same width, and the 2fr column is twice that width, but the
+  //      four columns still add up to *all* the available width.
+  //
+  // The reason your grid wasn't getting wider was because you set the
+  // columns in px. So they were all absolutely set at that size and
+  // wouldn't get wider.
+  grid-template-columns: repeat(4, minmax(1em,1fr));
+  gap: 1rem 1rem;
+  max-width: unset;
+
+  // Need whitespace around operators in calc so…
+  // 100vw-4rem needs to be 100vw - 4rem
   width: calc(100vw - 4rem);
+
+  // I think the other method might have worked with tweaking, but
+  // this is just easier. Set the left edge of the element to 50%
+  // which is 50% of its containing element, or the center of .container.
+  //
+  // Then translateX(-50%) 50% here refers to the width of the element
+  // being moved, not its container, so move it half of its own width
+  // to the left. This effectively centers it over the .container even
+  // though it overlaps the .container width.
   position: relative;
-  left: calc(0px - 50vw - 2rem);
+  left: 50%;
+  transform: translateX(-50%);
+
+  .column-header {
+    font-weight: 700;
+
+    // I don't like empty divs if I can avoid them.
+    // This eliminates the need for one.
+    &.col-two {
+      grid-column-start: 2;
+    }
+  }
 }
