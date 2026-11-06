@@ -270,3 +270,11 @@ figure_list:
   - id: 'mclaa-3'
     src: figures/mclaa-3.jpg
     alt: "A designed label that reads: Carlos Cruz-Diez, Venezuelan, 1923-2019. Then the nationality translated into Spanish. Physichromie 1441 followed by the title translated into Spanish. 2005. Digital print on aluminum (chromatography) with plastic inserts. The medium line is then translated into Spanish."
+
+  - id: 'select-translation'
+    src: figures/select-translation.jpg
+    alt: 'Three examples of translated tombstone labels. One has the translations of the title and medium ganged. One has the English title and medium together and then the Spanish title and medium together. One has everything translated and separated except a long, untranslated credit line.'
+
+  - id: 'third-translation'
+    src: figures/third-translation.jpg
+    alt: 'Two examples of translated tombstone label with a third language. One has a complete English and Spanish translation with the Indigenous language title first in each case. The second has the English and Spanish translations of just the title and medium line ganged together. '
