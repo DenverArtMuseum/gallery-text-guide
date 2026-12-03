@@ -2,7 +2,6 @@
 title: Department Style Sheets
 layout: table-of-contents
 presentation: list
-image: figures/card-1.jpeg
 order: 770
 ---
 

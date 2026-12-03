@@ -2,7 +2,6 @@
 title: Guiding Principles of the DAM Voice
 layout: table-of-contents
 presentation: list
-image: figures/card-2.jpeg
 order: 300
 ---
 

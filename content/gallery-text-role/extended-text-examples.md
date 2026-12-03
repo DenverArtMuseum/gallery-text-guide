@@ -34,7 +34,7 @@ menu: false
 
  Why |
 |--- |
-| Pointing out condor and flicker feathers encourages close looking. The prompt “imagine” gives the viewer something to do besides just read facts. Also, it points out the rarity of the object without emphasizing its commodity status as a “prize.” |
+| Pointing out condor and flicker feathers encourages close looking. The prompt “imagine” gives the viewer something to do besides just read facts. Also, it points out the rarity of the object without emphasizing its commodity status as a “prize.” Finally, per DAM policy, it is not permitted to use AI to write gallery text. |
 
 {% backmatter %}
 

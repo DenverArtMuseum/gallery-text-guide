@@ -2,7 +2,6 @@
 title: Interpretation Guidelines for Exhibitions
 layout: table-of-contents
 presentation: list
-image: figures/card-3.jpeg
 order: 400
 ---
 
