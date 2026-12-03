@@ -2,7 +2,6 @@
 title: Tombstone Guidelines
 layout: table-of-contents
 presentation: list
-image: figures/card-6.jpeg
 order: 700
 ---
 

@@ -2,7 +2,6 @@
 title: Quick Tips
 subtitle: Thinking About and Writing Gallery Texts
 layout: essay
-image: figures/card-1.jpeg
 order: 200
 ---
 
