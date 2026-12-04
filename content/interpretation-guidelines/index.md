@@ -5,7 +5,7 @@ presentation: list
 order: 400
 ---
 
->Interpretive labels tell stories; they are narratives, not lists of facts. Any label that serves to explain, guide, question, inform, or provoke—in a way that invites participation by the reader—is interpretive.—Beverly Serrell[^1] 
+>Interpretive labels tell stories; they are narratives, not lists of facts. Any label that serves to explain, guide, question, inform, or provoke—in a way that invites participation by the reader—is interpretive.—Beverly Serrell 
 
 {% figure 'interpretive-guidelines-1', 'is-pulled-left' %}
 
@@ -15,6 +15,6 @@ By following Serrell’s definition of interpretive text, we’re making message
 
 ## Notes
 
-[^1] Beverly Serrell, *Exhibit Labels: An Interpretive Approach*, 2nd ed. (Rowman & Littlefield, 2015), 19. 
+Epigraph: Beverly Serrell, *Exhibit Labels: An Interpretive Approach*, 2nd ed. (Rowman & Littlefield, 2015), 19. 
 
 {% endbackmatter %}

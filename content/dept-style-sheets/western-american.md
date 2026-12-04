@@ -232,5 +232,7 @@ The style sheet for *Near East to Far West: Fictions of French and American Colo
 
 [The Life and Art of Tokio Ueyama](/dept-style-sheets/old-style-sheets/ueyama-style-sheet/)
 
+[Storytellers: The Blackfeet Nation and Charles M. Russell](/dept-style-sheets/old-style-sheets/storytellers-style-sheet/)
+
 {% endaccordion %}
 

@@ -6,7 +6,7 @@ toc: true
 menu: false
 ---
 
-Authors should be sensitive about race, gender, sexuality, disability, family status, and other key issues. Language matters, so choose your words with thoughtful intention. We all have biases that emerge in our writing. 
+Authors should be sensitive about race, gender, sexuality, disability, family status, politics, and other key issues. Language matters, so choose your words with thoughtful intention. We all have biases that emerge in our writing. 
 
 Consider topics from a perspective that does not center US or European traditions. 
 - What are you assuming the viewer already knows? 
@@ -27,6 +27,6 @@ For inclusive language resources, see the [Appendix](/appendix/overview-DAM-styl
 
 {% accordion '## Using the Racial Equity Lens' %}
 
-When crafting your exhibition interpretive strategy, review the [EDI Critical Questions](/appendix/edi-planning/) that were developed collaboratively between interpretive specialists, curators, project managers, and publications staff. For instance, consider which stories you’re starting with, which perspectives you are not addressing, and ask yourself why. Our intention is that early in the planning process project teams will address these questions and make EDI commitments for each exhibition. Also, consider meeting with the EDI Committee to get helpful feedback and perspectives.
+When crafting your exhibition interpretive strategy, review the [EDI Critical Questions](/appendix/edi-planning/) that were developed collaboratively between interpretive specialists, curators, project managers, and publications staff. For instance, consider which stories you’re starting with, which perspectives you are not addressing, and ask yourself why. Our intention is that early in the planning process project teams will address these questions and make EDI commitments for each exhibition. Also, consider meeting with the Better Together Committee to get helpful feedback and perspectives.
 {% endaccordion %} 
 
