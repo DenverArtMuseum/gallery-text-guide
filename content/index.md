@@ -9,7 +9,7 @@ image: figures/cover.jpg
 
 This guide is for writers, editors, and producers of gallery text in all its myriad forms. Its purpose is to help DAM staff write engaging and accessible gallery texts and to help clarify the ins and outs of the writing, editing, and production processes. Much of it also relates to the catalogs we produce.
 
-It supplements the style guides and other resources we use, including our [DAM Style Guide](https://pulse.denverartmuseum.org/display/PUB/Denver+Art+Museum+Style+Guide), [Chicago Manual of Style, 18th Edition](https://www.chicagomanualofstyle.org/home.html), and [Merriam-Webster Collegiate Dictionary](https://www.merriam-webster.com/). Many resources mentioned in these pages can be found on the [Publications Pulse Page](https://pulse.denverartmuseum.org/display/PUB/Publications+Home). This digital resource updates several aspects of the original PDF .
+It supplements the style guides and other resources we use, including our [DAM Style Guide](https://pulse.denverartmuseum.org/display/PUB/Denver+Art+Museum+Style+Guide), [Chicago Manual of Style, 18th Edition](https://www.chicagomanualofstyle.org/home.html), and [Merriam-Webster Collegiate Dictionary](https://www.merriam-webster.com/). Many resources mentioned in these pages can be found on the [Publications Pulse Page](https://pulse.denverartmuseum.org/display/PUB/Publications+Home). This digital resource updates several aspects of the original PDF guide.
 
 We hope this digital guide will be a useful and dynamic resource that we can update as new research and approaches come to light and as DAM policies change and evolve.
 

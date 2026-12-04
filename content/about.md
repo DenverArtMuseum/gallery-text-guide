@@ -26,6 +26,6 @@ The Denver Art Museum is located on the homeland of the Arapaho, Cheyenne, and U
 
 The inaugural digital resource of "Guide to Writing and Formatting Gallery Text at the DAM" differs from the original PDF created in fall 2023. 
 - Some language has been updated, revised, and rearranged to make it more comprehensible, readable, and user friendly in a digital format.
-- There is now a note about Korean transliteration and romanization in "Styles for Non-English Languages."
+- Spanish translation guidelines have been updated to reflect translation of tombstones
 - We now have guidelines for bilingual captioning for interpretive videos.
-- Individual department style sheets were added.
+- Individual department style sheets and old catalog style sheets were added.
