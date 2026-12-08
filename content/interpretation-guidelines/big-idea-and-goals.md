@@ -6,7 +6,7 @@ toc: true
 menu: false
 ---
 
-At the DAM, every exhibition will have a unique Big Idea and Visitor Experience Goals that encompass its overall interpretative program. Interpretive strategies—which includes not only gallery text but also audio, video, interactive components, live programming, learning lounges, family games and interactives, and exhibition catalogs—work together to tell the complete story. Remember, not all strategies will be used in every exhibition. And no one interpretive strategy will be meaningful or useful to all visitors, nor can one strategy do everything.
+At the DAM, every exhibition will have a unique Big Idea and Visitor Experience Goals that encompass its overall interpretative program. Interpretive strategies—which include not only gallery text but also audio, video, interactive components, live programming, learning lounges, family games and interactives, and exhibition catalogs—work together to tell the complete story. Remember, not all strategies will be used in every exhibition. And no one interpretive strategy will be meaningful or useful to all visitors, nor can one strategy do everything.
 
 {% accordion '## The Big Idea' %}
 

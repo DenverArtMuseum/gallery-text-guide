@@ -43,30 +43,30 @@ Takeuchi Shōran 武内小鸞
 {% accordion '## Titles' %}
 Depending on an exhibition’s interpretive strategy and Big Idea, it may be appropriate to include the original-language title, a transliteration, and/or a translation of the English title. 
 - All should be set in bold to conform with our label style.
-- Non-English-language titles should be set in italics and follow the capitalization and punctuation conventions of the language. 
+- Non-English-language titles should be set in roman (no longer italics) and follow the capitalization and punctuation conventions of the language. 
 - English translations should be in headline/title case and set in roman. 
 - Depending on the context and needs of the exhibition, either language can come first. 
 - Parentheses are only italicized when they are part of the title. Otherwise, they are always in roman.
 
 ### Examples
 
-***Wir Bauen ein Neues Europa* (We’re Building a New Europe)** 
+**Wir Bauen ein Neues Europa (We’re Building a New Europe)** 
 In this example, the German title appears on the print itself, so the English translation is given after.
 
-**The Revenge of History (*La venganza de la historia*)**
+**The Revenge of History (La venganza de la historia)**
 In this case, the given title is in English, but all titles in the exhibition were translated into Spanish.
 
 **Autumn, Poplars, Éragny**
 Foreign place names are set in roman (not italics), and no translation is needed.
 
-**Waterlilies** or **The Waterlily Pond (*Nymphéas*)**
-In this instance, even though nymphéas is a common noun, it is capitalized and italicized because it is the original French title of the painting. Note that *or* in the English title is not in bold and instead indicates the addition of an alternate English title.
+**Waterlilies** or **The Waterlily Pond (Nymphéas)**
+In this instance, even though nymphéas is a common noun, it is capitalized because it is the original French title of the painting. Note that *or* in the English title is not in bold and instead indicates the addition of an alternate English title.
 {% endaccordion %}
 
 {% accordion '## Words in Given and Descriptive Titles' %}
-If an artist-given title contains a non-English word or phrase, set it in italics if it's a common noun, though maintain headline/title case capitalization as one would in an English title. If a translation is not given in the title, ideally it would be included in an extended text.
+If an artist-given title contains a non-English word or phrase, set it in roman (not italics), though maintain headline/title case capitalization as one would in an English title. If a translation is not given in the title, ideally it would be included in an extended text.
 
-If it is appropriate and relevant to the gallery or exhibition, non-English words can be included in descriptive titles. Depending on the context or emphasis of the installation, the non-English word can come before or after the English translation. If the non-English word is a common noun, it should be italicized. If the non-English word is a proper noun, it should be set in roman.
+If it is appropriate and relevant to the gallery or exhibition, non-English words can be included in descriptive titles. Depending on the context or emphasis of the installation, the non-English word can come before or after the English translation and should be set in roman. 
 
 If the non-English word is given after the English, it should follow that language’s capitalization conventions. If the English word is given after the non-English word, it should follow headline/title case conventions.
 
@@ -74,19 +74,19 @@ If the non-English word is explained in a nearby gallery text, it need not be tr
 
 ### Examples
 
-**Check Out the Lowrider *Ese***
-*Ese* is not easily translated and is explained in an extended label.
+**Check Out the Lowrider Ese**
+“Ese” is not easily translated and is explained in an extended label.
 
-**Theater Mask *Netsuke***
-*Netsuke* is explained in a nearby section text and so is not translated in the title.
+**Theater Mask Netsuke**
+“Netsuke” is explained in a nearby section text and so is not translated in the title.
 
-**Scepter (*ruyi* or *nyoi*)**
+**Scepter (ruyi or nyoi)**
 
-**Hat (Xaadas *dajáangaa*)**
-Xaadas is a proper noun (a translation of Haida, which is not included in the English title because it is indicated as the artist’s cultural affiliation), and *dajáangaa* is a common noun (hat).
+**Hat (Xaadas dajáangaa)**
+“Xaadas” is a proper noun (a translation of Haida, which is not included in the English title because it is indicated as the artist’s cultural affiliation), and “dajáangaa” is a common noun (hat).
 
 **Hu’tuuu (Harvester) Katsina**
-Hu’tuuu is a proper noun in Hopi, and while *harvester* is not a proper noun in English, English words follow headline style capitalization in translated titles.
+“Hu’tuuu” is a proper noun in Hopi, and while “harvester” is not a proper noun in English, English words follow headline style capitalization in translated titles.
 {% endaccordion %}
 
 {% accordion '## Untranslatable Words' %}

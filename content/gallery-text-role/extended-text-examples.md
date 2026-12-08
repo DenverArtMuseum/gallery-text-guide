@@ -24,7 +24,7 @@ menu: false
 
 | Why |
 | --- |
-| Instead of focusing on Chardin’s biography and a painting not on view, the text focuses on what viewers can see. It also suggests that even a realistic, seemingly simple still life can have layers of symbolic meaning. |
+| Instead of focusing on Chardin’s biography and a painting not on view, the text focuses on what viewers can see. It also suggests that even a realistic, seemingly simple still life can have layers of symbolic meaning. Finally, the shorter text is better aligned with our maximum word count for an extended label.|
 
 {% figure 'condor-cape', 'is-pulled-left' %}
 
