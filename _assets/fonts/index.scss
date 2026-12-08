@@ -1,0 +1,41 @@
+// =============================================================================
+// Fonts.scss
+// -----------------------------------------------------------------------------
+// Utility font-file path function definition. Leave this alone.
+$assets-dir: "/_assets/" !default;
+
+@function font($file) {
+  @return url($assets-dir + 'fonts/' + $file);
+}
+// end Utility
+
+// -----------------------------------------------------------------------------
+// Inter Variable
+// https://github.com/rsms/inter
+// Open Font License 1.1 (https://scripts.sil.org/OFL)
+// 
+// 0 is half of font-height so ch is super useful.
+// ex is small, so not so useful
+//
+// font-size       16px         18px         20px
+//        ch        8px          9px         10px
+//        ex     7.25px    8.16669px    9.06665px
+//
+// Readable content columns should be 70–80ch. Could also use 35–40em
+// Overall a narrow typeface
+//
+// InterVariable
+@font-face {
+  font-family: InterVariable;
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: font("inter/InterVariable.woff2") format("woff2");
+}
+@font-face {
+  font-family: InterVariable;
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: font("inter/InterVariable-Italic.woff2") format("woff2");
+}

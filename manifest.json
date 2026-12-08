@@ -1,0 +1,28 @@
+{
+  "_assets/fonts/inter/InterVariable-Italic.woff2": {
+    "file": "_assets/InterVariable-Italic.woff2",
+    "src": "_assets/fonts/inter/InterVariable-Italic.woff2"
+  },
+  "_assets/fonts/inter/InterVariable.woff2": {
+    "file": "_assets/InterVariable.woff2",
+    "src": "_assets/fonts/inter/InterVariable.woff2"
+  },
+  "_assets/images/figures/cover.jpg": {
+    "file": "_assets/cover.jpg",
+    "src": "_assets/images/figures/cover.jpg"
+  },
+  "_index-2a07a0fe.js": {
+    "assets": [
+      "_assets/InterVariable.woff2",
+      "_assets/InterVariable-Italic.woff2"
+    ],
+    "css": [
+      "_assets/index.css"
+    ],
+    "file": "_assets/index-2a07a0fe.js"
+  },
+  "index.css": {
+    "file": "_assets/index.css",
+    "src": "index.css"
+  }
+}
